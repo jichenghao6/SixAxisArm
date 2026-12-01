@@ -1,0 +1,33 @@
+{
+  "PulleyTeeth": [
+    15,
+    60
+  ],
+  "BeltPitchMm": 3,
+  "BeltTeeth": 74,
+  "PitchLengthMm": 222,
+  "CenterDistanceMm": 50.06446542360459,
+  "SmallWrapDeg": 129.17083620590748,
+  "SmallTeethInMesh": 5.382118175246146,
+  "MechanicalBeltRatio": 4.0,
+  "AssumedGearheadRatio": 5,
+  "TotalNominalRatio": 20.0,
+  "J2SourceDurationS": 8.9,
+  "MotorSlotTravelMm": 3.2,
+  "J2PeakTorqueNm": 2.38661508956477,
+  "J2RMSTorqueNm": 1.9437600364689678,
+  "J2PeakSpeedDegS": 27.378763830024,
+  "CheckTorqueNm": 4.77323017912954,
+  "AssumedPreloadEachSpanN": 110,
+  "BeltTensionDifferenceN": 166.6171651627384,
+  "IllustrativeSlackSpanN": 26.691417418630806,
+  "BearingSpanMm": 24.0,
+  "PulleyOverhangMm": 19.0,
+  "IllustrativeRearBearingReactionN": 394.16666666666663,
+  "IllustrativeFrontBearingReactionN": 174.16666666666666,
+  "EstimatedMotorCheckTorqueNm": 0.2955560482433152,
+  "EstimatedMotorTraceRMSTorqueNm": 0.12035665860488966,
+  "EstimatedMotorMaxRpm": 91.26254610007999,
+  "NominalSpindleCombinedStressMPa": 53.18559889294426,
+  "EncoderAirGapMm": 1.4
+}

@@ -1,0 +1,86 @@
+{
+  "Baseline_20to1": {
+    "Scenario": "Baseline_20to1",
+    "Ratio": 20,
+    "CycleDurationS": 8.9,
+    "LiftMm": 102.60992334492039,
+    "TransferMm": 95.603954009085641,
+    "FinalPositionErrorMm": 0.13149821931293393,
+    "MaxToolTrackingErrorMm": 0.97928026362569676,
+    "GripForceEachN": [
+      5.5900948483494322,
+      5.5901337851542117
+    ],
+    "MotorPeakTorqueNm": 0.23347089285146744,
+    "MotorRmsTorqueNm": 0.19533982166114389,
+    "ThermalMarginPct": 2.3300891694280623,
+    "MeanCopperLossW": 0.67827771631115441,
+    "MotorPeakRpm": 91.289492475486483,
+    "J2PeakAxisTorqueNm": 4.0323873869324265,
+    "CapActiveSeconds": 0,
+    "CompletedPickPlace": true
+  },
+  "Slowed_1p25x_20to1": {
+    "Scenario": "Slowed_1p25x_20to1",
+    "Ratio": 20,
+    "CycleDurationS": 11.13,
+    "LiftMm": 102.5314821757087,
+    "TransferMm": 95.606367322372478,
+    "FinalPositionErrorMm": 0.18580694903911316,
+    "MaxToolTrackingErrorMm": 0.94949620148580516,
+    "GripForceEachN": [
+      5.5901421000556617,
+      5.590086533678317
+    ],
+    "MotorPeakTorqueNm": 0.23000222486274005,
+    "MotorRmsTorqueNm": 0.19498229744794726,
+    "ThermalMarginPct": 2.5088512760263746,
+    "MeanCopperLossW": 0.6758113034306189,
+    "MotorPeakRpm": 73.003721274975717,
+    "J2PeakAxisTorqueNm": 4.0002051100966893,
+    "CapActiveSeconds": 0,
+    "CompletedPickPlace": true
+  },
+  "ShapedCycle_20to1": {
+    "Scenario": "ShapedCycle_20to1",
+    "Ratio": 20,
+    "CycleDurationS": 10.2,
+    "LiftMm": 178.3759849176202,
+    "TransferMm": 95.58288566384303,
+    "FinalPositionErrorMm": 0.13009380593505576,
+    "MaxToolTrackingErrorMm": 1.158914387387912,
+    "GripForceEachN": [
+      5.5903020901547489,
+      5.5899265477714151
+    ],
+    "MotorPeakTorqueNm": 0.24438925068120487,
+    "MotorRmsTorqueNm": 0.17384214033716172,
+    "ThermalMarginPct": 13.078929831419144,
+    "MeanCopperLossW": 0.53698149316336652,
+    "MotorPeakRpm": 195.26988605238307,
+    "J2PeakAxisTorqueNm": 4.257487437121946,
+    "CapActiveSeconds": 0,
+    "CompletedPickPlace": true
+  },
+  "GearboxUpgrade_MGL17G10_40to1": {
+    "Scenario": "GearboxUpgrade_MGL17G10_40to1",
+    "Ratio": 40,
+    "CycleDurationS": 8.9,
+    "LiftMm": 102.60894641092425,
+    "TransferMm": 95.604915927032835,
+    "FinalPositionErrorMm": 0.12802189486690271,
+    "MaxToolTrackingErrorMm": 0.99945803852785164,
+    "GripForceEachN": [
+      5.590088409593351,
+      5.5901402238988984
+    ],
+    "MotorPeakTorqueNm": 0.11736995306937816,
+    "MotorRmsTorqueNm": 0.0976782173604301,
+    "ThermalMarginPct": 51.160891319784952,
+    "MeanCopperLossW": 0.16959825022452729,
+    "MotorPeakRpm": 182.53483303971655,
+    "J2PeakAxisTorqueNm": 4.032279252002815,
+    "CapActiveSeconds": 0,
+    "CompletedPickPlace": true
+  }
+}

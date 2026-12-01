@@ -1,0 +1,113 @@
+{
+  "ShoulderSweepDeg": [
+    -75,
+    95
+  ],
+  "ShoulderSweepSamples": 171,
+  "PickPlaceTrajectorySamples": 891,
+  "MinimumSweepSeparatingGapMm": 47.64999821782112,
+  "MinimumTraceSeparatingGapMm": 47.649998217821114,
+  "SoloClearanceByGroupMm": {
+    "Forearm": 63.66621868312358,
+    "WristRoll": 106.74640543465735,
+    "WristPitch": 104.06784571575992,
+    "ToolCarrier": 140.13520386376015,
+    "JawLeft": 155.36265434431039,
+    "JawRight": 155.36265434431039,
+    "UpperArm": 49.649998312816024,
+    "J2Adapter": 47.64999821782112
+  },
+  "ReplayClearanceByGroupMm": {
+    "Forearm": 63.66621868312357,
+    "WristRoll": 182.7470583188612,
+    "WristPitch": 200.19752450496878,
+    "ToolCarrier": 201.06548249230872,
+    "JawLeft": 203.625307813521,
+    "JawRight": 204.03305135218795,
+    "UpperArm": 49.64999831281602,
+    "J2Adapter": 47.649998217821114
+  },
+  "MinDriveHeightAboveTableAcrossSlotMm": 46.53553540254409,
+  "ZeroYawDriveRearOverhangMm": 135.4600119590759,
+  "ZeroYawRetreatRearOverhangMm": 170.46001195907593,
+  "PlanarKeepOutRadiusFromJ1Mm": 306.0503535087368,
+  "CheckScope": "AABB separating gaps in the J2 module frame, using actual CAD tessellation. Full J2 travel with the other joints at neutral and the legacy six-axis pick-place poses. Fit samples do not update the dynamics or certify arbitrary six-axis pose combinations.",
+  "Belt": {
+    "DriveTeeth": 15,
+    "DrivenTeeth": 60,
+    "BeltPitchMm": 3,
+    "BeltLengthMm": 222,
+    "RatedPulleySpeedRangeRpm": [
+      10,
+      20
+    ],
+    "SimulatedPulleyPeakRpm": 18.25240067078501,
+    "NominalWrapDeg": 129.1708362019873,
+    "WrapAcrossSlotDeg": [
+      127.36647836250603,
+      129.1708362019873,
+      130.8512400311897
+    ],
+    "TheoreticalMeshedTeeth": [
+      5.306936598437751,
+      5.382118175082804,
+      5.45213500129957
+    ],
+    "FullTeeth": 5,
+    "Tabulated6mmBracketLbInAt14And16Teeth": [
+      4.8,
+      5.6
+    ],
+    "Interpolated15TBaseTorqueNm": 0.5875211107999999,
+    "LengthFactor": 0.9,
+    "WidthFactor9mm": 1.64,
+    "FiveToothFactor": 0.8,
+    "CorrectedRatedTorque9mmNm": 0.6937449276326398,
+    "RequiredPreExistingDesignTorqueNm": 1.2870564725630265,
+    "AvailableToRequiredRatio": 0.5390166961758296,
+    "Passes": false,
+    "MaxIfUsing16TTableFor15T_9mmNm": 0.7471099220659201,
+    "Screened15mmAtFiveTeethNm": 1.2817360553212798,
+    "Screened15mmAtSixTeethNm": 1.6021700691515997,
+    "WrapForSixTeethDeg": 144.0,
+    "AdditionalWrapRequiredAcrossSlotDeg": 16.63352163749397,
+    "HigherTorqueCandidate": {
+      "Part": "Gates 231-3MGT3-9 / 9400-53302",
+      "DriverTeeth": 16,
+      "DrivenTeeth": 64,
+      "CenterMm": 50.16772725577819,
+      "ShiftFromCurrentMm": 0.10326183577819137,
+      "SmallPulleyWrapDeg": 125.63403158238043,
+      "FullTeeth": 5,
+      "RatedAt20RpmBeforeLengthFactorNm": 2.520013626016,
+      "MinimumLengthFactorToMeetLoad": 0.5107339338469334,
+      "Scope": "Engineering candidate. Requires matching GT sprockets and a fresh clearance and tooth-load check.",
+      "Catalog": "https://www.gates.com/content/dam/gates/home/knowledge-center/resource-library/catalogs/industrial-power-transmission-catalogue-en.pdf"
+    },
+    "RatingScope": "Gates HTD 3M catalog screen at 10\u201320 rpm, 15T interpolated between 14 and 16. Below 10 rpm, reversals, starts, actual tooth form and belt tension require supplier review.",
+    "Source": "https://www.gates.com/content/dam/documents-library/catalogs/light-power-and-precision-manual.pdf#page=43"
+  },
+  "VendorDimensions": {
+    "Motor": "17E1KBK05-07",
+    "MotorW_mm": 42.2,
+    "MotorLength_mm": 112.1,
+    "MotorMass_kg": 0.76,
+    "Gearhead": "MGL17-G5",
+    "GearheadW_mm": 42,
+    "GearheadLength_mm": 55,
+    "OutputD_mm": 8,
+    "OutputLength_mm": 21.5,
+    "MotorInputD_mm": 5,
+    "MotorInputLength_mm": 24,
+    "BrakeV": 24,
+    "BrakeStaticNm": 0.5,
+    "HarnessBendMm": 25,
+    "GearFrontZ_mm": -130.86,
+    "GearRearZ_mm": -185.86,
+    "MotorRearZ_mm": -297.96000000000004,
+    "GearFaceStrategy": "Size-based case clamp with positive front abutment. Verify as-built housing flats and case clamping before release.",
+    "ConnectorStrategy": "Planning envelope for the mated pigtail connectors. Verify cable exit and minimum bend against the chosen harness.",
+    "MotorSource": "https://www.omc-stepperonline.com/p-series-nema-17-closed-loop-stepper-motor-72ncm-101-98oz-in-with-electromagnetic-brake-17e1kbk05-07",
+    "GearSource": "https://www.omc-stepperonline.com/mgl-series-planetary-gearbox-gear-ratio-5-1-backlash-30arc-min-for-5mm-shaft-standard-nema-17-stepper-motor-mgl17-g5"
+  }
+}

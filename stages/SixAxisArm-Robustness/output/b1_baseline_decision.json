@@ -1,0 +1,71 @@
+{
+  "DecisionDate": "2026-11-28",
+  "DecisionStatus": "Locked_DualTrack_Baseline",
+  "UserDirective": "Sync both B1 tracks as official Phase 1 baseline and launch Milestone B2",
+  "MotorContinuousScreenNm": 0.2,
+  "SafeContinuousTargetNm": 0.18,
+  "TrackA_ZeroHardware_20to1": {
+    "HardwareConfig": "17E1KBK05-07 + MGL17-G5 (5:1) + GT3 4:1 (16T/64T), TotalRatio = 20:1",
+    "TrajectoryPolicy": "Radial-folded mid-cycle transfer (q2=+2.9 deg, q3=-8.6 deg, q5=+95.7 deg) + upright Home standby (q2=q3=q5=0 deg)",
+    "SimscapeSource": "stages/SixAxisArm-Robustness/output/b1_j2_thermal_sim.json#ShapedCycle_20to1",
+    "CycleDurationS": 10.2,
+    "J2MotorRmsTorqueNm": 0.173842,
+    "ThermalMarginPct": 13.08,
+    "MeanCopperLossW": 0.537,
+    "MotorPeakRpm": 195.27,
+    "FinalPositionErrorMm": 0.1301,
+    "MaxToolTrackingErrorMm": 1.1589,
+    "WorkspaceCoverage_180mNm_10pctMargin": {
+      "Payload_0g": {
+        "ReachableFraction": 0.6396,
+        "MaxContinuousReachMm": 260.0
+      },
+      "Payload_120g": {
+        "ReachableFraction": 0.5663,
+        "MaxContinuousReachMm": 245.0
+      },
+      "Payload_200g": {
+        "ReachableFraction": 0.5211,
+        "MaxContinuousReachMm": 235.0
+      }
+    },
+    "RoleInRoadmap": "Zero-hardware compatibility baseline for existing 20:1 prototype bench; enforced via B3 thermal/reach envelope gate."
+  },
+  "TrackB_UniversalUpgrade_40to1": {
+    "HardwareConfig": "17E1KBK05-07 + drop-in MGL17-G10 (10:1) + GT3 4:1 (16T/64T), TotalRatio = 40:1",
+    "TrajectoryPolicy": "Standard 8.90 s pick-and-place or arbitrary Route C multi-pose trajectories up to 355 mm full reach",
+    "SimscapeSource": "stages/SixAxisArm-Robustness/output/b1_j2_thermal_sim.json#GearboxUpgrade_MGL17G10_40to1",
+    "CycleDurationS": 8.9,
+    "J2MotorRmsTorqueNm": 0.097678,
+    "ThermalMarginPct": 51.16,
+    "MeanCopperLossW": 0.1696,
+    "MotorPeakRpm": 182.53,
+    "FinalPositionErrorMm": 0.128,
+    "MaxToolTrackingErrorMm": 0.9995,
+    "WorkspaceCoverage_180mNm_10pctMargin": {
+      "Payload_0g": {
+        "ReachableFraction": 1.0,
+        "MaxContinuousReachMm": 355.0
+      },
+      "Payload_120g": {
+        "ReachableFraction": 1.0,
+        "MaxContinuousReachMm": 355.0
+      },
+      "Payload_200g": {
+        "ReachableFraction": 1.0,
+        "MaxContinuousReachMm": 355.0
+      }
+    },
+    "RoleInRoadmap": "Recommended universal hardware baseline for Phase 2 (Route C) full-workspace 6-DOF control."
+  },
+  "J2_MassReconciliationNote": {
+    "MotorModel": "17E1KBK05-07",
+    "EnglishListingKg": 0.76,
+    "FrenchListingKg": 0.5,
+    "DeltaMassKg": -0.26,
+    "J2Impact": "0% (mounted on Turret frame upstream of J2 axis)",
+    "TurretIzzDeltaKgM2": -0.01498,
+    "TurretIzzBaselineKgM2": 0.01915,
+    "PeakJ1TorqueDeltaNm": 0.0147
+  }
+}

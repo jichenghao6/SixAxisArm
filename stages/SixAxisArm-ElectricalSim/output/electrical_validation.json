@@ -1,0 +1,71 @@
+{
+  "ChannelOrder": [
+    "J1",
+    "J2",
+    "J3",
+    "J4",
+    "J5",
+    "J6",
+    "Gripper"
+  ],
+  "Scope": "Power and encoder fault tests occur before grasp; no whole-machine safety or restart qualification.",
+  "Nominal": {
+    "PeakLiftMm": 103.00445953292237,
+    "MinimumCarryLiftMm": 102.69466527752228,
+    "TransferMm": 95.750758139000766,
+    "FinalXYErrorMm": 0.16795368381743739,
+    "MinimumCarryContactEachN": [
+      6.9832005768953289,
+      6.9824372346627612
+    ],
+    "FinalTableForceN": 1.1771999999999569,
+    "MaximumJointTrackingErrorDeg": [
+      0.017115769494202866,
+      0.12708192264600904,
+      0.11576802222808706,
+      0.055299290263252907,
+      0.094021690406786609,
+      0.037779656059957659
+    ],
+    "MinimumBusV": 23.822393872202724,
+    "PeakFeederCurrentA": 0.8073005808967082,
+    "PeakDriverLoadCurrentA": 0.64860861505631728,
+    "BusEnergyJ": 147.9330376099104,
+    "FeederLawRmsErrorV": 2.1042630095640035E-15,
+    "AllChannelsEnabled": true,
+    "EncoderFractionalTickError": 4.5474735088646412E-13,
+    "GripperPeakScrewTravelMm": 10.320286749450698,
+    "CompletedPickPlace": true
+  },
+  "SupplySag": {
+    "MinimumBusV": 15.935210643532274,
+    "RestoredBusVoltageV": 23.937319921794717,
+    "ThresholdCrossS": 0.252,
+    "TripTimeS": 0.262,
+    "LatchDelayMs": 10.000000000000009,
+    "J2BrakeDelayMs": 49.999999999999986,
+    "AllSevenOffAfterTrip": true,
+    "AllSevenOffAfterRecovery": true,
+    "PeakMotorTorqueAfterTripNm": 0
+  },
+  "J3Disable": {
+    "Channel": 3,
+    "DisabledAtS": 0.22,
+    "IsolatedShutdown": true,
+    "DisabledAtEnd": true,
+    "PeakTorqueAfterDisableNm": 0,
+    "MinimumBusV": 23.843432421084984,
+    "CommonBusFault": false
+  },
+  "J5EncoderDropout": {
+    "Channel": 5,
+    "DisabledAtS": 0.22,
+    "IsolatedShutdown": true,
+    "DisabledAtEnd": true,
+    "PeakTorqueAfterDisableNm": 0,
+    "MinimumBusV": 23.852446549611933,
+    "CommonBusFault": false,
+    "EncoderLatchedAtEnd": true,
+    "EncoderHoldWhileInvalidDeg": 0
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "VerifiedAt": "2026-12-01 16:20:58",
+  "TotalSimscapeSweepCases": 27,
+  "PassedSweepCases": 21,
+  "OperatingEnvelope": {
+    "PayloadRangeGrams_SystemSim": {
+      "VerifiedPassBandG": [
+        80,
+        220
+      ],
+      "LowerLimitReason": "50 g (0.49 N) trips SupportedTableNormalN = 0.65 N (min >= 67 g)",
+      "UpperDesignRatingG": 200,
+      "J2RmsAt200g_TaskWindow_Nm": 0.2,
+      "PowerLossHeld220g": false
+    },
+    "ThermalContinuousReach_TrackA_20to1_Mm": {
+      "Payload_0g": 260.0,
+      "Payload_120g": 245.0,
+      "Payload_200g": 235.0,
+      "RequiresShapedFoldedTransfer": true
+    },
+    "ThermalContinuousReach_TrackB_40to1_Mm": {
+      "Payload_0_to_200g": 355.0,
+      "WorkspaceCoveragePct": 100.0,
+      "J2RmsTorqueNm": 0.097678
+    },
+    "FingerPadStaticFrictionMu": {
+      "PassMin_120g": 0.2,
+      "PassMin_200g": 0.25,
+      "RecommendedDesignMin": 0.35
+    },
+    "LeadScrewSelfLockFrictionMu": {
+      "CriticalThreshold": 0.0878,
+      "SafeDryBronzeTiRange": [
+        0.1,
+        0.16
+      ],
+      "GreasedFailureSimulation": {
+        "Passed": false,
+        "CubeDropMm": 103.725
+      }
+    },
+    "SupplyBusVoltageV": {
+      "VerifiedNominalPassRangeV": [
+        22.8,
+        25.2
+      ],
+      "MinPassingLowLineV": 22.8,
+      "LowLineTripCase22p2V": "FAIL_BrownoutOrEncoderTrip",
+      "PowerLossHoldUpMs_at_22p8V": 74,
+      "BrakeLeadMs_at_22p8V": 10
+    },
+    "CombinedWorstCaseCorner_200g_Mu0p30_22p8V": {
+      "NominalPassed": true,
+      "NominalFinalXYErrMm": 0.361,
+      "PowerLossPassed": false,
+      "PowerLossDropMm": 5.56
+    },
+    "StructuralBoundaries_B2": {
+      "ToolCarrier_XY_ShockSF": 4.35,
+      "ToolCarrier_Z_ShockSF_Warning": 3.19,
+      "ToolCarrier_CNC6061_ShockSF": 16.01,
+      "WristPitch_ShockSF": 2.99,
+      "GT3MotorPlate_ShockSF": 18.53,
+      "Payload120g_TipDroopMm": 0.4233,
+      "FirstNaturalFrequencyHz_120g": 8.68
+    }
+  },
+  "LeadScrewAnalysis": {
+    "Spec": "DIN 103 Tr8x2 L/R Opposed (Ti-6Al-4V screw + C36000 leaded brass / bronze nut; warning: dry Ti/brass mu can approach 0.08-0.12)",
+    "PitchMm": 2.0,
+    "PitchDiameterMm": 7.0,
+    "HalfThreadAngleDeg": 15.0,
+    "LeadAngleDeg": 5.197,
+    "CriticalSelfLockFriction": 0.0878,
+    "GreaseFailureBandMu": [
+      0.06,
+      0.0878
+    ],
+    "DrySelfLockBandMu": [
+      0.1,
+      0.16
+    ],
+    "SweepCurve": [
+      {
+        "MuScrew": 0.06,
+        "FrictionAnglePrimeDeg": 3.55,
+        "LeadAngleDeg": 5.2,
+        "SelfLockMarginRatio": 0.684,
+        "SelfLockingGuaranteed": false,
+        "ForwardEfficiencyPct": 59.08,
+        "UncappedEachJawThrustN": 25.99,
+        "CappedTotalThrustN": 28.0,
+        "MaxTotalThrustN": 28.0
+      },
+      {
+        "MuScrew": 0.065,
+        "FrictionAnglePrimeDeg": 3.85,
+        "LeadAngleDeg": 5.2,
+        "SelfLockMarginRatio": 0.741,
+        "SelfLockingGuaranteed": false,
+        "ForwardEfficiencyPct": 57.12,
+        "UncappedEachJawThrustN": 25.12,
+        "CappedTotalThrustN": 28.0,
+        "MaxTotalThrustN": 28.0
+      },
+      {
+        "MuScrew": 0.07,
+        "FrictionAnglePrimeDeg": 4.14,
+        "LeadAngleDeg": 5.2,
+        "SelfLockMarginRatio": 0.798,
+        "SelfLockingGuaranteed": false,
+        "ForwardEfficiencyPct": 55.29,
+        "UncappedEachJawThrustN": 24.32,
+        "CappedTotalThrustN": 28.0,
+        "MaxTotalThrustN": 28.0
+      },
+      {
+        "MuScrew": 0.075,
+        "FrictionAnglePrimeDeg": 4.44,
+        "LeadAngleDeg": 5.2,
+        "SelfLockMarginRatio": 0.854,
+        "SelfLockingGuaranteed": false,
+        "ForwardEfficiencyPct": 53.56,
+        "UncappedEachJawThrustN": 23.56,
+        "CappedTotalThrustN": 28.0,
+        "MaxTotalThrustN": 28.0
+      },
+      {
+        "MuScrew": 0.08,
+        "FrictionAnglePrimeDeg": 4.73,
+        "LeadAngleDeg": 5.2,
+        "SelfLockMarginRatio": 0.911,
+        "SelfLockingGuaranteed": false,
+        "ForwardEfficiencyPct": 51.94,
+        "UncappedEachJawThrustN": 22.85,
+        "CappedTotalThrustN": 28.0,
+        "MaxTotalThrustN": 28.0
+      },
+      {
+        "MuScrew": 0.085,
+        "FrictionAnglePrimeDeg": 5.03,
+        "LeadAngleDeg": 5.2,
+        "SelfLockMarginRatio": 0.968,
+        "SelfLockingGuaranteed": false,
+        "ForwardEfficiencyPct": 50.42,
+        "UncappedEachJawThrustN": 22.17,
+        "CappedTotalThrustN": 28.0,
+        "MaxTotalThrustN": 28.0
+      },
+      {
+        "MuScrew": 0.09,
+        "FrictionAnglePrimeDeg": 5.32,
+        "LeadAngleDeg": 5.2,
+        "SelfLockMarginRatio": 1.024,
+        "SelfLockingGuaranteed": true,
+        "ForwardEfficiencyPct": 48.98,
+        "UncappedEachJawThrustN": 21.54,
+        "CappedTotalThrustN": 28.0,
+        "MaxTotalThrustN": 28.0
+      },
+      {
+        "MuScrew": 0.095,
+        "FrictionAnglePrimeDeg": 5.62,
+        "LeadAngleDeg": 5.2,
+        "SelfLockMarginRatio": 1.081,
+        "SelfLockingGuaranteed": true,
+        "ForwardEfficiencyPct": 47.61,
+        "UncappedEachJawThrustN": 20.94,
+        "CappedTotalThrustN": 28.0,
+        "MaxTotalThrustN": 28.0
+      },
+      {
+        "MuScrew": 0.1,
+        "FrictionAnglePrimeDeg": 5.91,
+        "LeadAngleDeg": 5.2,
+        "SelfLockMarginRatio": 1.137,
+        "SelfLockingGuaranteed": true,
+        "ForwardEfficiencyPct": 46.32,
+        "UncappedEachJawThrustN": 20.37,
+        "CappedTotalThrustN": 28.0,
+        "MaxTotalThrustN": 28.0
+      },
+      {
+        "MuScrew": 0.105,
+        "FrictionAnglePrimeDeg": 6.2,
+        "LeadAngleDeg": 5.2,
+        "SelfLockMarginRatio": 1.194,
+        "SelfLockingGuaranteed": true,
+        "ForwardEfficiencyPct": 45.1,
+        "UncappedEachJawThrustN": 19.84,
+        "CappedTotalThrustN": 28.0,
+        "MaxTotalThrustN": 28.0
+      },
+      {
+        "MuScrew": 0.11,
+        "FrictionAnglePrimeDeg": 6.5,
+        "LeadAngleDeg": 5.2,
+        "SelfLockMarginRatio": 1.25,
+        "SelfLockingGuaranteed": true,
+        "ForwardEfficiencyPct": 43.94,
+        "UncappedEachJawThrustN": 19.33,
+        "CappedTotalThrustN": 28.0,
+        "MaxTotalThrustN": 28.0
+      },
+      {
+        "MuScrew": 0.115,
+        "FrictionAnglePrimeDeg": 6.79,
+        "LeadAngleDeg": 5.2,
+        "SelfLockMarginRatio": 1.307,
+        "SelfLockingGuaranteed": true,
+        "ForwardEfficiencyPct": 42.84,
+        "UncappedEachJawThrustN": 18.84,
+        "CappedTotalThrustN": 28.0,
+        "MaxTotalThrustN": 28.0
+      },
+      {
+        "MuScrew": 0.12,
+        "FrictionAnglePrimeDeg": 7.08,
+        "LeadAngleDeg": 5.2,
+        "SelfLockMarginRatio": 1.363,
+        "SelfLockingGuaranteed": true,
+        "ForwardEfficiencyPct": 41.79,
+        "UncappedEachJawThrustN": 18.38,
+        "CappedTotalThrustN": 28.0,
+        "MaxTotalThrustN": 28.0
+      },
+      {
+        "MuScrew": 0.125,
+        "FrictionAnglePrimeDeg": 7.37,
+        "LeadAngleDeg": 5.2,
+        "SelfLockMarginRatio": 1.419,
+        "SelfLockingGuaranteed": true,
+        "ForwardEfficiencyPct": 40.79,
+        "UncappedEachJawThrustN": 17.94,
+        "CappedTotalThrustN": 28.0,
+        "MaxTotalThrustN": 28.0
+      },
+      {
+        "MuScrew": 0.13,
+        "FrictionAnglePrimeDeg": 7.67,
+        "LeadAngleDeg": 5.2,
+        "SelfLockMarginRatio": 1.475,
+        "SelfLockingGuaranteed": true,
+        "ForwardEfficiencyPct": 39.83,
+        "UncappedEachJawThrustN": 17.52,
+        "CappedTotalThrustN": 28.0,
+        "MaxTotalThrustN": 28.0
+      },
+      {
+        "MuScrew": 0.135,
+        "FrictionAnglePrimeDeg": 7.96,
+        "LeadAngleDeg": 5.2,
+        "SelfLockMarginRatio": 1.531,
+        "SelfLockingGuaranteed": true,
+        "ForwardEfficiencyPct": 38.92,
+        "UncappedEachJawThrustN": 17.12,
+        "CappedTotalThrustN": 28.0,
+        "MaxTotalThrustN": 28.0
+      },
+      {
+        "MuScrew": 0.14,
+        "FrictionAnglePrimeDeg": 8.25,
+        "LeadAngleDeg": 5.2,
+        "SelfLockMarginRatio": 1.587,
+        "SelfLockingGuaranteed": true,
+        "ForwardEfficiencyPct": 38.05,
+        "UncappedEachJawThrustN": 16.73,
+        "CappedTotalThrustN": 28.0,
+        "MaxTotalThrustN": 28.0
+      },
+      {
+        "MuScrew": 0.145,
+        "FrictionAnglePrimeDeg": 8.54,
+        "LeadAngleDeg": 5.2,
+        "SelfLockMarginRatio": 1.643,
+        "SelfLockingGuaranteed": true,
+        "ForwardEfficiencyPct": 37.21,
+        "UncappedEachJawThrustN": 16.37,
+        "CappedTotalThrustN": 28.0,
+        "MaxTotalThrustN": 28.0
+      },
+      {
+        "MuScrew": 0.15,
+        "FrictionAnglePrimeDeg": 8.83,
+        "LeadAngleDeg": 5.2,
+        "SelfLockMarginRatio": 1.699,
+        "SelfLockingGuaranteed": true,
+        "ForwardEfficiencyPct": 36.41,
+        "UncappedEachJawThrustN": 16.02,
+        "CappedTotalThrustN": 28.0,
+        "MaxTotalThrustN": 28.0
+      },
+      {
+        "MuScrew": 0.155,
+        "FrictionAnglePrimeDeg": 9.12,
+        "LeadAngleDeg": 5.2,
+        "SelfLockMarginRatio": 1.754,
+        "SelfLockingGuaranteed": true,
+        "ForwardEfficiencyPct": 35.65,
+        "UncappedEachJawThrustN": 15.68,
+        "CappedTotalThrustN": 28.0,
+        "MaxTotalThrustN": 28.0
+      },
+      {
+        "MuScrew": 0.16,
+        "FrictionAnglePrimeDeg": 9.41,
+        "LeadAngleDeg": 5.2,
+        "SelfLockMarginRatio": 1.81,
+        "SelfLockingGuaranteed": true,
+        "ForwardEfficiencyPct": 34.91,
+        "UncappedEachJawThrustN": 15.35,
+        "CappedTotalThrustN": 28.0,
+        "MaxTotalThrustN": 28.0
+      }
+    ]
+  }
+}

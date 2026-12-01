@@ -1,0 +1,15 @@
+{
+  "ReflectedBeltStageInertiaKgM2": 5.9272805973845096e-06,
+  "groups": [
+    {
+      "Name": "Turret",
+      "LegacyMassKg": 0.729060382480102,
+      "InstalledMassKg": 1.0182637180668666
+    },
+    {
+      "Name": "UpperArm",
+      "LegacyMassKg": 0.33408786428464576,
+      "InstalledMassKg": 0.5681933757365621
+    }
+  ]
+}

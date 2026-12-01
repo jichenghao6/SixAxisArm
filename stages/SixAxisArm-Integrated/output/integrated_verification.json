@@ -1,0 +1,90 @@
+{
+  "SampleCount": 891,
+  "DurationS": 8.9,
+  "JointLoads": {
+    "J1": {
+      "Baseline": {
+        "PeakTorqueNm": 0.0955685160644064,
+        "RMSTorqueNm": 0.022570082414279536,
+        "PeakSpeedDegS": 26.2635432759091
+      },
+      "Integrated": {
+        "PeakTorqueNm": 0.0955757360010693,
+        "RMSTorqueNm": 0.02283676032545525,
+        "PeakSpeedDegS": 26.2634851096243
+      }
+    },
+    "J2": {
+      "Baseline": {
+        "PeakTorqueNm": 2.38661508956477,
+        "RMSTorqueNm": 1.9437600364689678,
+        "PeakSpeedDegS": 27.378763830024
+      },
+      "Integrated": {
+        "PeakTorqueNm": 2.34540729786975,
+        "RMSTorqueNm": 1.911745266529764,
+        "PeakSpeedDegS": 27.3786010061775
+      }
+    },
+    "J3": {
+      "Baseline": {
+        "PeakTorqueNm": 1.25084073731184,
+        "RMSTorqueNm": 1.0236962338180502,
+        "PeakSpeedDegS": 24.6572580576912
+      },
+      "Integrated": {
+        "PeakTorqueNm": 1.25083408409339,
+        "RMSTorqueNm": 1.0236942969588219,
+        "PeakSpeedDegS": 24.6629417388512
+      }
+    }
+  },
+  "J2Sweep": {
+    "MinDeg": -75,
+    "MaxDeg": 95,
+    "StepDeg": 1,
+    "StatorClearanceLowerBoundMm": {
+      "Forearm": 19.01622058451176,
+      "WristRoll": 93.6464059640211,
+      "WristPitch": 97.9412210497942,
+      "ToolCarrier": 133.75689870138052,
+      "JawLeft": 147.01156593287052,
+      "JawRight": 147.01156593287052,
+      "UpperArm": 5.000000214204194,
+      "M4WebBolt1": 2.065474171238743,
+      "M4WebBolt2": 4.360732903036145,
+      "M4WebBolt3": 2.065474171238743,
+      "M4WebBolt4": 4.360732903036145,
+      "J2ArmAdapter": 3.000000119209291
+    }
+  },
+  "PickPlaceStatorClearanceLowerBoundMm": {
+    "Forearm": 19.016220584511746,
+    "WristRoll": 169.647058848225,
+    "WristPitch": 187.09752503433253,
+    "ToolCarrier": 187.96548302167247,
+    "JawLeft": 190.52530834288476,
+    "JawRight": 190.9330518815517,
+    "UpperArm": 5.00000021420418,
+    "M4WebBolt1": 2.0103935823576338,
+    "M4WebBolt2": 11.420113582214174,
+    "M4WebBolt3": 3.1999999191611934,
+    "M4WebBolt4": 4.254045022708451,
+    "J2ArmAdapter": 3.000000119209284
+  },
+  "MovingPartTableClearanceMm": 6.460219401065545,
+  "Interfaces": {
+    "YawInterfaceSeatingGapMm": -5.66244134914129e-07,
+    "ShoulderWebSeatingGapMm": 0.0,
+    "Fasteners": {
+      "J1_M5x14MountBolt": {
+        "Count": 4,
+        "MinimumAxialEngagementMm": 8.100000798702252
+      },
+      "J2_M4WebBolt": {
+        "Count": 4,
+        "MinimumAxialEngagementMm": 9.89999994635582
+      }
+    }
+  }
+}

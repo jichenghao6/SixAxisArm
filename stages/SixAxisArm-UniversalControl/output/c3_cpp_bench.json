@@ -1,0 +1,8 @@
+{
+  "TotalTicks": 26906,
+  "MaxGravityFfErrVsMatlabNm": 1.231237e-13,
+  "MeanStepUs": 0.245,
+  "P99StepUs": 0.500,
+  "MaxStepUs": 125.300,
+  "Budget500HzUs": 2000.0
+}

@@ -1,0 +1,447 @@
+{
+  "RobotName": "SixAxisArm",
+  "UrdfFile": "urdf/SixAxisArm.urdf",
+  "TrackBUrdfFile": "urdf/SixAxisArm_TrackB_40to1.urdf",
+  "Tool0FrameOffsetInToolCarrierM": [
+    0.059,
+    0.0,
+    0.0
+  ],
+  "TotalMassKg": 6.369908,
+  "LinkCount": 11,
+  "ActiveDofs6ArmPlus2Jaw": [
+    6,
+    2
+  ],
+  "CopiedMeshes": [
+    "Base.stl",
+    "Turret.stl",
+    "UpperArm.stl",
+    "Forearm.stl",
+    "WristRoll.stl",
+    "WristPitch.stl",
+    "ToolCarrier.stl",
+    "JawLeft.stl",
+    "JawRight.stl"
+  ],
+  "MotorLimitedEffortsNm": [
+    2.1278,
+    5.985,
+    3.0,
+    0.2611,
+    1.2179,
+    0.2202
+  ],
+  "TrackBMotorLimitedEffortsNm": [
+    2.1278,
+    7.6608,
+    3.0,
+    0.2611,
+    1.2179,
+    0.2202
+  ],
+  "Joints": [
+    {
+      "Index": 1,
+      "Name": "J1_BaseYaw",
+      "Parent": "Base",
+      "Child": "Turret",
+      "OriginXyzM": [
+        0.0,
+        0.0,
+        0.042
+      ],
+      "Axis": [
+        0,
+        0,
+        1
+      ],
+      "LimitsDeg": [
+        -160,
+        160
+      ],
+      "LimitsRad": [
+        -2.792526803,
+        2.792526803
+      ],
+      "GearRatio": 19.19,
+      "Efficiency": 0.77,
+      "EffortLimitNm": 2.1278,
+      "VelocityLimitRadS": 4.9113
+    },
+    {
+      "Index": 2,
+      "Name": "J2_Shoulder",
+      "Parent": "Turret",
+      "Child": "UpperArm",
+      "OriginXyzM": [
+        0.0,
+        0.025,
+        0.083
+      ],
+      "Axis": [
+        0,
+        1,
+        0
+      ],
+      "LimitsDeg": [
+        -75,
+        95
+      ],
+      "LimitsRad": [
+        -1.308996939,
+        1.658062789
+      ],
+      "GearRatio": 20.0,
+      "Efficiency": 0.855,
+      "EffortLimitNm": 5.985,
+      "VelocityLimitRadS": 4.7124
+    },
+    {
+      "Index": 3,
+      "Name": "J3_Elbow",
+      "Parent": "UpperArm",
+      "Child": "Forearm",
+      "OriginXyzM": [
+        0.0,
+        0.024,
+        0.17
+      ],
+      "Axis": [
+        0,
+        1,
+        0
+      ],
+      "LimitsDeg": [
+        -110,
+        105
+      ],
+      "LimitsRad": [
+        -1.919862177,
+        1.832595715
+      ],
+      "GearRatio": 13.73,
+      "Efficiency": 0.8,
+      "EffortLimitNm": 3.0,
+      "VelocityLimitRadS": 6.8644
+    },
+    {
+      "Index": 4,
+      "Name": "J4_ForearmRoll",
+      "Parent": "Forearm",
+      "Child": "WristRoll",
+      "OriginXyzM": [
+        0.155,
+        0.012,
+        0.0
+      ],
+      "Axis": [
+        1,
+        0,
+        0
+      ],
+      "LimitsDeg": [
+        -170,
+        170
+      ],
+      "LimitsRad": [
+        -2.967059728,
+        2.967059728
+      ],
+      "GearRatio": 5.18,
+      "Efficiency": 0.9,
+      "EffortLimitNm": 0.2611,
+      "VelocityLimitRadS": 18.1946
+    },
+    {
+      "Index": 5,
+      "Name": "J5_WristPitch",
+      "Parent": "WristRoll",
+      "Child": "WristPitch",
+      "OriginXyzM": [
+        0.033,
+        0.021,
+        0.0
+      ],
+      "Axis": [
+        0,
+        1,
+        0
+      ],
+      "LimitsDeg": [
+        -100,
+        100
+      ],
+      "LimitsRad": [
+        -1.745329252,
+        1.745329252
+      ],
+      "GearRatio": 26.85,
+      "Efficiency": 0.81,
+      "EffortLimitNm": 1.2179,
+      "VelocityLimitRadS": 3.5102
+    },
+    {
+      "Index": 6,
+      "Name": "J6_ToolRoll",
+      "Parent": "WristPitch",
+      "Child": "ToolCarrier",
+      "OriginXyzM": [
+        0.044,
+        0.01,
+        0.0
+      ],
+      "Axis": [
+        1,
+        0,
+        0
+      ],
+      "LimitsDeg": [
+        -170,
+        170
+      ],
+      "LimitsRad": [
+        -2.967059728,
+        2.967059728
+      ],
+      "GearRatio": 8.0,
+      "Efficiency": 0.86,
+      "EffortLimitNm": 0.2202,
+      "VelocityLimitRadS": 11.781
+    }
+  ],
+  "JointsTrackB": [
+    {
+      "Index": 1,
+      "Name": "J1_BaseYaw",
+      "Parent": "Base",
+      "Child": "Turret",
+      "OriginXyzM": [
+        0.0,
+        0.0,
+        0.042
+      ],
+      "Axis": [
+        0,
+        0,
+        1
+      ],
+      "LimitsDeg": [
+        -160,
+        160
+      ],
+      "LimitsRad": [
+        -2.792526803,
+        2.792526803
+      ],
+      "GearRatio": 19.19,
+      "Efficiency": 0.77,
+      "EffortLimitNm": 2.1278,
+      "VelocityLimitRadS": 4.9113
+    },
+    {
+      "Index": 2,
+      "Name": "J2_Shoulder",
+      "Parent": "Turret",
+      "Child": "UpperArm",
+      "OriginXyzM": [
+        0.0,
+        0.025,
+        0.083
+      ],
+      "Axis": [
+        0,
+        1,
+        0
+      ],
+      "LimitsDeg": [
+        -75,
+        95
+      ],
+      "LimitsRad": [
+        -1.308996939,
+        1.658062789
+      ],
+      "GearRatio": 40.0,
+      "Efficiency": 0.855,
+      "EffortLimitNm": 7.6608,
+      "VelocityLimitRadS": 2.3562
+    },
+    {
+      "Index": 3,
+      "Name": "J3_Elbow",
+      "Parent": "UpperArm",
+      "Child": "Forearm",
+      "OriginXyzM": [
+        0.0,
+        0.024,
+        0.17
+      ],
+      "Axis": [
+        0,
+        1,
+        0
+      ],
+      "LimitsDeg": [
+        -110,
+        105
+      ],
+      "LimitsRad": [
+        -1.919862177,
+        1.832595715
+      ],
+      "GearRatio": 13.73,
+      "Efficiency": 0.8,
+      "EffortLimitNm": 3.0,
+      "VelocityLimitRadS": 6.8644
+    },
+    {
+      "Index": 4,
+      "Name": "J4_ForearmRoll",
+      "Parent": "Forearm",
+      "Child": "WristRoll",
+      "OriginXyzM": [
+        0.155,
+        0.012,
+        0.0
+      ],
+      "Axis": [
+        1,
+        0,
+        0
+      ],
+      "LimitsDeg": [
+        -170,
+        170
+      ],
+      "LimitsRad": [
+        -2.967059728,
+        2.967059728
+      ],
+      "GearRatio": 5.18,
+      "Efficiency": 0.9,
+      "EffortLimitNm": 0.2611,
+      "VelocityLimitRadS": 18.1946
+    },
+    {
+      "Index": 5,
+      "Name": "J5_WristPitch",
+      "Parent": "WristRoll",
+      "Child": "WristPitch",
+      "OriginXyzM": [
+        0.033,
+        0.021,
+        0.0
+      ],
+      "Axis": [
+        0,
+        1,
+        0
+      ],
+      "LimitsDeg": [
+        -100,
+        100
+      ],
+      "LimitsRad": [
+        -1.745329252,
+        1.745329252
+      ],
+      "GearRatio": 26.85,
+      "Efficiency": 0.81,
+      "EffortLimitNm": 1.2179,
+      "VelocityLimitRadS": 3.5102
+    },
+    {
+      "Index": 6,
+      "Name": "J6_ToolRoll",
+      "Parent": "WristPitch",
+      "Child": "ToolCarrier",
+      "OriginXyzM": [
+        0.044,
+        0.01,
+        0.0
+      ],
+      "Axis": [
+        1,
+        0,
+        0
+      ],
+      "LimitsDeg": [
+        -170,
+        170
+      ],
+      "LimitsRad": [
+        -2.967059728,
+        2.967059728
+      ],
+      "GearRatio": 8.0,
+      "Efficiency": 0.86,
+      "EffortLimitNm": 0.2202,
+      "VelocityLimitRadS": 11.781
+    }
+  ],
+  "SoeBoundsSummary": {
+    "PayloadRangeGrams_SystemSim": {
+      "VerifiedPassBandG": [
+        80,
+        220
+      ],
+      "LowerLimitReason": "50 g (0.49 N) trips SupportedTableNormalN = 0.65 N (min >= 67 g)",
+      "UpperDesignRatingG": 200,
+      "J2RmsAt200g_TaskWindow_Nm": 0.2,
+      "PowerLossHeld220g": false
+    },
+    "ThermalContinuousReach_TrackA_20to1_Mm": {
+      "Payload_0g": 260.0,
+      "Payload_120g": 245.0,
+      "Payload_200g": 235.0,
+      "RequiresShapedFoldedTransfer": true
+    },
+    "ThermalContinuousReach_TrackB_40to1_Mm": {
+      "Payload_0_to_200g": 355.0,
+      "WorkspaceCoveragePct": 100.0,
+      "J2RmsTorqueNm": 0.097678
+    },
+    "FingerPadStaticFrictionMu": {
+      "PassMin_120g": 0.2,
+      "PassMin_200g": 0.25,
+      "RecommendedDesignMin": 0.35
+    },
+    "LeadScrewSelfLockFrictionMu": {
+      "CriticalThreshold": 0.0878,
+      "SafeDryBronzeTiRange": [
+        0.1,
+        0.16
+      ],
+      "GreasedFailureSimulation": {
+        "Passed": false,
+        "CubeDropMm": 103.725
+      }
+    },
+    "SupplyBusVoltageV": {
+      "VerifiedNominalPassRangeV": [
+        22.8,
+        25.2
+      ],
+      "MinPassingLowLineV": 22.8,
+      "LowLineTripCase22p2V": "FAIL_BrownoutOrEncoderTrip",
+      "PowerLossHoldUpMs_at_22p8V": 74,
+      "BrakeLeadMs_at_22p8V": 10
+    },
+    "CombinedWorstCaseCorner_200g_Mu0p30_22p8V": {
+      "NominalPassed": true,
+      "NominalFinalXYErrMm": 0.361,
+      "PowerLossPassed": false,
+      "PowerLossDropMm": 5.56
+    },
+    "StructuralBoundaries_B2": {
+      "ToolCarrier_XY_ShockSF": 4.35,
+      "ToolCarrier_Z_ShockSF_Warning": 3.19,
+      "ToolCarrier_CNC6061_ShockSF": 16.01,
+      "WristPitch_ShockSF": 2.99,
+      "GT3MotorPlate_ShockSF": 18.53,
+      "Payload120g_TipDroopMm": 0.4233,
+      "FirstNaturalFrequencyHz_120g": 8.68
+    }
+  }
+}

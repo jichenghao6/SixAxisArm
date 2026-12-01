@@ -1,0 +1,110 @@
+{
+  "TrajectorySampleCount": 891,
+  "MinTableClearanceMm": {
+    "J1": 6.0,
+    "J6": 91.3,
+    "Gripper": 34.84
+  },
+  "PickPlaceMinClearanceMm": {
+    "J1_Outrigger_vs_TurretOverhang": 5.33,
+    "J6_Motor_vs_Forearm_J4Hub": 40.03,
+    "J6_Motor_vs_WristRollBody": 7.0,
+    "J6_Motor_vs_J5_Drive": 18.0,
+    "J6_Motor_vs_ToolCarrierYoke": 1.6,
+    "Gripper_Motor_vs_J6_Motor": 42.88,
+    "Gripper_Motor_vs_WristPitch": 38.76,
+    "Gripper_Motor_vs_J5_Drive": 51.25
+  },
+  "SingleAxisFullSweepMinClearanceMm": {
+    "J1_Outrigger_vs_TurretOverhang": 5.33,
+    "J6_Motor_vs_Forearm_J4Hub": 1.0,
+    "J6_Motor_vs_WristRollBody": 7.0,
+    "J6_Motor_vs_J5_Drive": 18.0,
+    "J6_Motor_vs_ToolCarrierYoke": 1.6,
+    "Gripper_Motor_vs_J6_Motor": 28.5,
+    "Gripper_Motor_vs_WristPitch": 35.8,
+    "Gripper_Motor_vs_J5_Drive": 51.2
+  },
+  "CommercialSelection": {
+    "J1": {
+      "MotorGearbox": "STEPPERONLINE 14HS13-0804S-PG19 (NEMA 14, 19.19:1 planetary + 1:1 miter)",
+      "GearRatioPlanetary": 19.19,
+      "BevelStageRatio": 1.0,
+      "TotalRatio": 19.19,
+      "Efficiency": 0.77,
+      "MotorHoldingNm": 0.18,
+      "PeakMotorTorqueNm": 0.144,
+      "OutputLimitNm": 3.0,
+      "GearboxMaxPermissibleNm": 3.0,
+      "GearboxMomentPermissibleNm": 5.0,
+      "MotorGearboxMassKg": 0.32,
+      "MiterBevelAndShaftMassKg": 0.088,
+      "EncoderMassKg": 0.025,
+      "FrameMm": "35 x 35",
+      "StackLengthMm": {
+        "MiterCoupling": 25.0,
+        "Gearbox": 35.8,
+        "Motor": 34.0,
+        "Encoder": 9.5
+      },
+      "RotorInertiaKgM2": 3.4e-06,
+      "TorqueConstantNmPerA": 0.225,
+      "RatedCurrentA": 0.8,
+      "PhaseResistanceOhm": 6.8
+    },
+    "J6": {
+      "Motor": "STEPPERONLINE 8HS15-0604S (NEMA 8, 20x20x38 mm) + 8.00:1 2-stage spur",
+      "GearTrain": "m=0.55 mm hardened steel 2-stage spur (15T->45T x 15T->40T)",
+      "TotalRatio": 8.0,
+      "Efficiency": 0.86,
+      "MotorHoldingNm": 0.04,
+      "PeakMotorTorqueNm": 0.032,
+      "OutputLimitNm": 0.275,
+      "MotorMassKg": 0.08,
+      "EncoderAndGearTrainMassKg": 0.049,
+      "FrameMm": "20 x 20",
+      "StackLengthMm": {
+        "Motor": 38.0,
+        "Encoder": 8.0,
+        "SpurBay": 18.0
+      },
+      "RotorInertiaKgM2": 1.1e-06,
+      "TorqueConstantNmPerA": 0.067,
+      "RatedCurrentA": 0.6,
+      "PhaseResistanceOhm": 10.0
+    },
+    "Gripper": {
+      "Motor": "STEPPERONLINE 11HS12-0674S (NEMA 11, 28x28x31.5 mm direct drive)",
+      "Screw": "DIN 103 Tr8x2 L/R opposed trapezoidal screw (4.0 mm/rev total closing, lambda=5.2 deg, self-locking dry/bronze)",
+      "LeadMPerTurn": 0.004,
+      "Efficiency": 0.35,
+      "MotorHoldingNm": 0.07,
+      "PeakMotorTorqueNm": 0.056,
+      "TotalForceLimitN": 28.0,
+      "MotorMassKg": 0.11,
+      "ScrewNutsCouplerEncoderMassKg": 0.087,
+      "FrameMm": "28 x 28",
+      "StackLengthMm": {
+        "Encoder": 9.0,
+        "Motor": 31.5,
+        "Coupler": 14.0,
+        "ActiveScrew": 89.6
+      },
+      "RotorInertiaKgM2": 9e-07,
+      "TorqueConstantNmPerA": 0.104,
+      "RatedCurrentA": 0.67,
+      "PhaseResistanceOhm": 5.6
+    },
+    "VendorSources": [
+      "https://www.omc-stepperonline.com/nema-14-stepper-motor-bipolar-l-34mm-w-gear-ratio-19-1-planetary-gearbox-14hs13-0804s-pg19",
+      "https://www.omc-stepperonline.com/nema-8-bipolar-1-8deg-4ncm-5-67oz-in-0-6a-10v-20x20x38mm-4-wires-8hs15-0604s",
+      "https://www.omc-stepperonline.com/nema-11-bipolar-1-8deg-7ncm-9-9oz-in-0-67a-3-8v-28x28x32mm-4-wires-11hs12-0674s"
+    ],
+    "EngineeringNotes": [
+      "J1 bevel stage (24T 1:1), J6 2-stage spur stage (15T->45T x 15T->40T, m=0.55 mm), and compact rear encoders are custom integrated mechanical assemblies pairing with standard catalog motors.",
+      "DIN 103 Tr8x2 L/R screw self-locking (helix angle 5.2 deg < sliding friction angle 8.2-9.4 deg) applies under dry/medium-friction bronze contact; boundary-lubricated grease must be evaluated separately if vibration holding is required.",
+      "Distal lightweighting: ToolCarrier_J6Yoke uses PA12-CF15 carbon-fiber reinforced nylon (1350 kg/m^3, ~25.6 g) and Gripper_Tr8x2_LeadScrew uses Ti-6Al-4V (4430 kg/m^3, ~22.6 g) to save 42.9 g at the end effector so J2 continuous motor RMS stays safely < 0.200 N*m."
+    ]
+  },
+  "Passes": true
+}

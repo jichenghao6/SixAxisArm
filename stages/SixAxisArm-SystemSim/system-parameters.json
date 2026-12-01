@@ -1,0 +1,68 @@
+{
+  "Scope": "Single workcell and calibrated absolute-encoder home pose with multi-axis power-off holding brakes, self-locking gripper screw, and brownout brake-before-disable sequencing.",
+  "SampleTimeS": 0.002,
+  "HomeOffsetDeg": [3, -3, 4, 2, -3, 4],
+  "HomeMotionS": 1.15,
+  "HomeAngleToleranceDeg": 0.35,
+  "HomeRateToleranceDegS": 2.5,
+  "StableDwellS": 0.08,
+  "HomeTimeoutS": 3.0,
+  "GripNormalEachN": 2.0,
+  "ReleasedNormalEachN": 0.25,
+  "SupportedTableNormalN": 0.65,
+  "ContactConfirmationTimeoutS": 0.55,
+  "LostGripToleranceS": 0.02,
+  "HealthyBusV": 22.5,
+  "BrownoutBrakeV": 22.0,
+  "BrownoutSamples": 3,
+  "BrakeHoldOffS": 0.060,
+  "FullTorqueVoltageV": 19.0,
+  "LegacyFullTorqueVoltageV": 22.5,
+  "RecoveryBusV": 22.5,
+  "RecoverySamples": 15,
+  "PreTorqueHoldS": 0.060,
+  "BrakeReleaseSettleS": 0.040,
+  "BlendToPathS": 0.40,
+  "RecoverySpeedScale": 0.75,
+  "ReturnHomeS": 1.30,
+  "PowerCutTaskTimeS": 4.05,
+  "ClosedSupplyContactOhm": 0.003,
+  "PrechargeSupplyOhm": 2.5,
+  "PrechargeDurationS": 0.150,
+  "PrechargeBypassV": 22.8,
+  "BrakeReleaseDelayS": 0.016,
+  "OpenSupplyContactOhm": 1000000,
+  "NormalStopTimeS": 10.9,
+  "PowerLossStopTimeS": 7.0,
+  "ActiveOpenForceEachN": 3.0,
+  "GripperSelfLock": {
+    "HoldForceN": 45.0,
+    "StiffnessNPerM": 70000.0,
+    "DampingNsPerM": 390.0,
+    "OpenStopPosM": 0.0002
+  },
+  "Brakes": {
+    "J2CoilPowerW": 5.5,
+    "J3": {
+      "DelayS": 0.050,
+      "MotorRatedNm": 0.32,
+      "StiffnessNmPerRad": 180.0,
+      "DampingNmPerRadS": 2.2,
+      "CoilPowerW": 6.1
+    },
+    "J4": {
+      "DelayS": 0.050,
+      "MotorRatedNm": 0.06,
+      "StiffnessNmPerRad": 16.0,
+      "DampingNmPerRadS": 0.22,
+      "CoilPowerW": 1.4
+    },
+    "J5": {
+      "DelayS": 0.050,
+      "MotorRatedNm": 0.06,
+      "StiffnessNmPerRad": 35.0,
+      "DampingNmPerRadS": 0.45,
+      "CoilPowerW": 1.4
+    }
+  }
+}

@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="utf-8"?>
+<robot name="SixAxisArm">
+  <link name="World" />
+  <material name="mat_Base">
+    <color rgba="0.170 0.210 0.250 1.0" />
+  </material>
+  <material name="mat_Turret">
+    <color rgba="0.910 0.430 0.100 1.0" />
+  </material>
+  <material name="mat_UpperArm">
+    <color rgba="0.910 0.430 0.100 1.0" />
+  </material>
+  <material name="mat_Forearm">
+    <color rgba="0.910 0.430 0.100 1.0" />
+  </material>
+  <material name="mat_WristRoll">
+    <color rgba="0.210 0.260 0.310 1.0" />
+  </material>
+  <material name="mat_WristPitch">
+    <color rgba="0.910 0.430 0.100 1.0" />
+  </material>
+  <material name="mat_ToolCarrier">
+    <color rgba="0.210 0.260 0.310 1.0" />
+  </material>
+  <material name="mat_Finger">
+    <color rgba="0.570 0.650 0.710 1.0" />
+  </material>
+  <link name="Base">
+    <inertial>
+      <origin xyz="0.0186522418753 -8.18951903594e-06 0.0151488601231" rpy="0 0 0" />
+      <mass value="1.88748337139" />
+      <inertia ixx="0.002712299783" ixy="-1.73146244277e-06" ixz="-0.000313546149883" iyy="0.00630608906507" iyz="-7.9004714597e-08" izz="0.00860818591092" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/Base.stl" />
+      </geometry>
+      <material name="mat_Base" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/Base.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="BaseWeld" type="fixed">
+    <parent link="World" />
+    <child link="Base" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <link name="Turret">
+    <inertial>
+      <origin xyz="1.73344152689e-05 -0.101899931018 0.0337057647107" rpy="0 0 0" />
+      <mass value="2.25280606507" />
+      <inertia ixx="0.0199767096014" ixy="7.86080495013e-06" ixz="8.1620557308e-08" iyy="0.00200344884322" iyz="4.16440918247e-05" izz="0.0191463026514" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/Turret.stl" />
+      </geometry>
+      <material name="mat_Turret" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/Turret.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J1_BaseYaw" type="revolute">
+    <parent link="Base" />
+    <child link="Turret" />
+    <origin xyz="0 0 0.042" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-2.79252680319" upper="2.79252680319" effort="2.12779" velocity="4.9113" />
+    <dynamics damping="0.011" friction="0.022" />
+  </joint>
+  <link name="UpperArm">
+    <inertial>
+      <origin xyz="-1.49802709473e-19 -0.0314180433852 0.101670072906" rpy="0 0 0" />
+      <mass value="1.08563006934" />
+      <inertia ixx="0.00827209977641" ixy="9.74087889342e-21" ixz="-3.30342849429e-20" iyy="0.0069185243025" iyz="0.00121629100529" izz="0.00161687496859" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/UpperArm.stl" />
+      </geometry>
+      <material name="mat_UpperArm" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/UpperArm.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J2_Shoulder" type="revolute">
+    <parent link="Turret" />
+    <child link="UpperArm" />
+    <origin xyz="0 0.025 0.083" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1.308996939" upper="1.65806278939" effort="5.985" velocity="4.71239" />
+    <dynamics damping="0.035" friction="0.16" />
+  </joint>
+  <link name="Forearm">
+    <inertial>
+      <origin xyz="0.0709133201914 0.0134909367532 -3.75876392298e-07" rpy="0 0 0" />
+      <mass value="0.343511613333" />
+      <inertia ixx="6.24091133757e-05" ixy="3.45541763828e-05" ixz="4.57769353255e-09" iyy="0.000967439882043" iyz="-1.92506631443e-10" izz="0.000957065270485" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/Forearm.stl" />
+      </geometry>
+      <material name="mat_Forearm" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/Forearm.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J3_Elbow" type="revolute">
+    <parent link="UpperArm" />
+    <child link="Forearm" />
+    <origin xyz="0 0.024 0.17" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1.91986217719" upper="1.83259571459" effort="3" velocity="6.86437" />
+    <dynamics damping="0.012" friction="0.034" />
+  </joint>
+  <link name="WristRoll">
+    <inertial>
+      <origin xyz="0.0296659980569 -0.0366187419462 -5.44195389837e-07" rpy="0 0 0" />
+      <mass value="0.270157956375" />
+      <inertia ixx="0.000272572326984" ixy="3.53158889077e-05" ixz="4.90160679434e-10" iyy="5.18981890122e-05" iyz="-7.10734533991e-10" izz="0.000290590805127" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/WristRoll.stl" />
+      </geometry>
+      <material name="mat_WristRoll" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/WristRoll.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J4_ForearmRoll" type="revolute">
+    <parent link="Forearm" />
+    <child link="WristRoll" />
+    <origin xyz="0.155 0.012 0" rpy="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-2.96705972839" upper="2.96705972839" effort="0.261072" velocity="18.1946" />
+    <dynamics damping="0.004" friction="0.011" />
+  </joint>
+  <link name="WristPitch">
+    <inertial>
+      <origin xyz="0.0131096034975 0.0102218410092 0.0192508897917" rpy="0 0 0" />
+      <mass value="0.162652788494" />
+      <inertia ixx="5.40784856772e-05" ixy="3.83282013785e-06" ixz="3.61823924285e-06" iyy="8.02372477272e-05" iyz="1.41560191924e-06" izz="4.67971853997e-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/WristPitch.stl" />
+      </geometry>
+      <material name="mat_WristPitch" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/WristPitch.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J5_WristPitch" type="revolute">
+    <parent link="WristRoll" />
+    <child link="WristPitch" />
+    <origin xyz="0.033 0.021 0" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1.74532925199" upper="1.74532925199" effort="1.21792" velocity="3.51016" />
+    <dynamics damping="0.005" friction="0.014" />
+  </joint>
+  <link name="ToolCarrier">
+    <inertial>
+      <origin xyz="0.0350562936683 -0.0446292293917 5.7490460298e-19" rpy="0 0 0" />
+      <mass value="0.276988900869" />
+      <inertia ixx="0.000742830411401" ixy="5.24953960257e-05" ixz="6.61744490042e-22" iyy="6.75072780739e-05" iyz="-1.24407964128e-21" izz="0.000768674651846" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/ToolCarrier.stl" />
+      </geometry>
+      <material name="mat_ToolCarrier" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/ToolCarrier.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J6_ToolRoll" type="revolute">
+    <parent link="WristPitch" />
+    <child link="ToolCarrier" />
+    <origin xyz="0.044 0.01 0" rpy="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-2.96705972839" upper="2.96705972839" effort="0.22016" velocity="11.781" />
+    <dynamics damping="0.003" friction="0.006" />
+  </joint>
+  <link name="JawLeft">
+    <inertial>
+      <origin xyz="0.00896171178084 -0.000366604987729 -1.05243917568e-10" rpy="0 0 0" />
+      <mass value="0.0453388583275" />
+      <inertia ixx="4.00429787258e-06" ixy="-7.61759125532e-07" ixz="-4.32939563008e-13" iyy="1.22593558629e-05" iyz="-2.25182455658e-13" izz="1.06783110777e-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/JawLeft.stl" />
+      </geometry>
+      <material name="mat_Finger" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/JawLeft.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="JawLeftJoint" type="prismatic">
+    <parent link="ToolCarrier" />
+    <child link="JawLeft" />
+    <origin xyz="0.035 0.034 0" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit lower="-0.001" upper="0.024" effort="14.0" velocity="0.06" />
+  </joint>
+  <link name="JawRight">
+    <inertial>
+      <origin xyz="0.00896171178084 0.000366604987729 1.05243917239e-10" rpy="0 0 0" />
+      <mass value="0.0453388583275" />
+      <inertia ixx="4.00429787258e-06" ixy="7.61759125532e-07" ixz="4.32939562731e-13" iyy="1.22593558629e-05" iyz="-2.25182455689e-13" izz="1.06783110777e-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/JawRight.stl" />
+      </geometry>
+      <material name="mat_Finger" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/JawRight.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="JawRightJoint" type="prismatic">
+    <parent link="ToolCarrier" />
+    <child link="JawRight" />
+    <origin xyz="0.035 -0.034 0" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-0.001" upper="0.024" effort="14.0" velocity="0.06" />
+    <mimic joint="JawLeftJoint" multiplier="1.0" offset="0.0" />
+  </joint>
+  <link name="tool0" />
+  <joint name="Tool0Weld" type="fixed">
+    <parent link="ToolCarrier" />
+    <child link="tool0" />
+    <origin xyz="0.059 0 0" rpy="0 0 0" />
+  </joint>
+</robot>

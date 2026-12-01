@@ -1,0 +1,3982 @@
+{
+  "Links": [
+    {
+      "Name": "Base",
+      "Origin": [
+        0,
+        0,
+        0
+      ],
+      "Color": [
+        0.1,
+        0.13,
+        0.17
+      ],
+      "Density": 2700,
+      "Shapes": [
+        {
+          "Name": "Footplate_4x_clearance",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            0.0,
+            0.009
+          ],
+          "Size": [
+            0.164,
+            0.148,
+            0.018
+          ],
+          "Axis": 2,
+          "Radius": 0.012,
+          "Holes": [
+            {
+              "Center": [
+                -0.063,
+                -0.054,
+                0.0
+              ],
+              "Radius": 0.0045
+            },
+            {
+              "Center": [
+                -0.063,
+                0.054,
+                0.0
+              ],
+              "Radius": 0.0045
+            },
+            {
+              "Center": [
+                0.063,
+                -0.054,
+                0.0
+              ],
+              "Radius": 0.0045
+            },
+            {
+              "Center": [
+                0.063,
+                0.054,
+                0.0
+              ],
+              "Radius": 0.0045
+            }
+          ]
+        },
+        {
+          "Name": "Base_hub",
+          "Kind": "Cylinder",
+          "Center": [
+            0,
+            0,
+            0.024
+          ],
+          "Size": [
+            0.052,
+            0.016
+          ],
+          "Axis": 2
+        },
+        {
+          "Name": "J1_Pilot",
+          "Kind": "Cylinder",
+          "Center": [
+            0,
+            0,
+            0.036
+          ],
+          "Size": [
+            0.03,
+            0.012
+          ],
+          "Axis": 2
+        }
+      ]
+    },
+    {
+      "Name": "Turret",
+      "Origin": [
+        0,
+        0,
+        0.042
+      ],
+      "Color": [
+        0.8,
+        0.24,
+        0.055
+      ],
+      "Density": 1600,
+      "Shapes": [
+        {
+          "Name": "J1_Bearing",
+          "Kind": "Cylinder",
+          "Center": [
+            0,
+            0,
+            0.013
+          ],
+          "Size": [
+            0.044,
+            0.026
+          ],
+          "Axis": 2
+        },
+        {
+          "Name": "Shoulder_cast_support",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            -0.009,
+            0.05
+          ],
+          "Size": [
+            0.066,
+            0.046,
+            0.055
+          ],
+          "Axis": 2,
+          "Radius": 0.009,
+          "Holes": []
+        },
+        {
+          "Name": "J2_Pilot",
+          "Kind": "Cylinder",
+          "Center": [
+            0,
+            0.001,
+            0.083
+          ],
+          "Size": [
+            0.03,
+            0.048
+          ],
+          "Axis": 1
+        }
+      ]
+    },
+    {
+      "Name": "UpperArm",
+      "Origin": [
+        0,
+        0.025,
+        0.125
+      ],
+      "Color": [
+        0.8,
+        0.24,
+        0.055
+      ],
+      "Density": 1400,
+      "Shapes": [
+        {
+          "Name": "J2_Bearing",
+          "Kind": "Cylinder",
+          "Center": [
+            0,
+            0.011,
+            0
+          ],
+          "Size": [
+            0.027,
+            0.022
+          ],
+          "Axis": 1
+        },
+        {
+          "Name": "Upper_cast_web",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            0.012,
+            0.085
+          ],
+          "Size": [
+            0.046,
+            0.023,
+            0.155
+          ],
+          "Axis": 2,
+          "Radius": 0.009,
+          "Holes": []
+        },
+        {
+          "Name": "J3_Pilot",
+          "Kind": "Cylinder",
+          "Center": [
+            0,
+            0.013,
+            0.17
+          ],
+          "Size": [
+            0.023,
+            0.022
+          ],
+          "Axis": 1
+        }
+      ]
+    },
+    {
+      "Name": "Forearm",
+      "Origin": [
+        0,
+        0.049,
+        0.295
+      ],
+      "Color": [
+        0.8,
+        0.24,
+        0.055
+      ],
+      "Density": 1450,
+      "Shapes": [
+        {
+          "Name": "J3_Bearing",
+          "Kind": "Cylinder",
+          "Center": [
+            0,
+            0.011,
+            0
+          ],
+          "Size": [
+            0.022,
+            0.022
+          ],
+          "Axis": 1
+        },
+        {
+          "Name": "Forearm_cast_web",
+          "Kind": "RoundRect",
+          "Center": [
+            0.074,
+            0.012,
+            0.0
+          ],
+          "Size": [
+            0.14,
+            0.022,
+            0.034
+          ],
+          "Axis": 2,
+          "Radius": 0.009,
+          "Holes": []
+        },
+        {
+          "Name": "J4_Pilot",
+          "Kind": "Cylinder",
+          "Center": [
+            0.142,
+            0.012,
+            0
+          ],
+          "Size": [
+            0.02,
+            0.026
+          ],
+          "Axis": 0
+        }
+      ]
+    },
+    {
+      "Name": "WristRoll",
+      "Origin": [
+        0.155,
+        0.061,
+        0.295
+      ],
+      "Color": [
+        0.1,
+        0.13,
+        0.17
+      ],
+      "Density": 1800,
+      "Shapes": [
+        {
+          "Name": "J4_Bearing",
+          "Kind": "Cylinder",
+          "Center": [
+            0.013,
+            0,
+            0
+          ],
+          "Size": [
+            0.018,
+            0.026
+          ],
+          "Axis": 0
+        },
+        {
+          "Name": "J5_Pilot",
+          "Kind": "Cylinder",
+          "Center": [
+            0.033,
+            0.008,
+            0
+          ],
+          "Size": [
+            0.016,
+            0.026
+          ],
+          "Axis": 1
+        }
+      ]
+    },
+    {
+      "Name": "WristPitch",
+      "Origin": [
+        0.188,
+        0.082,
+        0.295
+      ],
+      "Color": [
+        0.8,
+        0.24,
+        0.055
+      ],
+      "Density": 1750,
+      "Shapes": [
+        {
+          "Name": "J5_Bearing",
+          "Kind": "Cylinder",
+          "Center": [
+            0,
+            0.01,
+            0
+          ],
+          "Size": [
+            0.015,
+            0.02
+          ],
+          "Axis": 1
+        },
+        {
+          "Name": "Pitch_cast_web",
+          "Kind": "RoundRect",
+          "Center": [
+            0.021,
+            0.01,
+            0.0
+          ],
+          "Size": [
+            0.029,
+            0.016,
+            0.023
+          ],
+          "Axis": 2,
+          "Radius": 0.005,
+          "Holes": []
+        },
+        {
+          "Name": "J6_Pilot",
+          "Kind": "Cylinder",
+          "Center": [
+            0.034,
+            0.01,
+            0
+          ],
+          "Size": [
+            0.015,
+            0.02
+          ],
+          "Axis": 0
+        }
+      ]
+    },
+    {
+      "Name": "ToolCarrier",
+      "Origin": [
+        0.232,
+        0.092,
+        0.295
+      ],
+      "Color": [
+        0.1,
+        0.13,
+        0.17
+      ],
+      "Density": 1850,
+      "Shapes": [
+        {
+          "Name": "J6_Bearing",
+          "Kind": "Cylinder",
+          "Center": [
+            0.012,
+            0,
+            0
+          ],
+          "Size": [
+            0.014,
+            0.024
+          ],
+          "Axis": 0
+        },
+        {
+          "Name": "Gripper_backplate",
+          "Kind": "RoundRect",
+          "Center": [
+            0.015,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.014,
+            0.108,
+            0.037
+          ],
+          "Axis": 0,
+          "Radius": 0.007,
+          "Holes": []
+        }
+      ]
+    }
+  ],
+  "Joints": [
+    {
+      "Name": "J1_BaseYaw",
+      "Parent": "Base",
+      "Child": "Turret",
+      "Axis": 2,
+      "LimitsDeg": [
+        -160,
+        160
+      ]
+    },
+    {
+      "Name": "J2_Shoulder",
+      "Parent": "Turret",
+      "Child": "UpperArm",
+      "Axis": 1,
+      "LimitsDeg": [
+        -75,
+        95
+      ]
+    },
+    {
+      "Name": "J3_Elbow",
+      "Parent": "UpperArm",
+      "Child": "Forearm",
+      "Axis": 1,
+      "LimitsDeg": [
+        -110,
+        105
+      ]
+    },
+    {
+      "Name": "J4_ForearmRoll",
+      "Parent": "Forearm",
+      "Child": "WristRoll",
+      "Axis": 0,
+      "LimitsDeg": [
+        -170,
+        170
+      ]
+    },
+    {
+      "Name": "J5_WristPitch",
+      "Parent": "WristRoll",
+      "Child": "WristPitch",
+      "Axis": 1,
+      "LimitsDeg": [
+        -100,
+        100
+      ]
+    },
+    {
+      "Name": "J6_ToolRoll",
+      "Parent": "WristPitch",
+      "Child": "ToolCarrier",
+      "Axis": 0,
+      "LimitsDeg": [
+        -170,
+        170
+      ]
+    }
+  ],
+  "Fingers": [
+    [
+      0.035,
+      0.034,
+      0
+    ],
+    [
+      0.035,
+      -0.034,
+      0
+    ]
+  ],
+  "HardwareParts": [
+    {
+      "Name": "BoltM4",
+      "Origin": [
+        0,
+        0,
+        0
+      ],
+      "Color": [
+        0.39,
+        0.43,
+        0.48
+      ],
+      "Density": 7850,
+      "Material": "Steel",
+      "Shapes": [
+        {
+          "Name": "M4_shank",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            -0.003
+          ],
+          "Size": [
+            0.00195,
+            0.0062
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "M4_hex_head",
+          "Kind": "Hex",
+          "Center": [
+            0.0,
+            0.0,
+            0.0015
+          ],
+          "Size": [
+            0.0036,
+            0.0032
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": []
+        }
+      ]
+    },
+    {
+      "Name": "BoltM3",
+      "Origin": [
+        0,
+        0,
+        0
+      ],
+      "Color": [
+        0.39,
+        0.43,
+        0.48
+      ],
+      "Density": 7850,
+      "Material": "Steel",
+      "Shapes": [
+        {
+          "Name": "M3_shank",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            -0.002
+          ],
+          "Size": [
+            0.00145,
+            0.0043
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "M3_hex_head",
+          "Kind": "Hex",
+          "Center": [
+            0.0,
+            0.0,
+            0.00105
+          ],
+          "Size": [
+            0.0025,
+            0.0024
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": []
+        }
+      ]
+    },
+    {
+      "Name": "BaseWasher",
+      "Origin": [
+        0,
+        0,
+        0
+      ],
+      "Color": [
+        0.61,
+        0.66,
+        0.71
+      ],
+      "Density": 7850,
+      "Material": "Steel",
+      "Shapes": [
+        {
+          "Name": "Hardened_washer",
+          "Kind": "Tube",
+          "Center": [
+            0.0,
+            0.0,
+            0.0007
+          ],
+          "Size": [
+            0.008,
+            0.0014,
+            0.00445
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": []
+        }
+      ]
+    },
+    {
+      "Name": "BaseAnchor",
+      "Origin": [
+        0,
+        0,
+        0
+      ],
+      "Color": [
+        0.39,
+        0.43,
+        0.48
+      ],
+      "Density": 7850,
+      "Material": "Steel",
+      "Shapes": [
+        {
+          "Name": "Anchor_shank",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            -0.0074
+          ],
+          "Size": [
+            0.004,
+            0.015
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Anchor_head",
+          "Kind": "Hex",
+          "Center": [
+            0.0,
+            0.0,
+            0.002
+          ],
+          "Size": [
+            0.0071,
+            0.0041
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": []
+        }
+      ]
+    },
+    {
+      "Name": "YawSeal",
+      "Origin": [
+        0,
+        0,
+        0
+      ],
+      "Color": [
+        0.055,
+        0.062,
+        0.073
+      ],
+      "Density": 1150,
+      "Material": "Rubber",
+      "Shapes": [
+        {
+          "Name": "Dust_seal",
+          "Kind": "Tube",
+          "Center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.049,
+            0.008,
+            0.0303
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": []
+        }
+      ]
+    },
+    {
+      "Name": "YawTrim",
+      "Origin": [
+        0,
+        0,
+        0
+      ],
+      "Color": [
+        0.1,
+        0.13,
+        0.17
+      ],
+      "Density": 2700,
+      "Material": "Anodized",
+      "Shapes": [
+        {
+          "Name": "Upper_trim_ring",
+          "Kind": "Tube",
+          "Center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.0455,
+            0.0055,
+            0.0439
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": []
+        }
+      ]
+    },
+    {
+      "Name": "LargeJointCover",
+      "Origin": [
+        0,
+        0,
+        0
+      ],
+      "Color": [
+        0.1,
+        0.13,
+        0.17
+      ],
+      "Density": 2150,
+      "Material": "Anodized",
+      "Shapes": [
+        {
+          "Name": "Bolted_flange",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            0.002
+          ],
+          "Size": [
+            0.035,
+            0.004
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [
+            {
+              "Center": [
+                0.0242487113,
+                0.014,
+                0.0
+              ],
+              "Radius": 0.00215
+            },
+            {
+              "Center": [
+                0.0,
+                0.028,
+                0.0
+              ],
+              "Radius": 0.00215
+            },
+            {
+              "Center": [
+                -0.0242487113,
+                0.014,
+                0.0
+              ],
+              "Radius": 0.00215
+            },
+            {
+              "Center": [
+                -0.0242487113,
+                -0.014,
+                0.0
+              ],
+              "Radius": 0.00215
+            },
+            {
+              "Center": [
+                -0.0,
+                -0.028,
+                0.0
+              ],
+              "Radius": 0.00215
+            },
+            {
+              "Center": [
+                0.0242487113,
+                -0.014,
+                0.0
+              ],
+              "Radius": 0.00215
+            }
+          ]
+        },
+        {
+          "Name": "Bearing_cap",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            0.0066
+          ],
+          "Size": [
+            0.025,
+            0.0056
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Center_register",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            0.01
+          ],
+          "Size": [
+            0.0205,
+            0.002
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": []
+        }
+      ]
+    },
+    {
+      "Name": "LargeCenterPlug",
+      "Origin": [
+        0,
+        0,
+        0
+      ],
+      "Color": [
+        0.61,
+        0.66,
+        0.71
+      ],
+      "Density": 2700,
+      "Material": "Aluminum",
+      "Shapes": [
+        {
+          "Name": "Removable_register_plug",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            0.0006
+          ],
+          "Size": [
+            0.0195,
+            0.0012
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": []
+        }
+      ]
+    },
+    {
+      "Name": "MediumJointCover",
+      "Origin": [
+        0,
+        0,
+        0
+      ],
+      "Color": [
+        0.1,
+        0.13,
+        0.17
+      ],
+      "Density": 2150,
+      "Material": "Anodized",
+      "Shapes": [
+        {
+          "Name": "Bolted_flange",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            0.002
+          ],
+          "Size": [
+            0.027,
+            0.004
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [
+            {
+              "Center": [
+                0.0181865335,
+                0.0105,
+                0.0
+              ],
+              "Radius": 0.00215
+            },
+            {
+              "Center": [
+                0.0,
+                0.021,
+                0.0
+              ],
+              "Radius": 0.00215
+            },
+            {
+              "Center": [
+                -0.0181865335,
+                0.0105,
+                0.0
+              ],
+              "Radius": 0.00215
+            },
+            {
+              "Center": [
+                -0.0181865335,
+                -0.0105,
+                0.0
+              ],
+              "Radius": 0.00215
+            },
+            {
+              "Center": [
+                -0.0,
+                -0.021,
+                0.0
+              ],
+              "Radius": 0.00215
+            },
+            {
+              "Center": [
+                0.0181865335,
+                -0.0105,
+                0.0
+              ],
+              "Radius": 0.00215
+            }
+          ]
+        },
+        {
+          "Name": "Bearing_cap",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            0.0066
+          ],
+          "Size": [
+            0.017,
+            0.0056
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Center_register",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            0.01
+          ],
+          "Size": [
+            0.0125,
+            0.002
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": []
+        }
+      ]
+    },
+    {
+      "Name": "MediumCenterPlug",
+      "Origin": [
+        0,
+        0,
+        0
+      ],
+      "Color": [
+        0.61,
+        0.66,
+        0.71
+      ],
+      "Density": 2700,
+      "Material": "Aluminum",
+      "Shapes": [
+        {
+          "Name": "Removable_register_plug",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            0.0006
+          ],
+          "Size": [
+            0.0115,
+            0.0012
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": []
+        }
+      ]
+    },
+    {
+      "Name": "SmallJointCover",
+      "Origin": [
+        0,
+        0,
+        0
+      ],
+      "Color": [
+        0.1,
+        0.13,
+        0.17
+      ],
+      "Density": 2150,
+      "Material": "Anodized",
+      "Shapes": [
+        {
+          "Name": "Bolted_flange",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            0.002
+          ],
+          "Size": [
+            0.02,
+            0.004
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [
+            {
+              "Center": [
+                0.0133367912,
+                0.0077,
+                0.0
+              ],
+              "Radius": 0.00165
+            },
+            {
+              "Center": [
+                -0.0077,
+                0.0133367912,
+                0.0
+              ],
+              "Radius": 0.00165
+            },
+            {
+              "Center": [
+                -0.0133367912,
+                -0.0077,
+                0.0
+              ],
+              "Radius": 0.00165
+            },
+            {
+              "Center": [
+                0.0077,
+                -0.0133367912,
+                0.0
+              ],
+              "Radius": 0.00165
+            }
+          ]
+        },
+        {
+          "Name": "Bearing_cap",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            0.0066
+          ],
+          "Size": [
+            0.01,
+            0.0056
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Center_register",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            0.01
+          ],
+          "Size": [
+            0.0055,
+            0.002
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": []
+        }
+      ]
+    },
+    {
+      "Name": "SmallCenterPlug",
+      "Origin": [
+        0,
+        0,
+        0
+      ],
+      "Color": [
+        0.61,
+        0.66,
+        0.71
+      ],
+      "Density": 2700,
+      "Material": "Aluminum",
+      "Shapes": [
+        {
+          "Name": "Removable_register_plug",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            0.0006
+          ],
+          "Size": [
+            0.0045,
+            0.0012
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": []
+        }
+      ]
+    },
+    {
+      "Name": "UpperServicePanel",
+      "Origin": [
+        0,
+        0,
+        0
+      ],
+      "Color": [
+        0.1,
+        0.13,
+        0.17
+      ],
+      "Density": 2700,
+      "Material": "Anodized",
+      "Shapes": [
+        {
+          "Name": "Recessed_upper_panel",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            0.0,
+            0.00145
+          ],
+          "Size": [
+            0.124,
+            0.033,
+            0.0029
+          ],
+          "Axis": 2,
+          "Radius": 0.0045,
+          "Holes": [
+            {
+              "Center": [
+                -0.051,
+                -0.01,
+                0.0
+              ],
+              "Radius": 0.0017
+            },
+            {
+              "Center": [
+                -0.051,
+                0.01,
+                0.0
+              ],
+              "Radius": 0.0017
+            },
+            {
+              "Center": [
+                0.051,
+                -0.01,
+                0.0
+              ],
+              "Radius": 0.0017
+            },
+            {
+              "Center": [
+                0.051,
+                0.01,
+                0.0
+              ],
+              "Radius": 0.0017
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ForearmServicePanel",
+      "Origin": [
+        0,
+        0,
+        0
+      ],
+      "Color": [
+        0.1,
+        0.13,
+        0.17
+      ],
+      "Density": 2700,
+      "Material": "Anodized",
+      "Shapes": [
+        {
+          "Name": "Recessed_forearm_panel",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            0.0,
+            0.00145
+          ],
+          "Size": [
+            0.11,
+            0.025,
+            0.0029
+          ],
+          "Axis": 2,
+          "Radius": 0.004,
+          "Holes": [
+            {
+              "Center": [
+                -0.044,
+                -0.007,
+                0.0
+              ],
+              "Radius": 0.0017
+            },
+            {
+              "Center": [
+                -0.044,
+                0.007,
+                0.0
+              ],
+              "Radius": 0.0017
+            },
+            {
+              "Center": [
+                0.044,
+                -0.007,
+                0.0
+              ],
+              "Radius": 0.0017
+            },
+            {
+              "Center": [
+                0.044,
+                0.007,
+                0.0
+              ],
+              "Radius": 0.0017
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "GuideRod",
+      "Origin": [
+        0,
+        0,
+        0
+      ],
+      "Color": [
+        0.61,
+        0.66,
+        0.71
+      ],
+      "Density": 7850,
+      "Material": "Polished",
+      "Shapes": [
+        {
+          "Name": "Hardened_ground_6mm_shaft",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.003,
+            0.102
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        }
+      ]
+    },
+    {
+      "Name": "EndCheek",
+      "Origin": [
+        0,
+        0,
+        0
+      ],
+      "Color": [
+        0.61,
+        0.66,
+        0.71
+      ],
+      "Density": 2700,
+      "Material": "Aluminum",
+      "Shapes": [
+        {
+          "Name": "Cheek_with_guide_and_screw_bores",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.031,
+            0.008,
+            0.036
+          ],
+          "Axis": 1,
+          "Radius": 0.004,
+          "Holes": [
+            {
+              "Center": [
+                -0.0085,
+                0.0,
+                -0.01
+              ],
+              "Radius": 0.00315
+            },
+            {
+              "Center": [
+                -0.0085,
+                0.0,
+                0.01
+              ],
+              "Radius": 0.00315
+            },
+            {
+              "Center": [
+                0.0035,
+                0.0,
+                0.0
+              ],
+              "Radius": 0.00315
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LeadScrew",
+      "Origin": [
+        0,
+        0,
+        0
+      ],
+      "Color": [
+        0.39,
+        0.43,
+        0.48
+      ],
+      "Density": 7850,
+      "Material": "Polished",
+      "Shapes": [
+        {
+          "Name": "Ground_screw_core",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.0028,
+            0.11
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_01",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.044,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_02",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.042,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_03",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.04,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_04",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.038,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_05",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.036,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_06",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.034,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_07",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.032,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_08",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.03,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_09",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.028,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_10",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.026,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_11",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.024,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_12",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.022,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_13",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.02,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_14",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.018,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_15",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.016,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_16",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.014,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_17",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.012,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_18",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.01,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_19",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.008,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_20",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.006,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_21",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.004,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_22",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.002,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_23",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_24",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.002,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_25",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.004,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_26",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.006,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_27",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.008,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_28",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.01,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_29",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.012,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_30",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.014,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_31",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.016,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_32",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.018,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_33",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.02,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_34",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.022,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_35",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.024,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_36",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.026,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_37",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.028,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_38",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.03,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_39",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.032,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_40",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.034,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_41",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.036,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_42",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.038,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_43",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.04,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_44",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.042,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        },
+        {
+          "Name": "Thread_crest_45",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.044,
+            0.0
+          ],
+          "Size": [
+            0.00325,
+            0.00057
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        }
+      ]
+    },
+    {
+      "Name": "DriveCoupler",
+      "Origin": [
+        0,
+        0,
+        0
+      ],
+      "Color": [
+        0.61,
+        0.66,
+        0.71
+      ],
+      "Density": 2700,
+      "Material": "Aluminum",
+      "Shapes": [
+        {
+          "Name": "Motor_flexible_coupling",
+          "Kind": "Tube",
+          "Center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.006,
+            0.009,
+            0.0027
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        }
+      ]
+    },
+    {
+      "Name": "GripperMotor",
+      "Origin": [
+        0,
+        0,
+        0
+      ],
+      "Color": [
+        0.1,
+        0.13,
+        0.17
+      ],
+      "Density": 1800,
+      "Material": "Anodized",
+      "Shapes": [
+        {
+          "Name": "Motor_case",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            0.0,
+            0.011
+          ],
+          "Size": [
+            0.024,
+            0.024,
+            0.022
+          ],
+          "Axis": 2,
+          "Radius": 0.003,
+          "Holes": []
+        },
+        {
+          "Name": "Motor_endbell",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            0.0,
+            0.023
+          ],
+          "Size": [
+            0.021,
+            0.021,
+            0.003
+          ],
+          "Axis": 2,
+          "Radius": 0.003,
+          "Holes": []
+        },
+        {
+          "Name": "Drive_shaft",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            -0.00265
+          ],
+          "Size": [
+            0.0025,
+            0.0055
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": []
+        }
+      ]
+    },
+    {
+      "Name": "FingerSlider",
+      "Origin": [
+        0,
+        0,
+        0
+      ],
+      "Color": [
+        0.61,
+        0.66,
+        0.71
+      ],
+      "Density": 2700,
+      "Material": "Aluminum",
+      "Shapes": [
+        {
+          "Name": "Carriage_with_3_bores",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.025,
+            0.014,
+            0.032
+          ],
+          "Axis": 1,
+          "Radius": 0.0033,
+          "Holes": [
+            {
+              "Center": [
+                -0.006,
+                0.0,
+                -0.01
+              ],
+              "Radius": 0.00315
+            },
+            {
+              "Center": [
+                -0.006,
+                0.0,
+                0.01
+              ],
+              "Radius": 0.00315
+            },
+            {
+              "Center": [
+                0.006,
+                0.0,
+                0.0
+              ],
+              "Radius": 0.00405
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "JawArm",
+      "Origin": [
+        0,
+        0,
+        0
+      ],
+      "Color": [
+        0.61,
+        0.66,
+        0.71
+      ],
+      "Density": 2700,
+      "Material": "Aluminum",
+      "Shapes": [
+        {
+          "Name": "Jaw_root_flange",
+          "Kind": "RoundRect",
+          "Center": [
+            0.015,
+            0.003,
+            0.0
+          ],
+          "Size": [
+            0.0052,
+            0.012,
+            0.024
+          ],
+          "Axis": 0,
+          "Radius": 0.002,
+          "Holes": [
+            {
+              "Center": [
+                0.0,
+                0.005,
+                -0.007
+              ],
+              "Radius": 0.00165
+            },
+            {
+              "Center": [
+                0.0,
+                0.005,
+                0.007
+              ],
+              "Radius": 0.00165
+            }
+          ]
+        },
+        {
+          "Name": "Replaceable_jaw_backing",
+          "Kind": "RoundRect",
+          "Center": [
+            0.031,
+            0.004,
+            0.0
+          ],
+          "Size": [
+            0.035,
+            0.0044,
+            0.017
+          ],
+          "Axis": 1,
+          "Radius": 0.0018,
+          "Holes": []
+        }
+      ]
+    },
+    {
+      "Name": "JawPad",
+      "Origin": [
+        0,
+        0,
+        0
+      ],
+      "Color": [
+        0.055,
+        0.062,
+        0.073
+      ],
+      "Density": 1150,
+      "Material": "Rubber",
+      "Shapes": [
+        {
+          "Name": "Grip_pad_body",
+          "Kind": "RoundRect",
+          "Center": [
+            0.031,
+            0.00035,
+            0.0
+          ],
+          "Size": [
+            0.034,
+            0.0033,
+            0.016
+          ],
+          "Axis": 1,
+          "Radius": 0.002,
+          "Holes": []
+        },
+        {
+          "Name": "Grip_rib_01",
+          "Kind": "RoundRect",
+          "Center": [
+            0.017,
+            -0.00255,
+            0.0
+          ],
+          "Size": [
+            0.0022,
+            0.0029,
+            0.014
+          ],
+          "Axis": 1,
+          "Radius": 0.00065,
+          "Holes": []
+        },
+        {
+          "Name": "Grip_rib_02",
+          "Kind": "RoundRect",
+          "Center": [
+            0.021,
+            -0.00255,
+            0.0
+          ],
+          "Size": [
+            0.0022,
+            0.0029,
+            0.014
+          ],
+          "Axis": 1,
+          "Radius": 0.00065,
+          "Holes": []
+        },
+        {
+          "Name": "Grip_rib_03",
+          "Kind": "RoundRect",
+          "Center": [
+            0.025,
+            -0.00255,
+            0.0
+          ],
+          "Size": [
+            0.0022,
+            0.0029,
+            0.014
+          ],
+          "Axis": 1,
+          "Radius": 0.00065,
+          "Holes": []
+        },
+        {
+          "Name": "Grip_rib_04",
+          "Kind": "RoundRect",
+          "Center": [
+            0.029,
+            -0.00255,
+            0.0
+          ],
+          "Size": [
+            0.0022,
+            0.0029,
+            0.014
+          ],
+          "Axis": 1,
+          "Radius": 0.00065,
+          "Holes": []
+        },
+        {
+          "Name": "Grip_rib_05",
+          "Kind": "RoundRect",
+          "Center": [
+            0.033,
+            -0.00255,
+            0.0
+          ],
+          "Size": [
+            0.0022,
+            0.0029,
+            0.014
+          ],
+          "Axis": 1,
+          "Radius": 0.00065,
+          "Holes": []
+        },
+        {
+          "Name": "Grip_rib_06",
+          "Kind": "RoundRect",
+          "Center": [
+            0.037,
+            -0.00255,
+            0.0
+          ],
+          "Size": [
+            0.0022,
+            0.0029,
+            0.014
+          ],
+          "Axis": 1,
+          "Radius": 0.00065,
+          "Holes": []
+        },
+        {
+          "Name": "Grip_rib_07",
+          "Kind": "RoundRect",
+          "Center": [
+            0.041,
+            -0.00255,
+            0.0
+          ],
+          "Size": [
+            0.0022,
+            0.0029,
+            0.014
+          ],
+          "Axis": 1,
+          "Radius": 0.00065,
+          "Holes": []
+        },
+        {
+          "Name": "Grip_rib_08",
+          "Kind": "RoundRect",
+          "Center": [
+            0.045,
+            -0.00255,
+            0.0
+          ],
+          "Size": [
+            0.0022,
+            0.0029,
+            0.014
+          ],
+          "Axis": 1,
+          "Radius": 0.00065,
+          "Holes": []
+        }
+      ]
+    },
+    {
+      "Name": "TravelStop",
+      "Origin": [
+        0,
+        0,
+        0
+      ],
+      "Color": [
+        0.055,
+        0.062,
+        0.073
+      ],
+      "Density": 1150,
+      "Material": "Rubber",
+      "Shapes": [
+        {
+          "Name": "Cushioned_rod_stop",
+          "Kind": "Tube",
+          "Center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.0053,
+            0.002,
+            0.00301
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": []
+        }
+      ]
+    }
+  ],
+  "Placements": [
+    {
+      "Name": "FootWasher1",
+      "Part": "BaseWasher",
+      "Parent": "Base",
+      "Position": [
+        -0.063,
+        -0.054,
+        0.018
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "FootAnchor1",
+      "Part": "BaseAnchor",
+      "Parent": "Base",
+      "Position": [
+        -0.063,
+        -0.054,
+        0.0194
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "FootWasher2",
+      "Part": "BaseWasher",
+      "Parent": "Base",
+      "Position": [
+        -0.063,
+        0.054,
+        0.018
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "FootAnchor2",
+      "Part": "BaseAnchor",
+      "Parent": "Base",
+      "Position": [
+        -0.063,
+        0.054,
+        0.0194
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "FootWasher3",
+      "Part": "BaseWasher",
+      "Parent": "Base",
+      "Position": [
+        0.063,
+        -0.054,
+        0.018
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "FootAnchor3",
+      "Part": "BaseAnchor",
+      "Parent": "Base",
+      "Position": [
+        0.063,
+        -0.054,
+        0.0194
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "FootWasher4",
+      "Part": "BaseWasher",
+      "Parent": "Base",
+      "Position": [
+        0.063,
+        0.054,
+        0.018
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "FootAnchor4",
+      "Part": "BaseAnchor",
+      "Parent": "Base",
+      "Position": [
+        0.063,
+        0.054,
+        0.0194
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "YawDustSeal",
+      "Part": "YawSeal",
+      "Parent": "Base",
+      "Position": [
+        0.0,
+        0.0,
+        0.036
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "YawUpperTrim",
+      "Part": "YawTrim",
+      "Parent": "Turret",
+      "Position": [
+        0.0,
+        0.0,
+        0.013
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "ShoulderCover",
+      "Part": "LargeJointCover",
+      "Parent": "Turret",
+      "Position": [
+        0.0,
+        -0.023,
+        0.083
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "ShoulderPlug",
+      "Part": "LargeCenterPlug",
+      "Parent": "ShoulderCover",
+      "Position": [
+        0.0,
+        0.0,
+        0.011
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "ShoulderScrew1",
+      "Part": "BoltM4",
+      "Parent": "ShoulderCover",
+      "Position": [
+        0.0242487113,
+        0.014,
+        0.004
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "ShoulderScrew2",
+      "Part": "BoltM4",
+      "Parent": "ShoulderCover",
+      "Position": [
+        0.0,
+        0.028,
+        0.004
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "ShoulderScrew3",
+      "Part": "BoltM4",
+      "Parent": "ShoulderCover",
+      "Position": [
+        -0.0242487113,
+        0.014,
+        0.004
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "ShoulderScrew4",
+      "Part": "BoltM4",
+      "Parent": "ShoulderCover",
+      "Position": [
+        -0.0242487113,
+        -0.014,
+        0.004
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "ShoulderScrew5",
+      "Part": "BoltM4",
+      "Parent": "ShoulderCover",
+      "Position": [
+        -0.0,
+        -0.028,
+        0.004
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "ShoulderScrew6",
+      "Part": "BoltM4",
+      "Parent": "ShoulderCover",
+      "Position": [
+        0.0242487113,
+        -0.014,
+        0.004
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "ElbowCover",
+      "Part": "MediumJointCover",
+      "Parent": "Forearm",
+      "Position": [
+        0.0,
+        0.022,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "ElbowPlug",
+      "Part": "MediumCenterPlug",
+      "Parent": "ElbowCover",
+      "Position": [
+        0.0,
+        0.0,
+        0.011
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "ElbowScrew1",
+      "Part": "BoltM4",
+      "Parent": "ElbowCover",
+      "Position": [
+        0.0181865335,
+        0.0105,
+        0.004
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "ElbowScrew2",
+      "Part": "BoltM4",
+      "Parent": "ElbowCover",
+      "Position": [
+        0.0,
+        0.021,
+        0.004
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "ElbowScrew3",
+      "Part": "BoltM4",
+      "Parent": "ElbowCover",
+      "Position": [
+        -0.0181865335,
+        0.0105,
+        0.004
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "ElbowScrew4",
+      "Part": "BoltM4",
+      "Parent": "ElbowCover",
+      "Position": [
+        -0.0181865335,
+        -0.0105,
+        0.004
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "ElbowScrew5",
+      "Part": "BoltM4",
+      "Parent": "ElbowCover",
+      "Position": [
+        -0.0,
+        -0.021,
+        0.004
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "ElbowScrew6",
+      "Part": "BoltM4",
+      "Parent": "ElbowCover",
+      "Position": [
+        0.0181865335,
+        -0.0105,
+        0.004
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "WristCover",
+      "Part": "SmallJointCover",
+      "Parent": "WristPitch",
+      "Position": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "WristPlug",
+      "Part": "SmallCenterPlug",
+      "Parent": "WristCover",
+      "Position": [
+        0.0,
+        0.0,
+        0.011
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "WristScrew1",
+      "Part": "BoltM3",
+      "Parent": "WristCover",
+      "Position": [
+        0.0133367912,
+        0.0077,
+        0.004
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "WristScrew2",
+      "Part": "BoltM3",
+      "Parent": "WristCover",
+      "Position": [
+        -0.0077,
+        0.0133367912,
+        0.004
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "WristScrew3",
+      "Part": "BoltM3",
+      "Parent": "WristCover",
+      "Position": [
+        -0.0133367912,
+        -0.0077,
+        0.004
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "WristScrew4",
+      "Part": "BoltM3",
+      "Parent": "WristCover",
+      "Position": [
+        0.0077,
+        -0.0133367912,
+        0.004
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "UpperSidePanel",
+      "Part": "UpperServicePanel",
+      "Parent": "UpperArm",
+      "Position": [
+        0.0,
+        0.0005,
+        0.085
+      ],
+      "Rotation": [
+        0,
+        0,
+        1,
+        -1,
+        0,
+        0,
+        0,
+        -1,
+        0
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "ForearmSidePanel",
+      "Part": "ForearmServicePanel",
+      "Parent": "Forearm",
+      "Position": [
+        0.074,
+        0.023,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "UpperPanelScrew1",
+      "Part": "BoltM3",
+      "Parent": "UpperSidePanel",
+      "Position": [
+        -0.051,
+        -0.01,
+        0.0029
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "UpperPanelScrew2",
+      "Part": "BoltM3",
+      "Parent": "UpperSidePanel",
+      "Position": [
+        -0.051,
+        0.01,
+        0.0029
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "UpperPanelScrew3",
+      "Part": "BoltM3",
+      "Parent": "UpperSidePanel",
+      "Position": [
+        0.051,
+        -0.01,
+        0.0029
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "UpperPanelScrew4",
+      "Part": "BoltM3",
+      "Parent": "UpperSidePanel",
+      "Position": [
+        0.051,
+        0.01,
+        0.0029
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "ForearmPanelScrew1",
+      "Part": "BoltM3",
+      "Parent": "ForearmSidePanel",
+      "Position": [
+        -0.044,
+        -0.007,
+        0.0029
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "ForearmPanelScrew2",
+      "Part": "BoltM3",
+      "Parent": "ForearmSidePanel",
+      "Position": [
+        -0.044,
+        0.007,
+        0.0029
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "ForearmPanelScrew3",
+      "Part": "BoltM3",
+      "Parent": "ForearmSidePanel",
+      "Position": [
+        0.044,
+        -0.007,
+        0.0029
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "ForearmPanelScrew4",
+      "Part": "BoltM3",
+      "Parent": "ForearmSidePanel",
+      "Position": [
+        0.044,
+        0.007,
+        0.0029
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "LeftRailCheek",
+      "Part": "EndCheek",
+      "Parent": "ToolCarrier",
+      "Position": [
+        0.0375,
+        0.049,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "RightRailCheek",
+      "Part": "EndCheek",
+      "Parent": "ToolCarrier",
+      "Position": [
+        0.0375,
+        -0.049,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "UpperGuideRod",
+      "Part": "GuideRod",
+      "Parent": "ToolCarrier",
+      "Position": [
+        0.029,
+        0.0,
+        0.01
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "LowerGuideRod",
+      "Part": "GuideRod",
+      "Parent": "ToolCarrier",
+      "Position": [
+        0.029,
+        0.0,
+        -0.01
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "OpposedLeadScrew",
+      "Part": "LeadScrew",
+      "Parent": "ToolCarrier",
+      "Position": [
+        0.041,
+        0.0,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Screw"
+    },
+    {
+      "Name": "MotorCoupling",
+      "Part": "DriveCoupler",
+      "Parent": "ToolCarrier",
+      "Position": [
+        0.041,
+        -0.055,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "GripperServo",
+      "Part": "GripperMotor",
+      "Parent": "ToolCarrier",
+      "Position": [
+        0.041,
+        -0.06,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "JawLeft",
+      "Part": "FingerSlider",
+      "Parent": "ToolCarrier",
+      "Position": [
+        0.035,
+        0.034,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Slide"
+    },
+    {
+      "Name": "LeftJawArm",
+      "Part": "JawArm",
+      "Parent": "JawLeft",
+      "Position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "LeftJawPad",
+      "Part": "JawPad",
+      "Parent": "JawLeft",
+      "Position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "LeftJawFastener1",
+      "Part": "BoltM3",
+      "Parent": "LeftJawArm",
+      "Position": [
+        0.0176,
+        0.005,
+        -0.007
+      ],
+      "Rotation": [
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "LeftJawFastener2",
+      "Part": "BoltM3",
+      "Parent": "LeftJawArm",
+      "Position": [
+        0.0176,
+        0.005,
+        0.007
+      ],
+      "Rotation": [
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "LeftStop1",
+      "Part": "TravelStop",
+      "Parent": "ToolCarrier",
+      "Position": [
+        0.029,
+        0.044,
+        -0.01
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "LeftStop2",
+      "Part": "TravelStop",
+      "Parent": "ToolCarrier",
+      "Position": [
+        0.029,
+        0.044,
+        0.01
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "JawRight",
+      "Part": "FingerSlider",
+      "Parent": "ToolCarrier",
+      "Position": [
+        0.035,
+        -0.034,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Slide"
+    },
+    {
+      "Name": "RightJawArm",
+      "Part": "JawArm",
+      "Parent": "JawRight",
+      "Position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "RightJawPad",
+      "Part": "JawPad",
+      "Parent": "JawRight",
+      "Position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "RightJawFastener1",
+      "Part": "BoltM3",
+      "Parent": "RightJawArm",
+      "Position": [
+        0.0176,
+        0.005,
+        -0.007
+      ],
+      "Rotation": [
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "RightJawFastener2",
+      "Part": "BoltM3",
+      "Parent": "RightJawArm",
+      "Position": [
+        0.0176,
+        0.005,
+        0.007
+      ],
+      "Rotation": [
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "RightStop1",
+      "Part": "TravelStop",
+      "Parent": "ToolCarrier",
+      "Position": [
+        0.029,
+        -0.044,
+        -0.01
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    },
+    {
+      "Name": "RightStop2",
+      "Part": "TravelStop",
+      "Parent": "ToolCarrier",
+      "Position": [
+        0.029,
+        -0.044,
+        0.01
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Rigid"
+    }
+  ]
+}

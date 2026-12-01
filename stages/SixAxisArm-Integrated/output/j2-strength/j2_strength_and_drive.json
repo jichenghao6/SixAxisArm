@@ -1,0 +1,156 @@
+{
+  "Samples": 891,
+  "DurationS": 8.9,
+  "LoadMultiplier": 2.0,
+  "MeasuredPeakJ2RadialN": 14.650898953026605,
+  "MeasuredPeakJ2AxialN": 0.202127699233288,
+  "MeasuredPeakJ2CrossAxisMomentNm": 0.4497983483599248,
+  "MeasuredPeakJointTorqueNm": 2.34540729786975,
+  "BeltWrapDeg": 129.1708362019873,
+  "BeltEngagedTeeth": 5.382118175082805,
+  "BeltSupportCases": [
+    {
+      "PreloadPerSpanN": 90.0,
+      "PeakSpanDifferenceN": 163.7403185925221,
+      "MinimumSlackSpanN": 8.12984070373895,
+      "PeakTightSpanN": 171.87015929626105,
+      "RearBearingRadialN": 275.006637937801,
+      "FrontBearingRadialN": 86.03864433026095,
+      "AxialN": 0.404255398466576,
+      "BearingStaticEquivalentN": 275.006637937801,
+      "BearingStaticCapacityRatio": 10.363386212679682,
+      "InputPulleyRadialN": 177.11742845555096,
+      "GearheadNoseBendingNm": 2.5682027126054874
+    },
+    {
+      "PreloadPerSpanN": 110.0,
+      "PeakSpanDifferenceN": 163.7403185925221,
+      "MinimumSlackSpanN": 28.12984070373895,
+      "PeakTightSpanN": 191.87015929626105,
+      "RearBearingRadialN": 336.31795724740886,
+      "FrontBearingRadialN": 110.84821607613695,
+      "AxialN": 0.404255398466576,
+      "BearingStaticEquivalentN": 336.31795724740886,
+      "BearingStaticCapacityRatio": 8.474123782523533,
+      "InputPulleyRadialN": 210.7692141385032,
+      "GearheadNoseBendingNm": 3.0561536050082947
+    },
+    {
+      "PreloadPerSpanN": 130.0,
+      "PeakSpanDifferenceN": 163.7403185925221,
+      "MinimumSlackSpanN": 48.12984070373895,
+      "PeakTightSpanN": 211.87015929626105,
+      "RearBearingRadialN": 398.7163783180462,
+      "FrontBearingRadialN": 137.14289185325723,
+      "AxialN": 0.404255398466576,
+      "BearingStaticEquivalentN": 398.7163783180462,
+      "BearingStaticCapacityRatio": 7.147938120883073,
+      "InputPulleyRadialN": 245.12722294267564,
+      "GearheadNoseBendingNm": 3.554344732668795
+    }
+  ],
+  "Shaft": {
+    "D10RearShoulder": {
+      "DiameterMm": 10.0,
+      "CutModuleZMm": -40.99999999999999,
+      "PeakBendingNm": 3.5543447326687985,
+      "PeakTorsionNm": 4.6908145957395,
+      "PeakStressMpa": 98.11352660302602,
+      "AssumedBendingKt": 2.0,
+      "AssumedTorsionKt": 1.6,
+      "ConditionalYieldMargin": 2.548068636973136
+    },
+    "D15FlangeShoulder": {
+      "DiameterMm": 15.0,
+      "CutModuleZMm": -5.5,
+      "PeakBendingNm": 1.060756365145372,
+      "PeakTorsionNm": 4.6908145957395,
+      "PeakStressMpa": 20.59153475951762,
+      "AssumedBendingKt": 2.0,
+      "AssumedTorsionKt": 1.6,
+      "ConditionalYieldMargin": 12.14091144344874
+    }
+  },
+  "Frame": {
+    "WidthMm": 84.0,
+    "ThicknessMm": 4.0,
+    "PeakGrossStressMpa": 6.404793812173692,
+    "ConditionalYieldMargin": 37.47193228044723
+  },
+  "Fasteners": {
+    "OutputFlangeM4": {
+      "TensionPerBoltN": 12.29346269660403,
+      "ShearPerBoltN": 40.354137978991616,
+      "ExternalBoltStressMpa": 7.960753675997532,
+      "ProofStressReferenceMpa": 580
+    },
+    "CartridgeM4": {
+      "TensionPerBoltN": 27.432211645216697,
+      "ShearPerBoltN": 68.24190950316874,
+      "ExternalBoltStressMpa": 13.664566825502702,
+      "ProofStressReferenceMpa": 580
+    },
+    "UpperWebM4": {
+      "TensionPerBoltN": 20.310462143736324,
+      "ShearPerBoltN": 66.61750684386797,
+      "ExternalBoltStressMpa": 13.141788898308285,
+      "ProofStressReferenceMpa": 580
+    },
+    "YawFootM5": {
+      "TensionPerBoltN": 77.6946519147541,
+      "ShearPerBoltN": 2.4517252334884096,
+      "ExternalBoltStressMpa": 5.47145583994547,
+      "ProofStressReferenceMpa": 580
+    }
+  },
+  "Drive": {
+    "Ratio": 20.0,
+    "PlanetaryEfficiency": 0.85,
+    "BeltEfficiency": 0.95,
+    "AssumedOutputFrictionNm": 0.2,
+    "AssumedMotorAndGearheadInputInertiaKgM2": 3e-05,
+    "MotorPeakRpm": 91.26200335392505,
+    "MotorPeakOperatingTorqueNm": 0.15831181303042813,
+    "MotorRMSOperatingTorqueNm": 0.13096211036892053,
+    "MotorDesignPeakTorqueNm": 0.3042397251320637,
+    "MotorTraceHoldingDemandNm": 0.15761035900122294,
+    "GearheadDesignPeakOutputNm": 1.2870564725630265,
+    "GearheadRatio": 5.0,
+    "MotorTorqueScreeningNm": {
+      "Continuous": 0.2,
+      "Peak": 0.35
+    },
+    "MotorBrakeStaticMinimumNm": 0.234540729786975,
+    "MinimumRadialLoadAtPulleyN": 245.12722294267564,
+    "PulleyOverhangFromGearheadMm": 14.499999999999993,
+    "MinimumBendingAtGearheadNm": 3.554344732668795,
+    "CatalogScreen": {
+      "MotorModel": "STEPPERONLINE 17E1KBK05-07",
+      "MotorStaticHoldingNm": 0.72,
+      "MotorStaticBrakeNm": 0.5,
+      "BrakeVolts": 24,
+      "MotorRotorInertiaKgM2": 1.1e-05,
+      "GearheadModel": "STEPPERONLINE MGL17-G5",
+      "GearheadInputInertiaKgM2": 3e-06,
+      "GearheadQuotedRadialN": 300,
+      "GearheadQuotedMaxTorqueNm": 9,
+      "GearheadOutputShaftMm": 8,
+      "CandidateMotorBodyMm": 112.1,
+      "CandidateGearheadBodyMm": 55,
+      "CurrentCadMotorAndGearheadDepthMm": 58.50000000000001,
+      "ExtraRearDepthAtSameMountFaceMm": 108.6,
+      "Status": "Bench candidate only: check continuous/peak torque at low speed, radial rating at 14.5 mm, brake and packaging.",
+      "MotorSource": "https://www.omc-stepperonline.com/download/17E1KBK05-07.pdf",
+      "GearheadSource": "https://www.omc-stepperonline.com/mgl-series-planetary-gearbox-gear-ratio-5-1-backlash-30arc-min-for-5mm-shaft-standard-nema-17-stepper-motor-mgl17-g5"
+    }
+  },
+  "Assumptions": [
+    "The measured joint wrench has the output moving group lumped at the J2 origin.",
+    "External fastener loads exclude preload, thread stripping, joint contact compliance and welds.",
+    "The shaft uses assumed notch stress factors; fatigue, fillets and hub torque transfer need verification.",
+    "The gross frame section is screened as an unbraced plate; local bearing-seat fit and joints are excluded.",
+    "The belt is ideal and holds its assumed mean span tension. The installed tension and tooth rating are unverified.",
+    "SKF 6002 static rating is a comparison. Oscillatory bearing life and axial load sharing require a detailed model.",
+    "The 2x wrench case is based on the 120 g pick cycle, including contact. Impacts and hard stops are outside this case."
+  ]
+}

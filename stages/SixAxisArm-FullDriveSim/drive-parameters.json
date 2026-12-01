@@ -1,0 +1,30 @@
+{
+  "Scope": "Commercial actuator models across all 7 axes: J1 uses STEPPERONLINE 14HS13-0804S-PG19 + 1:1 miter (19.19:1); J2 uses 17E1KBK05-07 + MGL17-G5 + Gates 231-3MGT3-9 (20:1); J3 uses 14HS20-1504S-PG14 (13.73:1); J4 uses 11HS12-0674S-PG5 (5.18:1); J5 uses 11HS12-0674S-PG27 (26.85:1); J6 uses 8HS15-0604S + 2-stage spur (8.00:1); Gripper uses 11HS12-0674S + DIN 103 Tr8x2 L/R opposed lead screw (4.0 mm/rev).",
+  "SampleTimeS": 0.002,
+  "MotorSpeedsRpm": [0, 120, 300, 600, 900, 1200, 1600],
+  "SpeedTorqueFractions": [1, 1, 0.9, 0.7, 0.45, 0.20, 0],
+  "Axes": [
+    {"JointIndex": 1, "Block": "J1_BaseYaw", "Ratio": 19.19, "Efficiency": 0.77, "InputInertiaKgM2": 0.0000044, "PeakMotorTorqueNm": 0.144, "OutputLimitNm": 3.00, "LagS": 0.010, "BreakawayNm": 0.028, "CoulombNm": 0.022, "BreakawaySpeedRadS": 0.027, "ViscousNmPerRadS": 0.011},
+    {"JointIndex": 3, "Block": "J3_Elbow", "Ratio": 13.73, "Efficiency": 0.80, "InputInertiaKgM2": 0.000007, "PeakMotorTorqueNm": 0.30, "OutputLimitNm": 3.00, "LagS": 0.012, "BreakawayNm": 0.043, "CoulombNm": 0.034, "BreakawaySpeedRadS": 0.026, "ViscousNmPerRadS": 0.012},
+    {"JointIndex": 4, "Block": "J4_ForearmRoll", "Ratio": 5.18, "Efficiency": 0.90, "InputInertiaKgM2": 0.0000018, "PeakMotorTorqueNm": 0.056, "OutputLimitNm": 3.00, "LagS": 0.009, "BreakawayNm": 0.014, "CoulombNm": 0.011, "BreakawaySpeedRadS": 0.029, "ViscousNmPerRadS": 0.004},
+    {"JointIndex": 5, "Block": "J5_WristPitch", "Ratio": 26.85, "Efficiency": 0.81, "InputInertiaKgM2": 0.0000018, "PeakMotorTorqueNm": 0.056, "OutputLimitNm": 3.00, "LagS": 0.010, "BreakawayNm": 0.018, "CoulombNm": 0.014, "BreakawaySpeedRadS": 0.029, "ViscousNmPerRadS": 0.005},
+    {"JointIndex": 6, "Block": "J6_ToolRoll", "Ratio": 8.0, "Efficiency": 0.86, "InputInertiaKgM2": 0.0000015, "PeakMotorTorqueNm": 0.032, "OutputLimitNm": 0.275, "LagS": 0.008, "BreakawayNm": 0.008, "CoulombNm": 0.006, "BreakawaySpeedRadS": 0.031, "ViscousNmPerRadS": 0.003}
+  ],
+  "Gripper": {
+    "LeadMPerTurn": 0.004,
+    "LeadPerJawMPerTurn": 0.002,
+    "Efficiency": 0.35,
+    "CombinedScrewAndMotorInertiaKgM2": 0.0000011,
+    "PeakMotorTorqueNm": 0.056,
+    "TotalForceLimitN": 28.0,
+    "LagS": 0.018,
+    "BreakawayN": 0.80,
+    "CoulombN": 0.60,
+    "BreakawaySpeedMS": 0.004,
+    "ViscousNsPerM": 10,
+    "ActiveVelocityDampingNsPerM": 500.0,
+    "ActiveOpenForceEachN": 2.5,
+    "EachScrewNutStiffnessNPerM": 75000,
+    "EachScrewNutDampingNsPerM": 25
+  }
+}

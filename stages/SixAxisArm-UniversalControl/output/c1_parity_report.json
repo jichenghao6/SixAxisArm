@@ -1,0 +1,29 @@
+{
+  "UrdfPath": "urdf/SixAxisArm.urdf",
+  "TestSuite": "4 canonical poses + 50 randomized valid 6-DOF states",
+  "Thresholds": {
+    "FkPosErrM": 1e-06,
+    "FkRotErrRad": 1e-06,
+    "JacobianErr": 1e-06,
+    "GravityTorqueErrNm": 0.0001,
+    "RneTorqueErrNm": 0.0001
+  },
+  "MATLAB_importrobot_vs_CAD_Ref": {
+    "NumCases": 54,
+    "MaxFkPosErrM": 1.195827321860277e-16,
+    "MaxFkRotErrRad": 2.9802322387695312e-08,
+    "MaxJacobianErr": 1.1102230246251565e-16,
+    "MaxGravityTorqueErrNm": 3.4998670628283435e-12,
+    "MaxRneTorqueErrNm": 3.489430966396867e-12,
+    "PassedAllGates": true
+  },
+  "Python_URDF_RNE_vs_MATLAB_Ref": {
+    "NumCases": 54,
+    "MaxFkPosErrM": 1.1123893155135927e-16,
+    "MaxFkRotErrRad": 2.9802322387695312e-08,
+    "MaxJacobianErr": 6.661338147750939e-16,
+    "MaxGravityTorqueErrNm": 3.5000891074332685e-12,
+    "MaxRneTorqueErrNm": 3.489208921791942e-12,
+    "PassedAllGates": true
+  }
+}

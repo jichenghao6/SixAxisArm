@@ -1,0 +1,4858 @@
+{
+  "Parts": [
+    {
+      "Name": "DriveCarrier",
+      "Color": [
+        0.23,
+        0.36,
+        0.48
+      ],
+      "Density": 2700,
+      "Shapes": [
+        {
+          "Name": "Flange_four_M3_tap_cores",
+          "Kind": "Box",
+          "Center": [
+            0.0,
+            0.0,
+            -0.0725
+          ],
+          "Size": [
+            0.043,
+            0.043,
+            0.005
+          ],
+          "Axis": 2,
+          "Holes": [
+            {
+              "Center": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "Radius": 0.008025000000000001
+            },
+            {
+              "Center": [
+                -0.0155,
+                -0.0155,
+                0.0
+              ],
+              "Radius": 0.00125
+            },
+            {
+              "Center": [
+                -0.0155,
+                0.0155,
+                0.0
+              ],
+              "Radius": 0.00125
+            },
+            {
+              "Center": [
+                0.0155,
+                -0.0155,
+                0.0
+              ],
+              "Radius": 0.00125
+            },
+            {
+              "Center": [
+                0.0155,
+                0.0155,
+                0.0
+              ],
+              "Radius": 0.00125
+            }
+          ]
+        },
+        {
+          "Name": "Two_coaxial_D16_seats",
+          "Kind": "Tube",
+          "Center": [
+            0.0,
+            0.0,
+            -0.077625
+          ],
+          "Size": [
+            0.0098,
+            0.02675,
+            0.008025
+          ],
+          "Axis": 2,
+          "Holes": []
+        },
+        {
+          "Name": "Inner_housing_shoulders",
+          "Kind": "Tube",
+          "Center": [
+            0.0,
+            0.0,
+            -0.07755
+          ],
+          "Size": [
+            0.0082,
+            0.014,
+            0.00705
+          ],
+          "Axis": 2,
+          "Holes": []
+        },
+        {
+          "Name": "Front_snap_ring_groove",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.0,
+            0.0,
+            -0.06515
+          ],
+          "Size": [
+            0.00843,
+            0.0008
+          ],
+          "Axis": 2,
+          "Holes": []
+        },
+        {
+          "Name": "Rear_snap_ring_groove",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.0,
+            0.0,
+            -0.09015
+          ],
+          "Size": [
+            0.00843,
+            0.0008
+          ],
+          "Axis": 2,
+          "Holes": []
+        },
+        {
+          "Name": "Rail_M4_tap_core_1",
+          "Kind": "CutCylinder",
+          "Center": [
+            -0.0175,
+            -0.0075,
+            -0.07284
+          ],
+          "Size": [
+            0.00165,
+            0.00448
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Rail_M4_tap_core_2",
+          "Kind": "CutCylinder",
+          "Center": [
+            -0.0175,
+            0.0075,
+            -0.07284
+          ],
+          "Size": [
+            0.00165,
+            0.00448
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Rail_M4_tap_core_3",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.0175,
+            -0.0075,
+            -0.07284
+          ],
+          "Size": [
+            0.00165,
+            0.00448
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Rail_M4_tap_core_4",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.0175,
+            0.0075,
+            -0.07284
+          ],
+          "Size": [
+            0.00165,
+            0.00448
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "SlideRail",
+      "Color": [
+        0.2,
+        0.39,
+        0.53
+      ],
+      "Density": 2700,
+      "Shapes": [
+        {
+          "Name": "Axial_support_rail",
+          "Kind": "Box",
+          "Center": [
+            0.0,
+            0.0,
+            -0.10043
+          ],
+          "Size": [
+            0.0085,
+            0.021,
+            0.05086
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [
+            {
+              "Center": [
+                0.0,
+                -0.0075,
+                0.0
+              ],
+              "Radius": 0.0022
+            },
+            {
+              "Center": [
+                0.0,
+                0.0075,
+                0.0
+              ],
+              "Radius": 0.0022
+            }
+          ],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "GearStopAndLeftJaw",
+      "Color": [
+        0.2,
+        0.39,
+        0.53
+      ],
+      "Density": 2700,
+      "Shapes": [
+        {
+          "Name": "Gearbox_face_stop_D28_clearance",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            0.0,
+            -0.12836
+          ],
+          "Size": [
+            0.053,
+            0.0536,
+            0.005
+          ],
+          "Axis": 2,
+          "Radius": 0.0025,
+          "Holes": [
+            {
+              "Center": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "Radius": 0.014
+            },
+            {
+              "Center": [
+                -0.0175,
+                -0.0075,
+                0.0
+              ],
+              "Radius": 0.0022
+            },
+            {
+              "Center": [
+                -0.0175,
+                0.0075,
+                0.0
+              ],
+              "Radius": 0.0022
+            },
+            {
+              "Center": [
+                0.0175,
+                -0.0075,
+                0.0
+              ],
+              "Radius": 0.0022
+            },
+            {
+              "Center": [
+                0.0175,
+                0.0075,
+                0.0
+              ],
+              "Radius": 0.0022
+            }
+          ],
+          "Contours": []
+        },
+        {
+          "Name": "Integral_left_jaw",
+          "Kind": "Box",
+          "Center": [
+            -0.0235,
+            0.0,
+            -0.142785
+          ],
+          "Size": [
+            0.005,
+            0.053,
+            0.02415
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Flush_rail_head_recess_1",
+          "Kind": "CutCylinder",
+          "Center": [
+            -0.0175,
+            -0.0075,
+            -0.129335
+          ],
+          "Size": [
+            0.0035,
+            0.00325
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Flush_rail_head_recess_2",
+          "Kind": "CutCylinder",
+          "Center": [
+            -0.0175,
+            0.0075,
+            -0.129335
+          ],
+          "Size": [
+            0.0035,
+            0.00325
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Flush_rail_head_recess_3",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.0175,
+            -0.0075,
+            -0.129335
+          ],
+          "Size": [
+            0.0035,
+            0.00325
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Flush_rail_head_recess_4",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.0175,
+            0.0075,
+            -0.129335
+          ],
+          "Size": [
+            0.0035,
+            0.00325
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Clamp_tapped_core_1",
+          "Kind": "CutCylinder",
+          "Center": [
+            -0.02349,
+            -0.0235,
+            -0.14586
+          ],
+          "Size": [
+            0.00165,
+            0.00518
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Clamp_tapped_core_2",
+          "Kind": "CutCylinder",
+          "Center": [
+            -0.02349,
+            0.0235,
+            -0.14586
+          ],
+          "Size": [
+            0.00165,
+            0.00518
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "RemovableGearJaw",
+      "Color": [
+        0.2,
+        0.39,
+        0.53
+      ],
+      "Density": 2700,
+      "Shapes": [
+        {
+          "Name": "Removable_right_clamp_jaw",
+          "Kind": "Box",
+          "Center": [
+            0.0235,
+            0.0,
+            -0.14296
+          ],
+          "Size": [
+            0.005,
+            0.053,
+            0.0238
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Clamp_through_1",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.0235,
+            -0.0235,
+            -0.14586
+          ],
+          "Size": [
+            0.00215,
+            0.0052
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Clamp_through_2",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.0235,
+            0.0235,
+            -0.14586
+          ],
+          "Size": [
+            0.00215,
+            0.0052
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "MGL17G5_Housing",
+      "Color": [
+        0.23,
+        0.29,
+        0.35
+      ],
+      "Density": 2700,
+      "Shapes": [
+        {
+          "Name": "MGL17_G5_42x42x55_envelope",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            0.0,
+            -0.15836
+          ],
+          "Size": [
+            0.042,
+            0.042,
+            0.055
+          ],
+          "Axis": 2,
+          "Radius": 0.0031,
+          "Holes": [
+            {
+              "Center": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "Radius": 0.00404
+            }
+          ],
+          "Contours": []
+        },
+        {
+          "Name": "Motor_register_recess_envelope",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.0,
+            0.0,
+            -0.18486
+          ],
+          "Size": [
+            0.01115,
+            0.0021
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "MGL17G5_Output",
+      "Color": [
+        0.7,
+        0.75,
+        0.8
+      ],
+      "Density": 7800,
+      "Shapes": [
+        {
+          "Name": "D8_output_21p5mm",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            -0.12011
+          ],
+          "Size": [
+            0.004,
+            0.0215
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Shaft_keyway_envelope",
+          "Kind": "CutBox",
+          "Center": [
+            0.0,
+            0.003625,
+            -0.11606
+          ],
+          "Size": [
+            0.00202,
+            0.00125,
+            0.0128
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "Stepper17E1KBK05_07",
+      "Color": [
+        0.23,
+        0.29,
+        0.35
+      ],
+      "Density": 5100,
+      "Shapes": [
+        {
+          "Name": "NEMA17_front_to_motor_end",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            0.0,
+            -0.21591
+          ],
+          "Size": [
+            0.0422,
+            0.0422,
+            0.0601
+          ],
+          "Axis": 2,
+          "Radius": 0.004,
+          "Holes": [
+            {
+              "Center": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "Radius": 0.0025499999999999997
+            }
+          ],
+          "Contours": []
+        },
+        {
+          "Name": "D22_register_projection",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            -0.185
+          ],
+          "Size": [
+            0.011,
+            0.00188
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "D5_motor_input_shaft_24mm",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            -0.173
+          ],
+          "Size": [
+            0.0025,
+            0.02228
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "D_shaft_flat",
+          "Kind": "CutBox",
+          "Center": [
+            0.0,
+            0.002275,
+            -0.16931
+          ],
+          "Size": [
+            0.004,
+            0.00075,
+            0.0151
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "Brake24V_0p5Nm",
+      "Color": [
+        0.49,
+        0.29,
+        0.15
+      ],
+      "Density": 3400,
+      "Shapes": [
+        {
+          "Name": "Power_off_brake_envelope",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            0.0,
+            -0.25596
+          ],
+          "Size": [
+            0.042,
+            0.042,
+            0.02
+          ],
+          "Axis": 2,
+          "Radius": 0.004,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "EncoderRearHousing",
+      "Color": [
+        0.23,
+        0.29,
+        0.35
+      ],
+      "Density": 2100,
+      "Shapes": [
+        {
+          "Name": "Rear_encoder_and_cable_exit",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            0.0,
+            -0.28196
+          ],
+          "Size": [
+            0.042,
+            0.042,
+            0.032
+          ],
+          "Axis": 2,
+          "Radius": 0.0045,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "HarnessBendReserve",
+      "Color": [
+        0.2,
+        0.5,
+        0.47
+      ],
+      "Density": 1150,
+      "Shapes": [
+        {
+          "Name": "Cable_pigtail_minimum_bend_R25",
+          "Kind": "Profile",
+          "Center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.0,
+            0.008
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": [
+            [
+              [
+                0.0,
+                -0.0122,
+                -0.29796
+              ],
+              [
+                0.0,
+                -0.012288780788,
+                -0.300219621957
+              ],
+              [
+                0.0,
+                -0.012554575791,
+                -0.302465312593
+              ],
+              [
+                0.0,
+                -0.012995746293,
+                -0.304683226479
+              ],
+              [
+                0.0,
+                -0.013609572331,
+                -0.306859689438
+              ],
+              [
+                0.0,
+                -0.014392269464,
+                -0.308981282852
+              ],
+              [
+                0.0,
+                -0.015339012103,
+                -0.311034926392
+              ],
+              [
+                0.0,
+                -0.016443963267,
+                -0.313007958664
+              ],
+              [
+                0.0,
+                -0.017700310562,
+                -0.314888215266
+              ],
+              [
+                0.0,
+                -0.019100308191,
+                -0.316664103792
+              ],
+              [
+                0.0,
+                -0.020635324702,
+                -0.318324675298
+              ],
+              [
+                0.0,
+                -0.022295896208,
+                -0.319859691809
+              ],
+              [
+                0.0,
+                -0.024071784734,
+                -0.321259689438
+              ],
+              [
+                0.0,
+                -0.025952041336,
+                -0.322516036733
+              ],
+              [
+                0.0,
+                -0.027925073608,
+                -0.323620987897
+              ],
+              [
+                0.0,
+                -0.029978717148,
+                -0.324567730536
+              ],
+              [
+                0.0,
+                -0.032100310562,
+                -0.325350427669
+              ],
+              [
+                0.0,
+                -0.034276773521,
+                -0.325964253707
+              ],
+              [
+                0.0,
+                -0.036494687407,
+                -0.326405424209
+              ],
+              [
+                0.0,
+                -0.038740378043,
+                -0.326671219212
+              ],
+              [
+                0.0,
+                -0.041,
+                -0.32676
+              ],
+              [
+                0.0,
+                -0.041,
+                -0.31916
+              ],
+              [
+                0.0,
+                -0.039336667171,
+                -0.319094647475
+              ],
+              [
+                0.0,
+                -0.037683589341,
+                -0.318898992821
+              ],
+              [
+                0.0,
+                -0.036050958286,
+                -0.318574242312
+              ],
+              [
+                0.0,
+                -0.034448839719,
+                -0.318122398145
+              ],
+              [
+                0.0,
+                -0.032887111234,
+                -0.317546246089
+              ],
+              [
+                0.0,
+                -0.031375401406,
+                -0.316849338313
+              ],
+              [
+                0.0,
+                -0.029923030428,
+                -0.316035971484
+              ],
+              [
+                0.0,
+                -0.028538952651,
+                -0.315111160281
+              ],
+              [
+                0.0,
+                -0.027231701375,
+                -0.314080606471
+              ],
+              [
+                0.0,
+                -0.026009336239,
+                -0.312950663761
+              ],
+              [
+                0.0,
+                -0.024879393529,
+                -0.311728298625
+              ],
+              [
+                0.0,
+                -0.023848839719,
+                -0.310421047349
+              ],
+              [
+                0.0,
+                -0.022924028516,
+                -0.309036969572
+              ],
+              [
+                0.0,
+                -0.022110661687,
+                -0.307584598594
+              ],
+              [
+                0.0,
+                -0.021413753911,
+                -0.306072888766
+              ],
+              [
+                0.0,
+                -0.020837601855,
+                -0.304511160281
+              ],
+              [
+                0.0,
+                -0.020385757688,
+                -0.302909041714
+              ],
+              [
+                0.0,
+                -0.020061007179,
+                -0.301276410659
+              ],
+              [
+                0.0,
+                -0.019865352525,
+                -0.299623332829
+              ],
+              [
+                0.0,
+                -0.0198,
+                -0.29796
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "PigtailConnectorReserve",
+      "Color": [
+        0.37,
+        0.52,
+        0.58
+      ],
+      "Density": 1600,
+      "Shapes": [
+        {
+          "Name": "DB15_mated_connector_and_grip_space",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            -0.055,
+            -0.32296
+          ],
+          "Size": [
+            0.038,
+            0.028,
+            0.015
+          ],
+          "Axis": 2,
+          "Radius": 0.0025,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "RailTieM4",
+      "Color": [
+        0.7,
+        0.75,
+        0.8
+      ],
+      "Density": 7800,
+      "Shapes": [
+        {
+          "Name": "M4_through_bolt",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            -0.028285
+          ],
+          "Size": [
+            0.00194,
+            0.05675
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Recessed_low_head",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            0.001325
+          ],
+          "Size": [
+            0.00315,
+            0.00265
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "GearClampTieM4",
+      "Color": [
+        0.7,
+        0.75,
+        0.8
+      ],
+      "Density": 7800,
+      "Shapes": [
+        {
+          "Name": "M4_cross_tie",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            -0.025505
+          ],
+          "Size": [
+            0.00194,
+            0.05119
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Clamp_socket_head",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            0.00145
+          ],
+          "Size": [
+            0.0031,
+            0.0029
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "ClampToolProbe",
+      "Color": [
+        0.74,
+        0.6,
+        0.32
+      ],
+      "Density": 7800,
+      "Shapes": [
+        {
+          "Name": "D5_axial_tool_envelope",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            0.0175
+          ],
+          "Size": [
+            0.0025,
+            0.035
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "CouplerToolProbe",
+      "Color": [
+        0.74,
+        0.6,
+        0.32
+      ],
+      "Density": 7800,
+      "Shapes": [
+        {
+          "Name": "D4_axial_tool_envelope",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.0,
+            0.0125
+          ],
+          "Size": [
+            0.002,
+            0.025
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    }
+  ],
+  "Instances": [
+    {
+      "Name": "StationaryFrame",
+      "Part": "StationaryFrame",
+      "Parent": "",
+      "Position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "Anchor"
+    },
+    {
+      "Name": "YawFoot",
+      "Part": "YawFoot",
+      "Parent": "StationaryFrame",
+      "Position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "Gusset_-1",
+      "Part": "FrameGusset",
+      "Parent": "StationaryFrame",
+      "Position": [
+        -0.029,
+        0.0,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "Gusset_1",
+      "Part": "FrameGusset",
+      "Parent": "StationaryFrame",
+      "Position": [
+        0.029,
+        0.0,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "Cartridge",
+      "Part": "Cartridge",
+      "Parent": "StationaryFrame",
+      "Position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "RearBearingOuter",
+      "Part": "Bearing6002Outer",
+      "Parent": "Cartridge",
+      "Position": [
+        0.0,
+        0.0,
+        -0.0365
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "FrontBearingOuter",
+      "Part": "Bearing6002Outer",
+      "Parent": "Cartridge",
+      "Position": [
+        0.0,
+        0.0,
+        -0.0125
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "RearRetainer",
+      "Part": "RearOuterRetainer",
+      "Parent": "Cartridge",
+      "Position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "FrontRetainer",
+      "Part": "FrontOuterRetainer",
+      "Parent": "Cartridge",
+      "Position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "OutputSpindle",
+      "Part": "OutputSpindle",
+      "Parent": "Cartridge",
+      "Position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "OutputPivot"
+    },
+    {
+      "Name": "RearBearingInner",
+      "Part": "Bearing6002Inner",
+      "Parent": "OutputSpindle",
+      "Position": [
+        0.0,
+        0.0,
+        -0.0365
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "RearSeal_-1",
+      "Part": "BearingSeal",
+      "Parent": "RearBearingOuter",
+      "Position": [
+        0.0,
+        0.0,
+        -0.0406
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "RearSeal_1",
+      "Part": "BearingSeal",
+      "Parent": "RearBearingOuter",
+      "Position": [
+        0.0,
+        0.0,
+        -0.0324
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "FrontBearingInner",
+      "Part": "Bearing6002Inner",
+      "Parent": "OutputSpindle",
+      "Position": [
+        0.0,
+        0.0,
+        -0.0125
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "FrontSeal_-1",
+      "Part": "BearingSeal",
+      "Parent": "FrontBearingOuter",
+      "Position": [
+        0.0,
+        0.0,
+        -0.0166
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "FrontSeal_1",
+      "Part": "BearingSeal",
+      "Parent": "FrontBearingOuter",
+      "Position": [
+        0.0,
+        0.0,
+        -0.0084
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "InnerCollar",
+      "Part": "RearInnerCollar",
+      "Parent": "OutputSpindle",
+      "Position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "InnerSpacer",
+      "Part": "FrontInnerSpacer",
+      "Parent": "OutputSpindle",
+      "Position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "ArmAdapter",
+      "Part": "ArmAdapter",
+      "Parent": "OutputSpindle",
+      "Position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "DrivenPulley",
+      "Part": "DrivenPulley",
+      "Parent": "OutputSpindle",
+      "Position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "MotorPlate",
+      "Part": "MotorPlate",
+      "Parent": "StationaryFrame",
+      "Position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "TimingBelt",
+      "Part": "TimingBelt",
+      "Parent": "StationaryFrame",
+      "Position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "EncoderSupport",
+      "Part": "EncoderSupport",
+      "Parent": "StationaryFrame",
+      "Position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "EncoderStay_-1",
+      "Part": "EncoderStay",
+      "Parent": "StationaryFrame",
+      "Position": [
+        -0.035,
+        -0.023,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "EncoderBridgeBolt_-1",
+      "Part": "M4Bolt",
+      "Parent": "EncoderStay_-1",
+      "Position": [
+        -0.035,
+        -0.023,
+        -0.078
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "EncoderStay_1",
+      "Part": "EncoderStay",
+      "Parent": "StationaryFrame",
+      "Position": [
+        0.035,
+        -0.023,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "EncoderBridgeBolt_1",
+      "Part": "M4Bolt",
+      "Parent": "EncoderStay_1",
+      "Position": [
+        0.035,
+        -0.023,
+        -0.078
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "EncoderBoard",
+      "Part": "EncoderBoard",
+      "Parent": "EncoderSupport",
+      "Position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "AngleIC",
+      "Part": "AngleIC",
+      "Parent": "EncoderBoard",
+      "Position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "EncoderMagnet",
+      "Part": "EncoderMagnet",
+      "Parent": "OutputSpindle",
+      "Position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "CartridgeBolt_1",
+      "Part": "M4Bolt",
+      "Parent": "Cartridge",
+      "Position": [
+        0.02050609665,
+        0.02050609665,
+        -0.0392
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "CartridgeBolt_2",
+      "Part": "M4Bolt",
+      "Parent": "Cartridge",
+      "Position": [
+        -0.02050609665,
+        0.02050609665,
+        -0.0392
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "CartridgeBolt_3",
+      "Part": "M4Bolt",
+      "Parent": "Cartridge",
+      "Position": [
+        -0.02050609665,
+        -0.02050609665,
+        -0.0392
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "CartridgeBolt_4",
+      "Part": "M4Bolt",
+      "Parent": "Cartridge",
+      "Position": [
+        0.02050609665,
+        -0.02050609665,
+        -0.0392
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "ArmBolt_1",
+      "Part": "M4ArmBolt",
+      "Parent": "ArmAdapter",
+      "Position": [
+        0.022,
+        0.0,
+        0.01
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "ArmBolt_2",
+      "Part": "M4ArmBolt",
+      "Parent": "ArmAdapter",
+      "Position": [
+        0.011,
+        0.01905255888,
+        0.01
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "ArmBolt_3",
+      "Part": "M4ArmBolt",
+      "Parent": "ArmAdapter",
+      "Position": [
+        -0.011,
+        0.01905255888,
+        0.01
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "ArmBolt_4",
+      "Part": "M4ArmBolt",
+      "Parent": "ArmAdapter",
+      "Position": [
+        -0.022,
+        0.0,
+        0.01
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "ArmBolt_5",
+      "Part": "M4ArmBolt",
+      "Parent": "ArmAdapter",
+      "Position": [
+        -0.011,
+        -0.01905255888,
+        0.01
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "ArmBolt_6",
+      "Part": "M4ArmBolt",
+      "Parent": "ArmAdapter",
+      "Position": [
+        0.011,
+        -0.01905255888,
+        0.01
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "MotorStay_1",
+      "Part": "DriveStandoff",
+      "Parent": "StationaryFrame",
+      "Position": [
+        -0.0255,
+        0.02906446542,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "MotorStayBolt_1",
+      "Part": "M4Bolt",
+      "Parent": "MotorPlate",
+      "Position": [
+        -0.0255,
+        0.02906446542,
+        -0.07
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "MotorStay_2",
+      "Part": "DriveStandoff",
+      "Parent": "StationaryFrame",
+      "Position": [
+        -0.0255,
+        0.07106446542,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "MotorStayBolt_2",
+      "Part": "M4Bolt",
+      "Parent": "MotorPlate",
+      "Position": [
+        -0.0255,
+        0.07106446542,
+        -0.07
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "MotorStay_3",
+      "Part": "DriveStandoff",
+      "Parent": "StationaryFrame",
+      "Position": [
+        0.0255,
+        0.02906446542,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "MotorStayBolt_3",
+      "Part": "M4Bolt",
+      "Parent": "MotorPlate",
+      "Position": [
+        0.0255,
+        0.02906446542,
+        -0.07
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "MotorStay_4",
+      "Part": "DriveStandoff",
+      "Parent": "StationaryFrame",
+      "Position": [
+        0.0255,
+        0.07106446542,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "MotorStayBolt_4",
+      "Part": "M4Bolt",
+      "Parent": "MotorPlate",
+      "Position": [
+        0.0255,
+        0.07106446542,
+        -0.07
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "EncoderScrew_1",
+      "Part": "M3Bolt",
+      "Parent": "EncoderBoard",
+      "Position": [
+        -0.01,
+        -0.01,
+        -0.0736
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "EncoderScrew_2",
+      "Part": "M3Bolt",
+      "Parent": "EncoderBoard",
+      "Position": [
+        -0.01,
+        0.01,
+        -0.0736
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "EncoderScrew_3",
+      "Part": "M3Bolt",
+      "Parent": "EncoderBoard",
+      "Position": [
+        0.01,
+        -0.01,
+        -0.0736
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "EncoderScrew_4",
+      "Part": "M3Bolt",
+      "Parent": "EncoderBoard",
+      "Position": [
+        0.01,
+        0.01,
+        -0.0736
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "InputCarrier",
+      "Part": "DriveCarrier",
+      "Parent": "MotorPlate",
+      "Position": [
+        0.0,
+        0.05006446542,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "FrontInputBearing",
+      "Part": "Bearing688Envelope",
+      "Parent": "InputCarrier",
+      "Position": [
+        0.0,
+        0.05006446542,
+        -0.06805
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "RearInputBearing",
+      "Part": "Bearing688Envelope",
+      "Parent": "InputCarrier",
+      "Position": [
+        0.0,
+        0.05006446542,
+        -0.08705
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "FrontInputRing",
+      "Part": "InputSnapRing",
+      "Parent": "InputCarrier",
+      "Position": [
+        0.0,
+        0.05006446542,
+        -0.06515
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "RearInputRing",
+      "Part": "InputSnapRing",
+      "Parent": "InputCarrier",
+      "Position": [
+        0.0,
+        0.05006446542,
+        -0.09015
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "SupportedInput",
+      "Part": "IndependentInputShaft",
+      "Parent": "InputCarrier",
+      "Position": [
+        0.0,
+        0.05006446542,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "IndependentPivot"
+    },
+    {
+      "Name": "KeyedDriver15T",
+      "Part": "KeyedDriver15T",
+      "Parent": "SupportedInput",
+      "Position": [
+        0.0,
+        0.05006446542,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "PulleyKey2x2",
+      "Part": "PulleyKey2x2",
+      "Parent": "SupportedInput",
+      "Position": [
+        0.0,
+        0.05006446542,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "PulleySpacer",
+      "Part": "PulleySpacer",
+      "Parent": "SupportedInput",
+      "Position": [
+        0.0,
+        0.05006446542,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "CouplerSpacer",
+      "Part": "CouplerSpacer",
+      "Parent": "SupportedInput",
+      "Position": [
+        0.0,
+        0.05006446542,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "AxialWasher",
+      "Part": "AxialWasher",
+      "Parent": "SupportedInput",
+      "Position": [
+        0.0,
+        0.05006446542,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "LowHeadM4",
+      "Part": "LowHeadM4",
+      "Parent": "SupportedInput",
+      "Position": [
+        0.0,
+        0.05006446542,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "OldhamDrivenHub",
+      "Part": "OldhamDrivenHub",
+      "Parent": "SupportedInput",
+      "Position": [
+        0.0,
+        0.05006446542,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "OldhamCrossDisk",
+      "Part": "OldhamCrossDisk",
+      "Parent": "SupportedInput",
+      "Position": [
+        0.0,
+        0.05006446542,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "OldhamDrivingHub",
+      "Part": "OldhamDrivingHub",
+      "Parent": "SupportedInput",
+      "Position": [
+        0.0,
+        0.05006446542,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "CarrierBolt_1",
+      "Part": "Carrier_M3x8",
+      "Parent": "InputCarrier",
+      "Position": [
+        -0.0155,
+        0.03456446542,
+        -0.066
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "CarrierBolt_2",
+      "Part": "Carrier_M3x8",
+      "Parent": "InputCarrier",
+      "Position": [
+        -0.0155,
+        0.06556446542,
+        -0.066
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "CarrierBolt_3",
+      "Part": "Carrier_M3x8",
+      "Parent": "InputCarrier",
+      "Position": [
+        0.0155,
+        0.03456446542,
+        -0.066
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "CarrierBolt_4",
+      "Part": "Carrier_M3x8",
+      "Parent": "InputCarrier",
+      "Position": [
+        0.0155,
+        0.06556446542,
+        -0.066
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "HubClamp_1",
+      "Part": "ClampM3",
+      "Parent": "SupportedInput",
+      "Position": [
+        0.0077,
+        0.05666446542,
+        -0.0969
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "HubClamp_2",
+      "Part": "ClampM3",
+      "Parent": "SupportedInput",
+      "Position": [
+        0.0077,
+        0.05666446542,
+        -0.1142
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0
+      ],
+      "Role": "FixedMount"
+    },
+    {
+      "Name": "RailLeft",
+      "Part": "SlideRail",
+      "Parent": "InputCarrier",
+      "Role": "FixedMount",
+      "Position": [
+        -0.0175,
+        0.05006446542,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "RailRight",
+      "Part": "SlideRail",
+      "Parent": "InputCarrier",
+      "Role": "FixedMount",
+      "Position": [
+        0.0175,
+        0.05006446542,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GearStopLeft",
+      "Part": "GearStopAndLeftJaw",
+      "Parent": "InputCarrier",
+      "Role": "FixedMount",
+      "Position": [
+        0.0,
+        0.05006446542,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GearJawRight",
+      "Part": "RemovableGearJaw",
+      "Parent": "GearStopLeft",
+      "Role": "FixedMount",
+      "Position": [
+        0.0,
+        0.05006446542,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "MGL17G5Body",
+      "Part": "MGL17G5_Housing",
+      "Parent": "GearStopLeft",
+      "Role": "FixedMount",
+      "Position": [
+        0.0,
+        0.05006446542,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "ReducerOutputGauge",
+      "Part": "MGL17G5_Output",
+      "Parent": "SupportedInput",
+      "Role": "FixedMount",
+      "Position": [
+        0.0,
+        0.05006446542,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "StepperBody",
+      "Part": "Stepper17E1KBK05_07",
+      "Parent": "MGL17G5Body",
+      "Role": "FixedMount",
+      "Position": [
+        0.0,
+        0.05006446542,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "PowerOffBrake",
+      "Part": "Brake24V_0p5Nm",
+      "Parent": "StepperBody",
+      "Role": "FixedMount",
+      "Position": [
+        0.0,
+        0.05006446542,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "MotorEncoderCover",
+      "Part": "EncoderRearHousing",
+      "Parent": "PowerOffBrake",
+      "Role": "FixedMount",
+      "Position": [
+        0.0,
+        0.05006446542,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "HarnessBend",
+      "Part": "HarnessBendReserve",
+      "Parent": "MotorEncoderCover",
+      "Role": "FixedMount",
+      "Position": [
+        0.0,
+        0.05006446542,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "PigtailPlug",
+      "Part": "PigtailConnectorReserve",
+      "Parent": "HarnessBend",
+      "Role": "FixedMount",
+      "Position": [
+        0.0,
+        0.05006446542,
+        0.0
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "RailTie_1",
+      "Part": "RailTieM4",
+      "Parent": "GearStopLeft",
+      "Role": "FixedMount",
+      "Position": [
+        -0.0175,
+        0.04256446542,
+        -0.12771
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "Name": "RailTie_2",
+      "Part": "RailTieM4",
+      "Parent": "GearStopLeft",
+      "Role": "FixedMount",
+      "Position": [
+        -0.0175,
+        0.05756446542,
+        -0.12771
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "Name": "RailTie_3",
+      "Part": "RailTieM4",
+      "Parent": "GearStopLeft",
+      "Role": "FixedMount",
+      "Position": [
+        0.0175,
+        0.04256446542,
+        -0.12771
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "Name": "RailTie_4",
+      "Part": "RailTieM4",
+      "Parent": "GearStopLeft",
+      "Role": "FixedMount",
+      "Position": [
+        0.0175,
+        0.05756446542,
+        -0.12771
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "Name": "GearClampTie_1",
+      "Part": "GearClampTieM4",
+      "Parent": "GearJawRight",
+      "Role": "FixedMount",
+      "Position": [
+        0.026,
+        0.02656446542,
+        -0.14586
+      ],
+      "Rotation": [
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GearClampTie_2",
+      "Part": "GearClampTieM4",
+      "Parent": "GearJawRight",
+      "Role": "FixedMount",
+      "Position": [
+        0.026,
+        0.07356446542,
+        -0.14586
+      ],
+      "Rotation": [
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "Files": {
+    "StationaryFrame": "stages/SixAxisArm-J2-InputSupport/CAD/ID_StationaryFrame.SLDPRT",
+    "YawFoot": "stages/SixAxisArm-J2-InputSupport/CAD/ID_YawFoot.SLDPRT",
+    "FrameGusset": "stages/SixAxisArm-J2-InputSupport/CAD/ID_FrameGusset.SLDPRT",
+    "Cartridge": "stages/SixAxisArm-J2-InputSupport/CAD/ID_Cartridge.SLDPRT",
+    "Bearing6002Outer": "stages/SixAxisArm-J2-InputSupport/CAD/ID_Bearing6002Outer.SLDPRT",
+    "RearOuterRetainer": "stages/SixAxisArm-J2-InputSupport/CAD/ID_RearOuterRetainer.SLDPRT",
+    "FrontOuterRetainer": "stages/SixAxisArm-J2-InputSupport/CAD/ID_FrontOuterRetainer.SLDPRT",
+    "OutputSpindle": "stages/SixAxisArm-J2-InputSupport/CAD/ID_OutputSpindle.SLDPRT",
+    "Bearing6002Inner": "stages/SixAxisArm-J2-InputSupport/CAD/ID_Bearing6002Inner.SLDPRT",
+    "BearingSeal": "stages/SixAxisArm-J2-InputSupport/CAD/ID_BearingSeal.SLDPRT",
+    "RearInnerCollar": "stages/SixAxisArm-J2-InputSupport/CAD/ID_RearInnerCollar.SLDPRT",
+    "FrontInnerSpacer": "stages/SixAxisArm-J2-InputSupport/CAD/ID_FrontInnerSpacer.SLDPRT",
+    "ArmAdapter": "stages/SixAxisArm-J2-InputSupport/CAD/ID_ArmAdapter.SLDPRT",
+    "DrivenPulley": "stages/SixAxisArm-J2-InputSupport/CAD/ID_DrivenPulley.SLDPRT",
+    "MotorPlate": "stages/SixAxisArm-J2-InputSupport/CAD/ID_MotorPlate.SLDPRT",
+    "TimingBelt": "stages/SixAxisArm-J2-InputSupport/CAD/ID_TimingBelt.SLDPRT",
+    "EncoderSupport": "stages/SixAxisArm-J2-InputSupport/CAD/ID_EncoderSupport.SLDPRT",
+    "EncoderStay": "stages/SixAxisArm-J2-InputSupport/CAD/ID_EncoderStay.SLDPRT",
+    "M4Bolt": "stages/SixAxisArm-J2-InputSupport/CAD/ID_M4Bolt.SLDPRT",
+    "EncoderBoard": "stages/SixAxisArm-J2-InputSupport/CAD/ID_EncoderBoard.SLDPRT",
+    "AngleIC": "stages/SixAxisArm-J2-InputSupport/CAD/ID_AngleIC.SLDPRT",
+    "EncoderMagnet": "stages/SixAxisArm-J2-InputSupport/CAD/ID_EncoderMagnet.SLDPRT",
+    "M4ArmBolt": "stages/SixAxisArm-J2-InputSupport/CAD/ID_M4ArmBolt.SLDPRT",
+    "DriveStandoff": "stages/SixAxisArm-J2-InputSupport/CAD/ID_DriveStandoff.SLDPRT",
+    "M3Bolt": "stages/SixAxisArm-J2-InputSupport/CAD/ID_M3Bolt.SLDPRT",
+    "Bearing688Envelope": "stages/SixAxisArm-J2-InputSupport/CAD/ID_Bearing688Envelope.SLDPRT",
+    "InputSnapRing": "stages/SixAxisArm-J2-InputSupport/CAD/ID_InputSnapRing.SLDPRT",
+    "IndependentInputShaft": "stages/SixAxisArm-J2-InputSupport/CAD/ID_IndependentInputShaft.SLDPRT",
+    "KeyedDriver15T": "stages/SixAxisArm-J2-InputSupport/CAD/ID_KeyedDriver15T.SLDPRT",
+    "PulleyKey2x2": "stages/SixAxisArm-J2-InputSupport/CAD/ID_PulleyKey2x2.SLDPRT",
+    "PulleySpacer": "stages/SixAxisArm-J2-InputSupport/CAD/ID_PulleySpacer.SLDPRT",
+    "CouplerSpacer": "stages/SixAxisArm-J2-InputSupport/CAD/ID_CouplerSpacer.SLDPRT",
+    "AxialWasher": "stages/SixAxisArm-J2-InputSupport/CAD/ID_AxialWasher.SLDPRT",
+    "LowHeadM4": "stages/SixAxisArm-J2-InputSupport/CAD/ID_LowHeadM4.SLDPRT",
+    "OldhamDrivenHub": "stages/SixAxisArm-J2-InputSupport/CAD/ID_OldhamDrivenHub.SLDPRT",
+    "OldhamCrossDisk": "stages/SixAxisArm-J2-InputSupport/CAD/ID_OldhamCrossDisk.SLDPRT",
+    "OldhamDrivingHub": "stages/SixAxisArm-J2-InputSupport/CAD/ID_OldhamDrivingHub.SLDPRT",
+    "Carrier_M3x8": "stages/SixAxisArm-J2-InputSupport/CAD/ID_Carrier_M3x8.SLDPRT",
+    "ClampM3": "stages/SixAxisArm-J2-InputSupport/CAD/ID_ClampM3.SLDPRT",
+    "DriveCarrier": "stages/SixAxisArm-J2-DriveLayout/CAD/DL_DriveCarrier.SLDPRT",
+    "SlideRail": "stages/SixAxisArm-J2-DriveLayout/CAD/DL_SlideRail.SLDPRT",
+    "GearStopAndLeftJaw": "stages/SixAxisArm-J2-DriveLayout/CAD/DL_GearStopAndLeftJaw.SLDPRT",
+    "RemovableGearJaw": "stages/SixAxisArm-J2-DriveLayout/CAD/DL_RemovableGearJaw.SLDPRT",
+    "MGL17G5_Housing": "stages/SixAxisArm-J2-DriveLayout/CAD/DL_MGL17G5_Housing.SLDPRT",
+    "MGL17G5_Output": "stages/SixAxisArm-J2-DriveLayout/CAD/DL_MGL17G5_Output.SLDPRT",
+    "Stepper17E1KBK05_07": "stages/SixAxisArm-J2-DriveLayout/CAD/DL_Stepper17E1KBK05_07.SLDPRT",
+    "Brake24V_0p5Nm": "stages/SixAxisArm-J2-DriveLayout/CAD/DL_Brake24V_0p5Nm.SLDPRT",
+    "EncoderRearHousing": "stages/SixAxisArm-J2-DriveLayout/CAD/DL_EncoderRearHousing.SLDPRT",
+    "HarnessBendReserve": "stages/SixAxisArm-J2-DriveLayout/CAD/DL_HarnessBendReserve.SLDPRT",
+    "PigtailConnectorReserve": "stages/SixAxisArm-J2-DriveLayout/CAD/DL_PigtailConnectorReserve.SLDPRT",
+    "RailTieM4": "stages/SixAxisArm-J2-DriveLayout/CAD/DL_RailTieM4.SLDPRT",
+    "GearClampTieM4": "stages/SixAxisArm-J2-DriveLayout/CAD/DL_GearClampTieM4.SLDPRT",
+    "ClampToolProbe": "stages/SixAxisArm-J2-DriveLayout/CAD/DL_ClampToolProbe.SLDPRT",
+    "CouplerToolProbe": "stages/SixAxisArm-J2-DriveLayout/CAD/DL_CouplerToolProbe.SLDPRT"
+  },
+  "WholeArm": [
+    {
+      "Name": "Base",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_Base.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Forearm",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_Forearm.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0.049,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "WristRoll",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_WristRoll.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.155,
+        0.061,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "WristPitch",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_WristPitch.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.188,
+        0.08199999999999999,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ToolCarrier",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_ToolCarrier.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.232,
+        0.092,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FootWasher1",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_BaseWasher.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        -0.063,
+        -0.054,
+        0.018,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FootAnchor1",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_BaseAnchor.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        -0.063,
+        -0.054,
+        0.0194,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FootWasher2",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_BaseWasher.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        -0.063,
+        0.054,
+        0.018,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FootAnchor2",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_BaseAnchor.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        -0.063,
+        0.054,
+        0.0194,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FootWasher3",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_BaseWasher.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.063,
+        -0.054,
+        0.018,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FootAnchor3",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_BaseAnchor.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.063,
+        -0.054,
+        0.0194,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FootWasher4",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_BaseWasher.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.063,
+        0.054,
+        0.018,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FootAnchor4",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_BaseAnchor.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.063,
+        0.054,
+        0.0194,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "YawDustSeal",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_YawSeal.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.036,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ElbowCover",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_MediumJointCover.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0.07100000000000001,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ElbowPlug",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_MediumCenterPlug.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0.082,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ElbowScrew1",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_BoltM4.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0181865335,
+        0.07500000000000001,
+        0.2845,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ElbowScrew2",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_BoltM4.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0.07500000000000001,
+        0.27399999999999997,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ElbowScrew3",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_BoltM4.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        -0.0181865335,
+        0.07500000000000001,
+        0.2845,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ElbowScrew4",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_BoltM4.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        -0.0181865335,
+        0.07500000000000001,
+        0.3055,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ElbowScrew5",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_BoltM4.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0.07500000000000001,
+        0.316,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ElbowScrew6",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_BoltM4.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0181865335,
+        0.07500000000000001,
+        0.3055,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "WristCover",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_SmallJointCover.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.188,
+        0.102,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "WristPlug",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_SmallCenterPlug.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.188,
+        0.11299999999999999,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "WristScrew1",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.2013367912,
+        0.106,
+        0.2873,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "WristScrew2",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.1803,
+        0.106,
+        0.2816632088,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "WristScrew3",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.1746632088,
+        0.106,
+        0.30269999999999997,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "WristScrew4",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.1957,
+        0.106,
+        0.30833679119999996,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ForearmSidePanel",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_ForearmServicePanel.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.074,
+        0.07200000000000001,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ForearmPanelScrew1",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.03,
+        0.07490000000000001,
+        0.302,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ForearmPanelScrew2",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.03,
+        0.07490000000000001,
+        0.288,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ForearmPanelScrew3",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.118,
+        0.07490000000000001,
+        0.302,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ForearmPanelScrew4",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.118,
+        0.07490000000000001,
+        0.288,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LeftRailCheek",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_EndCheek.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.2695,
+        0.14100000000000001,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RightRailCheek",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_EndCheek.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.2695,
+        0.043,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "UpperGuideRod",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_GuideRod.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.261,
+        0.092,
+        0.305,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LowerGuideRod",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_GuideRod.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.261,
+        0.092,
+        0.285,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "OpposedLeadScrew",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_LeadScrew.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.273,
+        0.092,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "MotorCoupling",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_DriveCoupler.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.273,
+        0.037,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GripperServo",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_GripperMotor.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0.273,
+        0.032,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "JawLeft",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_FingerSlider.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.267,
+        0.126,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LeftJawArm",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_JawArm.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.267,
+        0.126,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LeftJawPad",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_JawPad.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.267,
+        0.126,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LeftJawFastener1",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0.2846,
+        0.131,
+        0.288,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LeftJawFastener2",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0.2846,
+        0.131,
+        0.302,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LeftStop1",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_TravelStop.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.261,
+        0.136,
+        0.285,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LeftStop2",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_TravelStop.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.261,
+        0.136,
+        0.305,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "JawRight",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_FingerSlider.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.267,
+        0.057999999999999996,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RightJawArm",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_JawArm.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        -1,
+        0.267,
+        0.057999999999999996,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RightJawPad",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_JawPad.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        -1,
+        0.267,
+        0.057999999999999996,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RightJawFastener1",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0.2846,
+        0.053000000000000005,
+        0.302,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RightJawFastener2",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0.2846,
+        0.053000000000000005,
+        0.288,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RightStop1",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_TravelStop.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.261,
+        0.048,
+        0.285,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RightStop2",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/D_TravelStop.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.261,
+        0.048,
+        0.305,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J1 mounting disk",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/J1_J2RelievedMountDisk.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.042,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Detailed J2 shoulder",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/J2_Packaged_Drive.SLDASM",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0.025,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Updated upper arm",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/UpperArm_J2Interface.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0.025,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J1 mount bolt 1",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/J1_M5x14MountBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        -0.017,
+        -0.014,
+        0.074,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J1 mount bolt 2",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/J1_M5x14MountBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        -0.017,
+        0.014,
+        0.074,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J1 mount bolt 3",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/J1_M5x14MountBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.017,
+        -0.014,
+        0.074,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J1 mount bolt 4",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/J1_M5x14MountBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.017,
+        0.014,
+        0.074,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J2 arm bolt 1",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/J2_M4WebBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        -0.01,
+        0.025,
+        0.16899999999999998,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J2 arm bolt 2",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/J2_M4WebBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        -0.01,
+        0.025,
+        0.191,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J2 arm bolt 3",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/J2_M4WebBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0.01,
+        0.025,
+        0.16899999999999998,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J2 arm bolt 4",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/arm-parts/J2_M4WebBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0.01,
+        0.025,
+        0.191,
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "Slide": [
+    "InputCarrier",
+    "FrontInputBearing",
+    "RearInputBearing",
+    "FrontInputRing",
+    "RearInputRing",
+    "SupportedInput",
+    "KeyedDriver15T",
+    "PulleyKey2x2",
+    "PulleySpacer",
+    "CouplerSpacer",
+    "AxialWasher",
+    "LowHeadM4",
+    "OldhamDrivenHub",
+    "OldhamCrossDisk",
+    "OldhamDrivingHub",
+    "CarrierBolt_1",
+    "CarrierBolt_2",
+    "CarrierBolt_3",
+    "CarrierBolt_4",
+    "HubClamp_1",
+    "HubClamp_2",
+    "RailLeft",
+    "RailRight",
+    "GearStopLeft",
+    "GearJawRight",
+    "MGL17G5Body",
+    "ReducerOutputGauge",
+    "StepperBody",
+    "PowerOffBrake",
+    "MotorEncoderCover",
+    "HarnessBend",
+    "PigtailPlug",
+    "RailTie_1",
+    "RailTie_2",
+    "RailTie_3",
+    "RailTie_4",
+    "GearClampTie_1",
+    "GearClampTie_2"
+  ],
+  "AddedFit": [
+    "InputCarrier",
+    "FrontInputBearing",
+    "RearInputBearing",
+    "FrontInputRing",
+    "RearInputRing",
+    "SupportedInput",
+    "KeyedDriver15T",
+    "PulleyKey2x2",
+    "PulleySpacer",
+    "CouplerSpacer",
+    "AxialWasher",
+    "LowHeadM4",
+    "OldhamDrivenHub",
+    "OldhamCrossDisk",
+    "OldhamDrivingHub",
+    "CarrierBolt_1",
+    "CarrierBolt_2",
+    "CarrierBolt_3",
+    "CarrierBolt_4",
+    "HubClamp_1",
+    "HubClamp_2",
+    "RailLeft",
+    "RailRight",
+    "GearStopLeft",
+    "GearJawRight",
+    "MGL17G5Body",
+    "ReducerOutputGauge",
+    "StepperBody",
+    "PowerOffBrake",
+    "MotorEncoderCover",
+    "HarnessBend",
+    "PigtailPlug",
+    "RailTie_1",
+    "RailTie_2",
+    "RailTie_3",
+    "RailTie_4",
+    "GearClampTie_1",
+    "GearClampTie_2"
+  ],
+  "SlotTravelMm": 1.6,
+  "ToolProbes": [
+    {
+      "Name": "Tool_Clamp1",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/DL_ClampToolProbe.SLDPRT",
+      "Transform": [
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0.02912,
+        0.02656446542,
+        -0.14586,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "Tool_Clamp2",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/DL_ClampToolProbe.SLDPRT",
+      "Transform": [
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0.02912,
+        0.07356446542,
+        -0.14586,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "Tool_Coupler",
+      "File": "stages/SixAxisArm-J2-DriveLayout/CAD/DL_CouplerToolProbe.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0077,
+        0.05861446542,
+        -0.1142,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "ThreadPairs": [
+    [
+      "RailTie_1",
+      "InputCarrier"
+    ],
+    [
+      "RailTie_2",
+      "InputCarrier"
+    ],
+    [
+      "RailTie_3",
+      "InputCarrier"
+    ],
+    [
+      "RailTie_4",
+      "InputCarrier"
+    ],
+    [
+      "GearClampTie_1",
+      "GearStopLeft"
+    ],
+    [
+      "GearClampTie_2",
+      "GearStopLeft"
+    ]
+  ],
+  "RemovalStepsMm": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35
+  ],
+  "RemovedWithDrive": [
+    "MGL17G5Body",
+    "ReducerOutputGauge",
+    "StepperBody",
+    "PowerOffBrake",
+    "MotorEncoderCover",
+    "HarnessBend",
+    "PigtailPlug"
+  ],
+  "ServiceSkips": [
+    "GearJawRight",
+    "GearClampTie_1",
+    "GearClampTie_2"
+  ],
+  "Specs": {
+    "Motor": "17E1KBK05-07",
+    "MotorW_mm": 42.2,
+    "MotorLength_mm": 112.1,
+    "MotorMass_kg": 0.76,
+    "Gearhead": "MGL17-G5",
+    "GearheadW_mm": 42,
+    "GearheadLength_mm": 55,
+    "OutputD_mm": 8,
+    "OutputLength_mm": 21.5,
+    "MotorInputD_mm": 5,
+    "MotorInputLength_mm": 24,
+    "BrakeV": 24,
+    "BrakeStaticNm": 0.5,
+    "HarnessBendMm": 25,
+    "GearFrontZ_mm": -130.86,
+    "GearRearZ_mm": -185.86,
+    "MotorRearZ_mm": -297.96000000000004,
+    "GearFaceStrategy": "Size-based case clamp with positive front abutment. Verify as-built housing flats and case clamping before release.",
+    "ConnectorStrategy": "Planning envelope for the mated pigtail connectors. Verify cable exit and minimum bend against the chosen harness.",
+    "MotorSource": "https://www.omc-stepperonline.com/p-series-nema-17-closed-loop-stepper-motor-72ncm-101-98oz-in-with-electromagnetic-brake-17e1kbk05-07",
+    "GearSource": "https://www.omc-stepperonline.com/mgl-series-planetary-gearbox-gear-ratio-5-1-backlash-30arc-min-for-5mm-shaft-standard-nema-17-stepper-motor-mgl17-g5"
+  }
+}

@@ -1,0 +1,4974 @@
+{
+  "Parts": [
+    {
+      "Name": "UpperArm_J3Interface",
+      "Color": [
+        0.89,
+        0.34,
+        0.08
+      ],
+      "Density": 1400,
+      "Shapes": [
+        {
+          "Name": "Relieved_upper_arm_web",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            0.01525,
+            0.085
+          ],
+          "Size": [
+            0.046,
+            0.0105,
+            0.154
+          ],
+          "Axis": 1,
+          "Radius": 0.007,
+          "Holes": [
+            {
+              "Center": [
+                -0.01,
+                0.0,
+                0.044
+              ],
+              "Radius": 0.00165
+            },
+            {
+              "Center": [
+                -0.01,
+                0.0,
+                0.066
+              ],
+              "Radius": 0.00165
+            },
+            {
+              "Center": [
+                0.01,
+                0.0,
+                0.044
+              ],
+              "Radius": 0.00165
+            },
+            {
+              "Center": [
+                0.01,
+                0.0,
+                0.066
+              ],
+              "Radius": 0.00165
+            }
+          ],
+          "Contours": []
+        },
+        {
+          "Name": "J3_MountHub",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.016975,
+            0.17
+          ],
+          "Size": [
+            0.023,
+            0.01395
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J3_PilotRecess",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.0,
+            0.011,
+            0.17
+          ],
+          "Size": [
+            0.01115,
+            0.0024
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J3_ShaftClearance",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.0,
+            0.014,
+            0.17
+          ],
+          "Size": [
+            0.0052,
+            0.0082
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J3_CouplerPocket",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.0,
+            0.0211,
+            0.17
+          ],
+          "Size": [
+            0.011,
+            0.0064
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J3_mount_hole_1",
+          "Kind": "CutCylinder",
+          "Center": [
+            -0.013,
+            0.017,
+            0.157
+          ],
+          "Size": [
+            0.0016,
+            0.0144
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J3_mount_hole_2",
+          "Kind": "CutCylinder",
+          "Center": [
+            -0.013,
+            0.017,
+            0.183
+          ],
+          "Size": [
+            0.0016,
+            0.0144
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J3_mount_hole_3",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.013,
+            0.017,
+            0.157
+          ],
+          "Size": [
+            0.0016,
+            0.0144
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J3_mount_hole_4",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.013,
+            0.017,
+            0.183
+          ],
+          "Size": [
+            0.0016,
+            0.0144
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J3_bolt_cbore_1",
+          "Kind": "CutCylinder",
+          "Center": [
+            -0.013,
+            0.02235,
+            0.157
+          ],
+          "Size": [
+            0.00315,
+            0.0038
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J3_bolt_cbore_2",
+          "Kind": "CutCylinder",
+          "Center": [
+            -0.013,
+            0.02235,
+            0.183
+          ],
+          "Size": [
+            0.00315,
+            0.0038
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J3_bolt_cbore_3",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.013,
+            0.02235,
+            0.157
+          ],
+          "Size": [
+            0.00315,
+            0.0038
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J3_bolt_cbore_4",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.013,
+            0.02235,
+            0.183
+          ],
+          "Size": [
+            0.00315,
+            0.0038
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "Forearm_J4Housing",
+      "Color": [
+        0.89,
+        0.34,
+        0.08
+      ],
+      "Density": 1450,
+      "Shapes": [
+        {
+          "Name": "J3_Hub",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.011,
+            0.0
+          ],
+          "Size": [
+            0.022,
+            0.0219
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Top_Structural_Rail",
+          "Kind": "Box",
+          "Center": [
+            0.079,
+            0.012,
+            0.01725
+          ],
+          "Size": [
+            0.14,
+            0.02,
+            0.0045
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Bottom_Structural_Rail",
+          "Kind": "Box",
+          "Center": [
+            0.079,
+            0.012,
+            -0.01725
+          ],
+          "Size": [
+            0.14,
+            0.02,
+            0.0045
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Rear_Y_Bridge",
+          "Kind": "Box",
+          "Center": [
+            0.04,
+            0.022,
+            0.0
+          ],
+          "Size": [
+            0.024,
+            0.005,
+            0.031
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J4_Bulkhead",
+          "Kind": "Cylinder",
+          "Center": [
+            0.14995,
+            0.012,
+            0.0
+          ],
+          "Size": [
+            0.02,
+            0.01
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J3_CouplerPocket",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.0,
+            0.00565,
+            0.0
+          ],
+          "Size": [
+            0.0101,
+            0.0116
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J4_PilotRecess",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.14605,
+            0.012,
+            0.0
+          ],
+          "Size": [
+            0.01115,
+            0.0024
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J4_CouplerPocket",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.1511,
+            0.012,
+            0.0
+          ],
+          "Size": [
+            0.0092,
+            0.0084
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J4_mount_hole_1",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.15,
+            0.0005,
+            -0.0115
+          ],
+          "Size": [
+            0.0016,
+            0.0106
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J4_mount_hole_2",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.15,
+            0.0005,
+            0.0115
+          ],
+          "Size": [
+            0.0016,
+            0.0106
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J4_mount_hole_3",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.15,
+            0.0235,
+            -0.0115
+          ],
+          "Size": [
+            0.0016,
+            0.0106
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J4_mount_hole_4",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.15,
+            0.0235,
+            0.0115
+          ],
+          "Size": [
+            0.0016,
+            0.0106
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J4_bolt_cbore_1",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.1533,
+            0.0005,
+            -0.0115
+          ],
+          "Size": [
+            0.00315,
+            0.0038
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J4_bolt_cbore_2",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.1533,
+            0.0005,
+            0.0115
+          ],
+          "Size": [
+            0.00315,
+            0.0038
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J4_bolt_cbore_3",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.1533,
+            0.0235,
+            -0.0115
+          ],
+          "Size": [
+            0.00315,
+            0.0038
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J4_bolt_cbore_4",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.1533,
+            0.0235,
+            0.0115
+          ],
+          "Size": [
+            0.00315,
+            0.0038
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "WristRoll_J5Housing",
+      "Color": [
+        0.21,
+        0.26,
+        0.31
+      ],
+      "Density": 1800,
+      "Shapes": [
+        {
+          "Name": "J4_BearingHub",
+          "Kind": "Cylinder",
+          "Center": [
+            0.009,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.018,
+            0.01795
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "WristRoll_Neck",
+          "Kind": "Box",
+          "Center": [
+            0.0145,
+            0.003,
+            0.0
+          ],
+          "Size": [
+            0.007,
+            0.016,
+            0.028
+          ],
+          "Axis": 2,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J5_MountFlange",
+          "Kind": "RoundRect",
+          "Center": [
+            0.03225,
+            0.007,
+            0.0
+          ],
+          "Size": [
+            0.0315,
+            0.008,
+            0.03
+          ],
+          "Axis": 1,
+          "Radius": 0.0035,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J4_CouplerSocket",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.00465,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.0086,
+            0.0096
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J5_PilotRecess",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.033,
+            0.00405,
+            0.0
+          ],
+          "Size": [
+            0.01115,
+            0.0023
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J5_ShaftClearance",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.033,
+            0.007,
+            0.0
+          ],
+          "Size": [
+            0.006,
+            0.0084
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J5_mount_hole_1",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.0215,
+            0.007,
+            -0.0115
+          ],
+          "Size": [
+            0.0016,
+            0.0086
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J5_mount_hole_2",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.0215,
+            0.007,
+            0.0115
+          ],
+          "Size": [
+            0.0016,
+            0.0086
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J5_mount_hole_3",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.0445,
+            0.007,
+            -0.0115
+          ],
+          "Size": [
+            0.0016,
+            0.0086
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J5_mount_hole_4",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.0445,
+            0.007,
+            0.0115
+          ],
+          "Size": [
+            0.0016,
+            0.0086
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J5_bolt_cbore_1",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.0215,
+            0.00935,
+            -0.0115
+          ],
+          "Size": [
+            0.00315,
+            0.0038
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J5_bolt_cbore_2",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.0215,
+            0.00935,
+            0.0115
+          ],
+          "Size": [
+            0.00315,
+            0.0038
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J5_bolt_cbore_3",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.0445,
+            0.00935,
+            -0.0115
+          ],
+          "Size": [
+            0.00315,
+            0.0038
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J5_bolt_cbore_4",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.0445,
+            0.00935,
+            0.0115
+          ],
+          "Size": [
+            0.00315,
+            0.0038
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "J3_PG14_Gearbox",
+      "Color": [
+        0.58,
+        0.62,
+        0.66
+      ],
+      "Density": 7800,
+      "Shapes": [
+        {
+          "Name": "PG14_front_flange",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            -0.003,
+            0.0
+          ],
+          "Size": [
+            0.035,
+            0.006,
+            0.035
+          ],
+          "Axis": 1,
+          "Radius": 0.0035,
+          "Holes": [
+            {
+              "Center": [
+                -0.013,
+                0.0,
+                -0.013
+              ],
+              "Radius": 0.0013
+            },
+            {
+              "Center": [
+                -0.013,
+                0.0,
+                0.013
+              ],
+              "Radius": 0.0013
+            },
+            {
+              "Center": [
+                0.013,
+                0.0,
+                -0.013
+              ],
+              "Radius": 0.0013
+            },
+            {
+              "Center": [
+                0.013,
+                0.0,
+                0.013
+              ],
+              "Radius": 0.0013
+            }
+          ],
+          "Contours": []
+        },
+        {
+          "Name": "PG14_pilot",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.001,
+            0.0
+          ],
+          "Size": [
+            0.011,
+            0.002
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "PG14_barrel",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.0194,
+            0.0
+          ],
+          "Size": [
+            0.0165,
+            0.0268
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "PG14_rear_adapter",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            -0.0348,
+            0.0
+          ],
+          "Size": [
+            0.035,
+            0.004,
+            0.035
+          ],
+          "Axis": 1,
+          "Radius": 0.0035,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "PG14_output_shaft",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.009,
+            0.0
+          ],
+          "Size": [
+            0.003,
+            0.018
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "PG14_shaft_D_flat",
+          "Kind": "CutBox",
+          "Center": [
+            0.0,
+            0.012,
+            0.003
+          ],
+          "Size": [
+            0.0064,
+            0.0124,
+            0.0012
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "J3_14HS20_Motor",
+      "Color": [
+        0.11,
+        0.13,
+        0.16
+      ],
+      "Density": 7600,
+      "Shapes": [
+        {
+          "Name": "Motor_front_cap",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            -0.005,
+            0.0
+          ],
+          "Size": [
+            0.035,
+            0.01,
+            0.035
+          ],
+          "Axis": 1,
+          "Radius": 0.003,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Motor_stator_core",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            -0.026,
+            0.0
+          ],
+          "Size": [
+            0.0344,
+            0.032,
+            0.0344
+          ],
+          "Axis": 1,
+          "Radius": 0.002,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Motor_rear_cap",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            -0.047,
+            0.0
+          ],
+          "Size": [
+            0.035,
+            0.01,
+            0.035
+          ],
+          "Axis": 1,
+          "Radius": 0.003,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Motor_rear_shaft",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.0665,
+            0.0
+          ],
+          "Size": [
+            0.0025,
+            0.029
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "J3_SWB004_Brake",
+      "Color": [
+        0.08,
+        0.09,
+        0.11
+      ],
+      "Density": 6800,
+      "Shapes": [
+        {
+          "Name": "SWB004_housing",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            -0.012,
+            0.0
+          ],
+          "Size": [
+            0.035,
+            0.024,
+            0.035
+          ],
+          "Axis": 1,
+          "Radius": 0.0035,
+          "Holes": [
+            {
+              "Center": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "Radius": 0.00265
+            }
+          ],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "J3_RearEncoder",
+      "Color": [
+        0.14,
+        0.42,
+        0.68
+      ],
+      "Density": 2200,
+      "Shapes": [
+        {
+          "Name": "Encoder_cap",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.0055,
+            0.0
+          ],
+          "Size": [
+            0.014,
+            0.011
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Encoder_shaft_pocket",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.0,
+            -0.0025,
+            0.0
+          ],
+          "Size": [
+            0.00265,
+            0.0062
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "J3_OutputCoupler",
+      "Color": [
+        0.76,
+        0.8,
+        0.84
+      ],
+      "Density": 2700,
+      "Shapes": [
+        {
+          "Name": "J3_rigid_coupler_hub",
+          "Kind": "Tube",
+          "Center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.0098,
+            0.016,
+            0.0031
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "J3_M3x16Bolt",
+      "Color": [
+        0.46,
+        0.49,
+        0.54
+      ],
+      "Density": 7850,
+      "Shapes": [
+        {
+          "Name": "J3_M3x16Bolt_head",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.00155,
+            0.0
+          ],
+          "Size": [
+            0.0027,
+            0.003
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J3_M3x16Bolt_shank",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.0079,
+            0.0
+          ],
+          "Size": [
+            0.00145,
+            0.0162
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "J4_PG5_Gearbox",
+      "Color": [
+        0.58,
+        0.62,
+        0.66
+      ],
+      "Density": 7600,
+      "Shapes": [
+        {
+          "Name": "PG5_front_flange",
+          "Kind": "RoundRect",
+          "Center": [
+            -0.003,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.006,
+            0.028,
+            0.028
+          ],
+          "Axis": 0,
+          "Radius": 0.003,
+          "Holes": [
+            {
+              "Center": [
+                0.0,
+                -0.0115,
+                -0.0115
+              ],
+              "Radius": 0.0013
+            },
+            {
+              "Center": [
+                0.0,
+                -0.0115,
+                0.0115
+              ],
+              "Radius": 0.0013
+            },
+            {
+              "Center": [
+                0.0,
+                0.0115,
+                -0.0115
+              ],
+              "Radius": 0.0013
+            },
+            {
+              "Center": [
+                0.0,
+                0.0115,
+                0.0115
+              ],
+              "Radius": 0.0013
+            }
+          ],
+          "Contours": []
+        },
+        {
+          "Name": "PG5_pilot",
+          "Kind": "Cylinder",
+          "Center": [
+            0.001,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.011,
+            0.002
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "PG5_barrel",
+          "Kind": "Cylinder",
+          "Center": [
+            -0.0156,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.0135,
+            0.0192
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "PG5_rear_adapter",
+          "Kind": "RoundRect",
+          "Center": [
+            -0.0272,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.004,
+            0.028,
+            0.028
+          ],
+          "Axis": 0,
+          "Radius": 0.003,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "PG5_output_shaft",
+          "Kind": "Cylinder",
+          "Center": [
+            0.009,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.003,
+            0.018
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "PG5_shaft_D_flat",
+          "Kind": "CutBox",
+          "Center": [
+            0.012,
+            0.0,
+            0.003
+          ],
+          "Size": [
+            0.0124,
+            0.0064,
+            0.0012
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "J4_11HS12_Motor",
+      "Color": [
+        0.11,
+        0.13,
+        0.16
+      ],
+      "Density": 7500,
+      "Shapes": [
+        {
+          "Name": "Motor_front_cap",
+          "Kind": "RoundRect",
+          "Center": [
+            -0.0045,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.009,
+            0.028,
+            0.028
+          ],
+          "Axis": 0,
+          "Radius": 0.0025,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Motor_stator_core",
+          "Kind": "RoundRect",
+          "Center": [
+            -0.01575,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.0135,
+            0.0274,
+            0.0274
+          ],
+          "Axis": 0,
+          "Radius": 0.0018,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Motor_rear_cap",
+          "Kind": "RoundRect",
+          "Center": [
+            -0.027,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.009,
+            0.028,
+            0.028
+          ],
+          "Axis": 0,
+          "Radius": 0.0025,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Motor_rear_shaft",
+          "Kind": "Cylinder",
+          "Center": [
+            -0.0435,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.0025,
+            0.024
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "J4_SWB003_Brake",
+      "Color": [
+        0.08,
+        0.09,
+        0.11
+      ],
+      "Density": 6800,
+      "Shapes": [
+        {
+          "Name": "SWB003_housing",
+          "Kind": "RoundRect",
+          "Center": [
+            -0.01,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.02,
+            0.028,
+            0.028
+          ],
+          "Axis": 0,
+          "Radius": 0.003,
+          "Holes": [
+            {
+              "Center": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "Radius": 0.00265
+            }
+          ],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "J4_RearEncoder",
+      "Color": [
+        0.14,
+        0.42,
+        0.68
+      ],
+      "Density": 2200,
+      "Shapes": [
+        {
+          "Name": "Encoder_cap",
+          "Kind": "Cylinder",
+          "Center": [
+            -0.00465,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.012,
+            0.0093
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Encoder_shaft_pocket",
+          "Kind": "CutCylinder",
+          "Center": [
+            -0.00225,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.00265,
+            0.0047
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "J4_OutputCoupler",
+      "Color": [
+        0.76,
+        0.8,
+        0.84
+      ],
+      "Density": 2700,
+      "Shapes": [
+        {
+          "Name": "J4_rigid_coupler_hub",
+          "Kind": "Tube",
+          "Center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.0083,
+            0.014,
+            0.0031
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "J4_M3x14Bolt",
+      "Color": [
+        0.46,
+        0.49,
+        0.54
+      ],
+      "Density": 7850,
+      "Shapes": [
+        {
+          "Name": "J4_M3x14Bolt_head",
+          "Kind": "Cylinder",
+          "Center": [
+            0.00155,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.0027,
+            0.003
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J4_M3x14Bolt_shank",
+          "Kind": "Cylinder",
+          "Center": [
+            -0.0069,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.00145,
+            0.0142
+          ],
+          "Axis": 0,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "J5_PG27_Gearbox",
+      "Color": [
+        0.58,
+        0.62,
+        0.66
+      ],
+      "Density": 7600,
+      "Shapes": [
+        {
+          "Name": "PG27_front_flange",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            -0.003,
+            0.0
+          ],
+          "Size": [
+            0.028,
+            0.006,
+            0.028
+          ],
+          "Axis": 1,
+          "Radius": 0.003,
+          "Holes": [
+            {
+              "Center": [
+                -0.0115,
+                0.0,
+                -0.0115
+              ],
+              "Radius": 0.0013
+            },
+            {
+              "Center": [
+                -0.0115,
+                0.0,
+                0.0115
+              ],
+              "Radius": 0.0013
+            },
+            {
+              "Center": [
+                0.0115,
+                0.0,
+                -0.0115
+              ],
+              "Radius": 0.0013
+            },
+            {
+              "Center": [
+                0.0115,
+                0.0,
+                0.0115
+              ],
+              "Radius": 0.0013
+            }
+          ],
+          "Contours": []
+        },
+        {
+          "Name": "PG27_pilot",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.001,
+            0.0
+          ],
+          "Size": [
+            0.011,
+            0.002
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "PG27_barrel",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.0185,
+            0.0
+          ],
+          "Size": [
+            0.0135,
+            0.025
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "PG27_rear_adapter",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            -0.033,
+            0.0
+          ],
+          "Size": [
+            0.028,
+            0.004,
+            0.028
+          ],
+          "Axis": 1,
+          "Radius": 0.003,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "PG27_output_shaft",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.008975,
+            0.0
+          ],
+          "Size": [
+            0.003,
+            0.01795
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "PG27_shaft_D_flat",
+          "Kind": "CutBox",
+          "Center": [
+            0.0,
+            0.012,
+            0.003
+          ],
+          "Size": [
+            0.0064,
+            0.012,
+            0.0012
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "J5_11HS12_Motor",
+      "Color": [
+        0.11,
+        0.13,
+        0.16
+      ],
+      "Density": 7500,
+      "Shapes": [
+        {
+          "Name": "Motor_front_cap",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            -0.0045,
+            0.0
+          ],
+          "Size": [
+            0.028,
+            0.009,
+            0.028
+          ],
+          "Axis": 1,
+          "Radius": 0.0025,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Motor_stator_core",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            -0.01575,
+            0.0
+          ],
+          "Size": [
+            0.0274,
+            0.0135,
+            0.0274
+          ],
+          "Axis": 1,
+          "Radius": 0.0018,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Motor_rear_cap",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            -0.027,
+            0.0
+          ],
+          "Size": [
+            0.028,
+            0.009,
+            0.028
+          ],
+          "Axis": 1,
+          "Radius": 0.0025,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Motor_rear_shaft",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.0435,
+            0.0
+          ],
+          "Size": [
+            0.0025,
+            0.024
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "J5_SWB003_Brake",
+      "Color": [
+        0.08,
+        0.09,
+        0.11
+      ],
+      "Density": 6800,
+      "Shapes": [
+        {
+          "Name": "SWB003_housing",
+          "Kind": "RoundRect",
+          "Center": [
+            0.0,
+            -0.01,
+            0.0
+          ],
+          "Size": [
+            0.028,
+            0.02,
+            0.028
+          ],
+          "Axis": 1,
+          "Radius": 0.003,
+          "Holes": [
+            {
+              "Center": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "Radius": 0.00265
+            }
+          ],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "J5_RearEncoder",
+      "Color": [
+        0.14,
+        0.42,
+        0.68
+      ],
+      "Density": 2200,
+      "Shapes": [
+        {
+          "Name": "Encoder_cap",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.00465,
+            0.0
+          ],
+          "Size": [
+            0.012,
+            0.0093
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "Encoder_shaft_pocket",
+          "Kind": "CutCylinder",
+          "Center": [
+            0.0,
+            -0.00225,
+            0.0
+          ],
+          "Size": [
+            0.00265,
+            0.0047
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "J5_OutputCoupler",
+      "Color": [
+        0.76,
+        0.8,
+        0.84
+      ],
+      "Density": 2700,
+      "Shapes": [
+        {
+          "Name": "J5_rigid_coupler_hub",
+          "Kind": "Tube",
+          "Center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Size": [
+            0.0098,
+            0.009,
+            0.0031
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    },
+    {
+      "Name": "J5_M3x14Bolt",
+      "Color": [
+        0.46,
+        0.49,
+        0.54
+      ],
+      "Density": 7850,
+      "Shapes": [
+        {
+          "Name": "J5_M3x14Bolt_head",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            0.00155,
+            0.0
+          ],
+          "Size": [
+            0.0027,
+            0.003
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        },
+        {
+          "Name": "J5_M3x14Bolt_shank",
+          "Kind": "Cylinder",
+          "Center": [
+            0.0,
+            -0.0069,
+            0.0
+          ],
+          "Size": [
+            0.00145,
+            0.0142
+          ],
+          "Axis": 1,
+          "Radius": 0.0,
+          "Holes": [],
+          "Contours": []
+        }
+      ]
+    }
+  ],
+  "Files": {
+    "UpperArm_J3Interface": "stages/SixAxisArm-J3J4J5-Drives/CAD/J345_UpperArm_J3Interface.SLDPRT",
+    "Forearm_J4Housing": "stages/SixAxisArm-J3J4J5-Drives/CAD/J345_Forearm_J4Housing.SLDPRT",
+    "WristRoll_J5Housing": "stages/SixAxisArm-J3J4J5-Drives/CAD/J345_WristRoll_J5Housing.SLDPRT",
+    "J3_PG14_Gearbox": "stages/SixAxisArm-J3J4J5-Drives/CAD/J345_J3_PG14_Gearbox.SLDPRT",
+    "J3_14HS20_Motor": "stages/SixAxisArm-J3J4J5-Drives/CAD/J345_J3_14HS20_Motor.SLDPRT",
+    "J3_SWB004_Brake": "stages/SixAxisArm-J3J4J5-Drives/CAD/J345_J3_SWB004_Brake.SLDPRT",
+    "J3_RearEncoder": "stages/SixAxisArm-J3J4J5-Drives/CAD/J345_J3_RearEncoder.SLDPRT",
+    "J3_OutputCoupler": "stages/SixAxisArm-J3J4J5-Drives/CAD/J345_J3_OutputCoupler.SLDPRT",
+    "J3_M3x16Bolt": "stages/SixAxisArm-J3J4J5-Drives/CAD/J345_J3_M3x16Bolt.SLDPRT",
+    "J4_PG5_Gearbox": "stages/SixAxisArm-J3J4J5-Drives/CAD/J345_J4_PG5_Gearbox.SLDPRT",
+    "J4_11HS12_Motor": "stages/SixAxisArm-J3J4J5-Drives/CAD/J345_J4_11HS12_Motor.SLDPRT",
+    "J4_SWB003_Brake": "stages/SixAxisArm-J3J4J5-Drives/CAD/J345_J4_SWB003_Brake.SLDPRT",
+    "J4_RearEncoder": "stages/SixAxisArm-J3J4J5-Drives/CAD/J345_J4_RearEncoder.SLDPRT",
+    "J4_OutputCoupler": "stages/SixAxisArm-J3J4J5-Drives/CAD/J345_J4_OutputCoupler.SLDPRT",
+    "J4_M3x14Bolt": "stages/SixAxisArm-J3J4J5-Drives/CAD/J345_J4_M3x14Bolt.SLDPRT",
+    "J5_PG27_Gearbox": "stages/SixAxisArm-J3J4J5-Drives/CAD/J345_J5_PG27_Gearbox.SLDPRT",
+    "J5_11HS12_Motor": "stages/SixAxisArm-J3J4J5-Drives/CAD/J345_J5_11HS12_Motor.SLDPRT",
+    "J5_SWB003_Brake": "stages/SixAxisArm-J3J4J5-Drives/CAD/J345_J5_SWB003_Brake.SLDPRT",
+    "J5_RearEncoder": "stages/SixAxisArm-J3J4J5-Drives/CAD/J345_J5_RearEncoder.SLDPRT",
+    "J5_OutputCoupler": "stages/SixAxisArm-J3J4J5-Drives/CAD/J345_J5_OutputCoupler.SLDPRT",
+    "J5_M3x14Bolt": "stages/SixAxisArm-J3J4J5-Drives/CAD/J345_J5_M3x14Bolt.SLDPRT"
+  },
+  "Subassemblies": [
+    {
+      "File": "J3_Elbow_Drive.SLDASM",
+      "Instances": [
+        {
+          "Name": "UpperArm_J3Interface",
+          "Part": "UpperArm_J3Interface",
+          "Parent": "",
+          "Position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Anchor",
+          "Group": "UpperArm",
+          "IncludeInDrive": false
+        },
+        {
+          "Name": "J3_PG14_Gearbox",
+          "Part": "J3_PG14_Gearbox",
+          "Parent": "UpperArm_J3Interface",
+          "Position": [
+            0.0,
+            0.01,
+            0.17
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Mount",
+          "Group": "UpperArm",
+          "IncludeInDrive": true
+        },
+        {
+          "Name": "J3_14HS20_Motor",
+          "Part": "J3_14HS20_Motor",
+          "Parent": "J3_PG14_Gearbox",
+          "Position": [
+            0.0,
+            -0.02685,
+            0.17
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Mount",
+          "Group": "UpperArm",
+          "IncludeInDrive": true
+        },
+        {
+          "Name": "J3_SWB004_Brake",
+          "Part": "J3_SWB004_Brake",
+          "Parent": "J3_14HS20_Motor",
+          "Position": [
+            0.0,
+            -0.0789,
+            0.17
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Mount",
+          "Group": "UpperArm",
+          "IncludeInDrive": true
+        },
+        {
+          "Name": "J3_RearEncoder",
+          "Part": "J3_RearEncoder",
+          "Parent": "J3_SWB004_Brake",
+          "Position": [
+            0.0,
+            -0.10295,
+            0.17
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Mount",
+          "Group": "UpperArm",
+          "IncludeInDrive": true
+        },
+        {
+          "Name": "J3_M3Bolt_1",
+          "Part": "J3_M3x16Bolt",
+          "Parent": "UpperArm_J3Interface",
+          "Position": [
+            -0.013,
+            0.02055,
+            0.157
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Mount",
+          "Group": "UpperArm",
+          "IncludeInDrive": true
+        },
+        {
+          "Name": "J3_M3Bolt_2",
+          "Part": "J3_M3x16Bolt",
+          "Parent": "UpperArm_J3Interface",
+          "Position": [
+            -0.013,
+            0.02055,
+            0.183
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Mount",
+          "Group": "UpperArm",
+          "IncludeInDrive": true
+        },
+        {
+          "Name": "J3_M3Bolt_3",
+          "Part": "J3_M3x16Bolt",
+          "Parent": "UpperArm_J3Interface",
+          "Position": [
+            0.013,
+            0.02055,
+            0.157
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Mount",
+          "Group": "UpperArm",
+          "IncludeInDrive": true
+        },
+        {
+          "Name": "J3_M3Bolt_4",
+          "Part": "J3_M3x16Bolt",
+          "Parent": "UpperArm_J3Interface",
+          "Position": [
+            0.013,
+            0.02055,
+            0.183
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Mount",
+          "Group": "UpperArm",
+          "IncludeInDrive": true
+        },
+        {
+          "Name": "J3_OutputCoupler",
+          "Part": "J3_OutputCoupler",
+          "Parent": "J3_PG14_Gearbox",
+          "Position": [
+            0.0,
+            0.0268,
+            0.17
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Mount",
+          "Group": "Forearm",
+          "IncludeInDrive": true
+        }
+      ]
+    },
+    {
+      "File": "J4_Forearm_Drive.SLDASM",
+      "Instances": [
+        {
+          "Name": "Forearm_J4Housing",
+          "Part": "Forearm_J4Housing",
+          "Parent": "",
+          "Position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Anchor",
+          "Group": "Forearm",
+          "IncludeInDrive": false
+        },
+        {
+          "Name": "J4_PG5_Gearbox",
+          "Part": "J4_PG5_Gearbox",
+          "Parent": "Forearm_J4Housing",
+          "Position": [
+            0.14495,
+            0.012,
+            0.0
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Mount",
+          "Group": "Forearm",
+          "IncludeInDrive": true
+        },
+        {
+          "Name": "J4_11HS12_Motor",
+          "Part": "J4_11HS12_Motor",
+          "Parent": "J4_PG5_Gearbox",
+          "Position": [
+            0.1157,
+            0.012,
+            0.0
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Mount",
+          "Group": "Forearm",
+          "IncludeInDrive": true
+        },
+        {
+          "Name": "J4_SWB003_Brake",
+          "Part": "J4_SWB003_Brake",
+          "Parent": "J4_11HS12_Motor",
+          "Position": [
+            0.08415,
+            0.012,
+            0.0
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Mount",
+          "Group": "Forearm",
+          "IncludeInDrive": true
+        },
+        {
+          "Name": "J4_RearEncoder",
+          "Part": "J4_RearEncoder",
+          "Parent": "J4_SWB003_Brake",
+          "Position": [
+            0.0641,
+            0.012,
+            0.0
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Mount",
+          "Group": "Forearm",
+          "IncludeInDrive": true
+        },
+        {
+          "Name": "J4_M3Bolt_1",
+          "Part": "J4_M3x14Bolt",
+          "Parent": "Forearm_J4Housing",
+          "Position": [
+            0.15145,
+            0.0005,
+            -0.0115
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Mount",
+          "Group": "Forearm",
+          "IncludeInDrive": true
+        },
+        {
+          "Name": "J4_M3Bolt_2",
+          "Part": "J4_M3x14Bolt",
+          "Parent": "Forearm_J4Housing",
+          "Position": [
+            0.15145,
+            0.0005,
+            0.0115
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Mount",
+          "Group": "Forearm",
+          "IncludeInDrive": true
+        },
+        {
+          "Name": "J4_M3Bolt_3",
+          "Part": "J4_M3x14Bolt",
+          "Parent": "Forearm_J4Housing",
+          "Position": [
+            0.15145,
+            0.0235,
+            -0.0115
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Mount",
+          "Group": "Forearm",
+          "IncludeInDrive": true
+        },
+        {
+          "Name": "J4_M3Bolt_4",
+          "Part": "J4_M3x14Bolt",
+          "Parent": "Forearm_J4Housing",
+          "Position": [
+            0.15145,
+            0.0235,
+            0.0115
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Mount",
+          "Group": "Forearm",
+          "IncludeInDrive": true
+        },
+        {
+          "Name": "J4_OutputCoupler",
+          "Part": "J4_OutputCoupler",
+          "Parent": "J4_PG5_Gearbox",
+          "Position": [
+            0.1565,
+            0.012,
+            0.0
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Mount",
+          "Group": "WristRoll",
+          "IncludeInDrive": true
+        }
+      ]
+    },
+    {
+      "File": "J5_Wrist_Drive.SLDASM",
+      "Instances": [
+        {
+          "Name": "WristRoll_J5Housing",
+          "Part": "WristRoll_J5Housing",
+          "Parent": "",
+          "Position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Anchor",
+          "Group": "WristRoll",
+          "IncludeInDrive": false
+        },
+        {
+          "Name": "J5_PG27_Gearbox",
+          "Part": "J5_PG27_Gearbox",
+          "Parent": "WristRoll_J5Housing",
+          "Position": [
+            0.033,
+            0.003,
+            0.0
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Mount",
+          "Group": "WristRoll",
+          "IncludeInDrive": true
+        },
+        {
+          "Name": "J5_11HS12_Motor",
+          "Part": "J5_11HS12_Motor",
+          "Parent": "J5_PG27_Gearbox",
+          "Position": [
+            0.033,
+            -0.03205,
+            0.0
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Mount",
+          "Group": "WristRoll",
+          "IncludeInDrive": true
+        },
+        {
+          "Name": "J5_SWB003_Brake",
+          "Part": "J5_SWB003_Brake",
+          "Parent": "J5_11HS12_Motor",
+          "Position": [
+            0.033,
+            -0.0636,
+            0.0
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Mount",
+          "Group": "WristRoll",
+          "IncludeInDrive": true
+        },
+        {
+          "Name": "J5_RearEncoder",
+          "Part": "J5_RearEncoder",
+          "Parent": "J5_SWB003_Brake",
+          "Position": [
+            0.033,
+            -0.08365,
+            0.0
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Mount",
+          "Group": "WristRoll",
+          "IncludeInDrive": true
+        },
+        {
+          "Name": "J5_M3Bolt_1",
+          "Part": "J5_M3x14Bolt",
+          "Parent": "WristRoll_J5Housing",
+          "Position": [
+            0.0215,
+            0.0075,
+            -0.0115
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Mount",
+          "Group": "WristRoll",
+          "IncludeInDrive": true
+        },
+        {
+          "Name": "J5_M3Bolt_2",
+          "Part": "J5_M3x14Bolt",
+          "Parent": "WristRoll_J5Housing",
+          "Position": [
+            0.0215,
+            0.0075,
+            0.0115
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Mount",
+          "Group": "WristRoll",
+          "IncludeInDrive": true
+        },
+        {
+          "Name": "J5_M3Bolt_3",
+          "Part": "J5_M3x14Bolt",
+          "Parent": "WristRoll_J5Housing",
+          "Position": [
+            0.0445,
+            0.0075,
+            -0.0115
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Mount",
+          "Group": "WristRoll",
+          "IncludeInDrive": true
+        },
+        {
+          "Name": "J5_M3Bolt_4",
+          "Part": "J5_M3x14Bolt",
+          "Parent": "WristRoll_J5Housing",
+          "Position": [
+            0.0445,
+            0.0075,
+            0.0115
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Mount",
+          "Group": "WristRoll",
+          "IncludeInDrive": true
+        },
+        {
+          "Name": "J5_OutputCoupler",
+          "Part": "J5_OutputCoupler",
+          "Parent": "J5_PG27_Gearbox",
+          "Position": [
+            0.033,
+            0.01645,
+            0.0
+          ],
+          "Rotation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Role": "Mount",
+          "Group": "WristPitch",
+          "IncludeInDrive": true
+        }
+      ]
+    }
+  ],
+  "WholeArm": [
+    {
+      "Name": "Base",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_Base.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "WristPitch",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_WristPitch.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.188,
+        0.08199999999999999,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ToolCarrier",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_ToolCarrier.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.232,
+        0.092,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FootWasher1",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_BaseWasher.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        -0.063,
+        -0.054,
+        0.018,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FootAnchor1",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_BaseAnchor.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        -0.063,
+        -0.054,
+        0.0194,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FootWasher2",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_BaseWasher.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        -0.063,
+        0.054,
+        0.018,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FootAnchor2",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_BaseAnchor.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        -0.063,
+        0.054,
+        0.0194,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FootWasher3",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_BaseWasher.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.063,
+        -0.054,
+        0.018,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FootAnchor3",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_BaseAnchor.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.063,
+        -0.054,
+        0.0194,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FootWasher4",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_BaseWasher.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.063,
+        0.054,
+        0.018,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FootAnchor4",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_BaseAnchor.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.063,
+        0.054,
+        0.0194,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "YawDustSeal",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_YawSeal.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.036,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ElbowCover",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_MediumJointCover.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0.07100000000000001,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ElbowPlug",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_MediumCenterPlug.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0.082,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ElbowScrew1",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_BoltM4.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0181865335,
+        0.07500000000000001,
+        0.2845,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ElbowScrew2",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_BoltM4.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0.07500000000000001,
+        0.27399999999999997,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ElbowScrew3",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_BoltM4.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        -0.0181865335,
+        0.07500000000000001,
+        0.2845,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ElbowScrew4",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_BoltM4.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        -0.0181865335,
+        0.07500000000000001,
+        0.3055,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ElbowScrew5",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_BoltM4.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0.07500000000000001,
+        0.316,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ElbowScrew6",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_BoltM4.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0181865335,
+        0.07500000000000001,
+        0.3055,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "WristCover",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_SmallJointCover.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.188,
+        0.102,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "WristPlug",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_SmallCenterPlug.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.188,
+        0.11299999999999999,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "WristScrew1",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.2013367912,
+        0.106,
+        0.2873,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "WristScrew2",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.1803,
+        0.106,
+        0.2816632088,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "WristScrew3",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.1746632088,
+        0.106,
+        0.30269999999999997,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "WristScrew4",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.1957,
+        0.106,
+        0.30833679119999996,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LeftRailCheek",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_EndCheek.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.2695,
+        0.14100000000000001,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RightRailCheek",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_EndCheek.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.2695,
+        0.043,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "UpperGuideRod",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_GuideRod.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.261,
+        0.092,
+        0.305,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LowerGuideRod",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_GuideRod.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.261,
+        0.092,
+        0.285,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "OpposedLeadScrew",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_LeadScrew.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.273,
+        0.092,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "MotorCoupling",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_DriveCoupler.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.273,
+        0.037,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GripperServo",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_GripperMotor.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0.273,
+        0.032,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "JawLeft",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_FingerSlider.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.267,
+        0.126,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LeftJawArm",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_JawArm.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.267,
+        0.126,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LeftJawPad",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_JawPad.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.267,
+        0.126,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LeftJawFastener1",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0.2846,
+        0.131,
+        0.288,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LeftJawFastener2",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0.2846,
+        0.131,
+        0.302,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LeftStop1",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_TravelStop.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.261,
+        0.136,
+        0.285,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LeftStop2",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_TravelStop.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.261,
+        0.136,
+        0.305,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "JawRight",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_FingerSlider.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.267,
+        0.057999999999999996,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RightJawArm",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_JawArm.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        -1,
+        0.267,
+        0.057999999999999996,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RightJawPad",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_JawPad.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        -1,
+        0.267,
+        0.057999999999999996,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RightJawFastener1",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0.2846,
+        0.053000000000000005,
+        0.302,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RightJawFastener2",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0.2846,
+        0.053000000000000005,
+        0.288,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RightStop1",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_TravelStop.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.261,
+        0.048,
+        0.285,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RightStop2",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/D_TravelStop.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.261,
+        0.048,
+        0.305,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J1 mounting disk",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/J1_J2RelievedMountDisk.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.042,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Detailed J2 shoulder",
+      "File": "stages/SixAxisArm-J2-GT3/CAD/J2_GT3_Packaged_Drive.SLDASM",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0.025,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J1 mount bolt 1",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/J1_M5x14MountBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        -0.017,
+        -0.014,
+        0.074,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J1 mount bolt 2",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/J1_M5x14MountBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        -0.017,
+        0.014,
+        0.074,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J1 mount bolt 3",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/J1_M5x14MountBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.017,
+        -0.014,
+        0.074,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J1 mount bolt 4",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/J1_M5x14MountBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.017,
+        0.014,
+        0.074,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J2 arm bolt 1",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/J2_M4WebBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        -0.01,
+        0.025,
+        0.16899999999999998,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J2 arm bolt 2",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/J2_M4WebBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        -0.01,
+        0.025,
+        0.191,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J2 arm bolt 3",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/J2_M4WebBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0.01,
+        0.025,
+        0.16899999999999998,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J2 arm bolt 4",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/arm-parts/J2_M4WebBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0.01,
+        0.025,
+        0.191,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J3 Elbow Drive Subassembly",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/J3_Elbow_Drive.SLDASM",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.025,
+        0.125,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J4 Forearm Drive Subassembly",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/J4_Forearm_Drive.SLDASM",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.049,
+        0.295,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J5 Wrist Drive Subassembly",
+      "File": "stages/SixAxisArm-J3J4J5-Drives/CAD/J5_Wrist_Drive.SLDASM",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.155,
+        0.061,
+        0.295,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "WorldChecks": [
+    {
+      "Name": "UpperArm_J3Interface",
+      "Part": "UpperArm_J3Interface",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.025,
+        0.125,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "Forearm_J4Housing",
+      "Part": "Forearm_J4Housing",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.049,
+        0.295,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "WristRoll_J5Housing",
+      "Part": "WristRoll_J5Housing",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.155,
+        0.061,
+        0.295,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J3_PG14_Gearbox",
+      "Part": "J3_PG14_Gearbox",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.035,
+        0.295,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J3_14HS20_Motor",
+      "Part": "J3_14HS20_Motor",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.00185,
+        0.295,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J3_SWB004_Brake",
+      "Part": "J3_SWB004_Brake",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.0539,
+        0.295,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J3_RearEncoder",
+      "Part": "J3_RearEncoder",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.07795,
+        0.295,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J3_M3Bolt_1",
+      "Part": "J3_M3x16Bolt",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -0.013,
+        0.04555,
+        0.282,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J3_M3Bolt_2",
+      "Part": "J3_M3x16Bolt",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -0.013,
+        0.04555,
+        0.308,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J3_M3Bolt_3",
+      "Part": "J3_M3x16Bolt",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.013,
+        0.04555,
+        0.282,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J3_M3Bolt_4",
+      "Part": "J3_M3x16Bolt",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.013,
+        0.04555,
+        0.308,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J3_OutputCoupler",
+      "Part": "J3_OutputCoupler",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0518,
+        0.295,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J4_PG5_Gearbox",
+      "Part": "J4_PG5_Gearbox",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.14495,
+        0.061,
+        0.295,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J4_11HS12_Motor",
+      "Part": "J4_11HS12_Motor",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.1157,
+        0.061,
+        0.295,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J4_SWB003_Brake",
+      "Part": "J4_SWB003_Brake",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.08415,
+        0.061,
+        0.295,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J4_RearEncoder",
+      "Part": "J4_RearEncoder",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0641,
+        0.061,
+        0.295,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J4_M3Bolt_1",
+      "Part": "J4_M3x14Bolt",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.15145,
+        0.0495,
+        0.2835,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J4_M3Bolt_2",
+      "Part": "J4_M3x14Bolt",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.15145,
+        0.0495,
+        0.3065,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J4_M3Bolt_3",
+      "Part": "J4_M3x14Bolt",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.15145,
+        0.0725,
+        0.2835,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J4_M3Bolt_4",
+      "Part": "J4_M3x14Bolt",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.15145,
+        0.0725,
+        0.3065,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J4_OutputCoupler",
+      "Part": "J4_OutputCoupler",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.1565,
+        0.061,
+        0.295,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J5_PG27_Gearbox",
+      "Part": "J5_PG27_Gearbox",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.188,
+        0.064,
+        0.295,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J5_11HS12_Motor",
+      "Part": "J5_11HS12_Motor",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.188,
+        0.02895,
+        0.295,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J5_SWB003_Brake",
+      "Part": "J5_SWB003_Brake",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.188,
+        -0.0026,
+        0.295,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J5_RearEncoder",
+      "Part": "J5_RearEncoder",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.188,
+        -0.02265,
+        0.295,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J5_M3Bolt_1",
+      "Part": "J5_M3x14Bolt",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.1765,
+        0.0685,
+        0.2835,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J5_M3Bolt_2",
+      "Part": "J5_M3x14Bolt",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.1765,
+        0.0685,
+        0.3065,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J5_M3Bolt_3",
+      "Part": "J5_M3x14Bolt",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.1995,
+        0.0685,
+        0.2835,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J5_M3Bolt_4",
+      "Part": "J5_M3x14Bolt",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.1995,
+        0.0685,
+        0.3065,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "J5_OutputCoupler",
+      "Part": "J5_OutputCoupler",
+      "Transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.188,
+        0.07745,
+        0.295,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "ThreadPairs": [
+    [
+      "J3_M3Bolt_1",
+      "UpperArm_J3Interface"
+    ],
+    [
+      "J3_M3Bolt_2",
+      "UpperArm_J3Interface"
+    ],
+    [
+      "J3_M3Bolt_3",
+      "UpperArm_J3Interface"
+    ],
+    [
+      "J3_M3Bolt_4",
+      "UpperArm_J3Interface"
+    ],
+    [
+      "J3_M3Bolt_1",
+      "J3_PG14_Gearbox"
+    ],
+    [
+      "J3_M3Bolt_2",
+      "J3_PG14_Gearbox"
+    ],
+    [
+      "J3_M3Bolt_3",
+      "J3_PG14_Gearbox"
+    ],
+    [
+      "J3_M3Bolt_4",
+      "J3_PG14_Gearbox"
+    ],
+    [
+      "J4_M3Bolt_1",
+      "Forearm_J4Housing"
+    ],
+    [
+      "J4_M3Bolt_2",
+      "Forearm_J4Housing"
+    ],
+    [
+      "J4_M3Bolt_3",
+      "Forearm_J4Housing"
+    ],
+    [
+      "J4_M3Bolt_4",
+      "Forearm_J4Housing"
+    ],
+    [
+      "J4_M3Bolt_1",
+      "J4_PG5_Gearbox"
+    ],
+    [
+      "J4_M3Bolt_2",
+      "J4_PG5_Gearbox"
+    ],
+    [
+      "J4_M3Bolt_3",
+      "J4_PG5_Gearbox"
+    ],
+    [
+      "J4_M3Bolt_4",
+      "J4_PG5_Gearbox"
+    ],
+    [
+      "J5_M3Bolt_1",
+      "WristRoll_J5Housing"
+    ],
+    [
+      "J5_M3Bolt_2",
+      "WristRoll_J5Housing"
+    ],
+    [
+      "J5_M3Bolt_3",
+      "WristRoll_J5Housing"
+    ],
+    [
+      "J5_M3Bolt_4",
+      "WristRoll_J5Housing"
+    ],
+    [
+      "J5_M3Bolt_1",
+      "J5_PG27_Gearbox"
+    ],
+    [
+      "J5_M3Bolt_2",
+      "J5_PG27_Gearbox"
+    ],
+    [
+      "J5_M3Bolt_3",
+      "J5_PG27_Gearbox"
+    ],
+    [
+      "J5_M3Bolt_4",
+      "J5_PG27_Gearbox"
+    ],
+    [
+      "J2 arm bolt 1",
+      "UpperArm_J3Interface"
+    ],
+    [
+      "J2 arm bolt 2",
+      "UpperArm_J3Interface"
+    ],
+    [
+      "J2 arm bolt 3",
+      "UpperArm_J3Interface"
+    ],
+    [
+      "J2 arm bolt 4",
+      "UpperArm_J3Interface"
+    ],
+    [
+      "ElbowScrew1",
+      "Forearm_J4Housing"
+    ],
+    [
+      "ElbowScrew2",
+      "Forearm_J4Housing"
+    ],
+    [
+      "ElbowScrew3",
+      "Forearm_J4Housing"
+    ],
+    [
+      "ElbowScrew4",
+      "Forearm_J4Housing"
+    ],
+    [
+      "ElbowScrew5",
+      "Forearm_J4Housing"
+    ],
+    [
+      "ElbowScrew6",
+      "Forearm_J4Housing"
+    ]
+  ],
+  "ExportGeometryParts": [
+    "UpperArm_J3Interface",
+    "Forearm_J4Housing",
+    "WristRoll_J5Housing",
+    "J3_PG14_Gearbox",
+    "J3_14HS20_Motor",
+    "J3_SWB004_Brake",
+    "J3_RearEncoder",
+    "J3_OutputCoupler",
+    "J3_M3x16Bolt",
+    "J4_PG5_Gearbox",
+    "J4_11HS12_Motor",
+    "J4_SWB003_Brake",
+    "J4_RearEncoder",
+    "J4_OutputCoupler",
+    "J4_M3x14Bolt",
+    "J5_PG27_Gearbox",
+    "J5_11HS12_Motor",
+    "J5_SWB003_Brake",
+    "J5_RearEncoder",
+    "J5_OutputCoupler",
+    "J5_M3x14Bolt"
+  ],
+  "ExportPartDensities": {
+    "UpperArm_J3Interface": 1400,
+    "Forearm_J4Housing": 1450,
+    "WristRoll_J5Housing": 1800,
+    "J3_PG14_Gearbox": 7800,
+    "J3_14HS20_Motor": 7600,
+    "J3_SWB004_Brake": 6800,
+    "J3_RearEncoder": 2200,
+    "J3_OutputCoupler": 2700,
+    "J3_M3x16Bolt": 7850,
+    "J4_PG5_Gearbox": 7600,
+    "J4_11HS12_Motor": 7500,
+    "J4_SWB003_Brake": 6800,
+    "J4_RearEncoder": 2200,
+    "J4_OutputCoupler": 2700,
+    "J4_M3x14Bolt": 7850,
+    "J5_PG27_Gearbox": 7600,
+    "J5_11HS12_Motor": 7500,
+    "J5_SWB003_Brake": 6800,
+    "J5_RearEncoder": 2200,
+    "J5_OutputCoupler": 2700,
+    "J5_M3x14Bolt": 7850
+  },
+  "Specs": {
+    "J3": {
+      "MotorGearbox": "STEPPERONLINE 14HS20-1504S-PG14 (dual-shaft for rear brake)",
+      "Brake": "STEPPERONLINE SWB-004 (24 VDC non-excited)",
+      "Ratio": 13.73,
+      "Efficiency": 0.8,
+      "MotorHoldingNm": 0.4,
+      "BrakeHoldingNm": 0.32,
+      "OutputBrakeNominalNm": 3.515,
+      "GearboxMaxPermissibleNm": 3.0,
+      "GearboxMomentPermissibleNm": 5.0,
+      "MotorGearboxMassKg": 0.4,
+      "BrakeMassKg": 0.14,
+      "BrakeCoilPowerW": 6.1,
+      "FrameMm": "35 x 35",
+      "StackLengthMm": {
+        "Gearbox": 36.8,
+        "Motor": 52.0,
+        "Brake": 24.0,
+        "Encoder": 11.0
+      },
+      "RotorInertiaKgM2": 5.4e-06
+    },
+    "J4": {
+      "MotorGearbox": "STEPPERONLINE 11HS12-0674S-PG5 (dual-shaft for rear brake)",
+      "Brake": "STEPPERONLINE SWB-003 (24 VDC non-excited)",
+      "Ratio": 5.18,
+      "Efficiency": 0.9,
+      "MotorHoldingNm": 0.07,
+      "BrakeHoldingNm": 0.06,
+      "OutputBrakeNominalNm": 0.28,
+      "GearboxMaxPermissibleNm": 3.0,
+      "GearboxMomentPermissibleNm": 5.0,
+      "MotorGearboxMassKg": 0.12,
+      "BrakeMassKg": 0.06,
+      "BrakeCoilPowerW": 1.4,
+      "FrameMm": "28 x 28",
+      "StackLengthMm": {
+        "Gearbox": 29.2,
+        "Motor": 31.5,
+        "Brake": 20.0,
+        "Encoder": 9.3
+      },
+      "RotorInertiaKgM2": 9e-07
+    },
+    "J5": {
+      "MotorGearbox": "STEPPERONLINE 11HS12-0674S-PG27 (dual-shaft for rear brake)",
+      "Brake": "STEPPERONLINE SWB-003 (24 VDC non-excited)",
+      "Ratio": 26.85,
+      "Efficiency": 0.81,
+      "MotorHoldingNm": 0.07,
+      "BrakeHoldingNm": 0.06,
+      "OutputBrakeNominalNm": 1.305,
+      "GearboxMaxPermissibleNm": 3.0,
+      "GearboxMomentPermissibleNm": 5.0,
+      "MotorGearboxMassKg": 0.15,
+      "BrakeMassKg": 0.06,
+      "BrakeCoilPowerW": 1.4,
+      "FrameMm": "28 x 28",
+      "StackLengthMm": {
+        "Gearbox": 35.0,
+        "Motor": 31.5,
+        "Brake": 20.0,
+        "Encoder": 9.3
+      },
+      "RotorInertiaKgM2": 9e-07
+    },
+    "VendorSources": [
+      "https://www.omc-stepperonline.com/nema-14-stepper-motor-bipolar-l-52mm-w-gear-ratio-14-1-planetary-gearbox-14hs20-1504s-pg14",
+      "https://www.omc-stepperonline.com/nema-11-stepper-motor-bipolar-l-31-5mm-w-gear-ratio-5-1-planetary-gearbox-11hs12-0674s-pg5",
+      "https://www.omc-stepperonline.com/nema-11-stepper-motor-bipolar-l-31-5mm-w-gear-ratio-27-1-planetary-gearbox-11hs12-0674s-pg27",
+      "https://www.omc-stepperonline.com/non-excited-brake-0-32nm-24vdc-holding-brake-for-nema-14-stepper-motor-swb-004",
+      "https://www.omc-stepperonline.com/non-excited-brake-0-06nm-24vdc-holding-brake-for-nema-11-14-stepper-motor-swb-003"
+    ]
+  }
+}

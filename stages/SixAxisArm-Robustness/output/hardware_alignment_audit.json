@@ -1,0 +1,130 @@
+{
+  "CommercialShaftAudit": {
+    "J1": {
+      "ListedPart": "STEPPERONLINE 14HS13-0804S-PG19 (NEMA 14, 19.19:1 planetary + 1:1 miter)",
+      "RearMountedHardware": "14-bit magnetic/optical encoder",
+      "ListedCodeIsSingleShaft": true,
+      "RequiredReplacement": "14HS13-0804D-PG19 (custom dual-shaft)"
+    },
+    "J2": {
+      "ListedPart": "17E1KBK05-07 + MGL17-G5 / MGL17-G10",
+      "RearMountedHardware": "Integrated closed-loop encoder + 24 V brake",
+      "ListedCodeIsSingleShaft": false,
+      "Status": "Native closed-loop rear brake + encoder package"
+    },
+    "J3": {
+      "ListedPart": "STEPPERONLINE 14HS20-1504S-PG14 (dual-shaft for rear brake)",
+      "RearMountedHardware": "SWB-004 brake + 14-bit encoder",
+      "ListedCodeIsSingleShaft": true,
+      "RequiredReplacement": "14HS20-1504D-PG14 + SWB-002 (see brake overload audit)"
+    },
+    "J4": {
+      "ListedPart": "STEPPERONLINE 11HS12-0674S-PG5 (dual-shaft for rear brake)",
+      "RearMountedHardware": "SWB-003 brake + 14-bit encoder",
+      "ListedCodeIsSingleShaft": true,
+      "RequiredReplacement": "11HS12-0674D-PG5 (dual-shaft)"
+    },
+    "J5": {
+      "ListedPart": "STEPPERONLINE 11HS12-0674S-PG27 (dual-shaft for rear brake)",
+      "RearMountedHardware": "SWB-003 brake + 14-bit encoder",
+      "ListedCodeIsSingleShaft": true,
+      "RequiredReplacement": "11HS12-0674D-PG27 (dual-shaft)"
+    },
+    "J6": {
+      "ListedPart": "STEPPERONLINE 8HS15-0604S (NEMA 8, 20x20x38 mm) + 8.00:1 2-stage spur",
+      "RearMountedHardware": "14-bit encoder",
+      "ListedCodeIsSingleShaft": true,
+      "RequiredReplacement": "8HS15-0604D (dual-shaft)"
+    },
+    "Gripper": {
+      "ListedPart": "STEPPERONLINE 11HS12-0674S (NEMA 11, 28x28x31.5 mm direct drive)",
+      "RearMountedHardware": "10-bit encoder",
+      "ListedCodeIsSingleShaft": true,
+      "RequiredReplacement": "11HS12-0674D (dual-shaft)"
+    }
+  },
+  "J3BrakeOverloadAudit": {
+    "Gearbox": "PG14 (13.73:1)",
+    "GearboxMaxPermissibleNm": 3.0,
+    "GearboxMomentPermissibleNm": 5.0,
+    "CurrentBrake": "SWB-004 (0.32 Nm)",
+    "ForwardOutputBrakeNm": 3.515,
+    "BackdrivenOutputBrakeNm": 5.492,
+    "OverloadDetected": true,
+    "RecommendedBrake": "SWB-002 (0.16 Nm)",
+    "RecommendedForwardNm": 1.757,
+    "RecommendedBackdrivenNm": 2.746,
+    "RecommendedCompliantWithPG14": true
+  },
+  "GT3BeltAndBearingReCheck": {
+    "OldAssumedJ2PeakNm": 2.3454,
+    "True7AxisJ2PeakNm": 4.0324,
+    "PeakIncreasePct": 71.9,
+    "NominalPinionTorqueNm": 1.0612,
+    "Design2xJointTorqueNm": 8.0648,
+    "Design2xPinionTorqueNm": 2.1223,
+    "Conservative9mmGT3PinionRatingNm": 2.016,
+    "Belt2xFactorExceedsConservativeRating": true,
+    "NominalPinionWithinRating": true,
+    "At110NPreload_2xLoad": {
+      "MinimumSlackSpanN": -21.96,
+      "SlackSpanDropsNegative": true,
+      "PulleyRadialLoadN": 343.59,
+      "NearBearingRadialN": 570.54,
+      "NSK688ADDStaticRatingRatio": 1.24,
+      "Shaft8mmVonMisesMPa": 163.3
+    },
+    "TrackB_MGL17G10_Check": {
+      "GearboxRatedContinuousNm": 5.0,
+      "GearboxMomentMaxNm": 9.0,
+      "PinionPeak1xNm": 1.0612,
+      "Pinion2xNm": 2.1223,
+      "PassesWithWideMargin": true
+    }
+  },
+  "MotorLimitedJointEfforts": {
+    "J1": {
+      "GearboxOutputLimitNm": 3.0,
+      "MotorLimitedOutputNm": 2.1278,
+      "EffectiveUrdfEffortNm": 2.1278,
+      "InflationRatioIfUsingGearboxLimit": 1.41
+    },
+    "J3": {
+      "GearboxOutputLimitNm": 3.0,
+      "MotorLimitedOutputNm": 3.2952,
+      "EffectiveUrdfEffortNm": 3.0,
+      "InflationRatioIfUsingGearboxLimit": 0.91
+    },
+    "J4": {
+      "GearboxOutputLimitNm": 3.0,
+      "MotorLimitedOutputNm": 0.2611,
+      "EffectiveUrdfEffortNm": 0.2611,
+      "InflationRatioIfUsingGearboxLimit": 11.49
+    },
+    "J5": {
+      "GearboxOutputLimitNm": 3.0,
+      "MotorLimitedOutputNm": 1.2179,
+      "EffectiveUrdfEffortNm": 1.2179,
+      "InflationRatioIfUsingGearboxLimit": 2.46
+    },
+    "J6": {
+      "GearboxOutputLimitNm": 0.275,
+      "MotorLimitedOutputNm": 0.2202,
+      "EffectiveUrdfEffortNm": 0.2202,
+      "InflationRatioIfUsingGearboxLimit": 1.25
+    }
+  },
+  "DFMAndTribologyRisks": {
+    "GripperLeadScrew": {
+      "Current": "Custom Ti-6Al-4V Tr8x2 L/R opposed + C36000 leaded brass nut (dry)",
+      "CriticalSelfLockMu": 0.0878,
+      "Risk": "High custom CNC cost; dry Ti-6Al-4V galling hazard; C36000 labeled bronze in scripts is leaded brass (low mu~0.10 margin 1.14x)",
+      "Mitigation": "Use rolled C304 stainless Tr8x1.5 L/R (lambda=3.79 deg, mu_crit=0.0641) with C86300 manganese bronze nuts"
+    },
+    "J6SpurGearTrain": {
+      "Current": "m=0.55 mm hardened steel 2-stage spur (15T->45T x 15T->40T)",
+      "Risk": "m=0.55 mm is non-standard in ISO 54 / JIS B 1701, requiring custom hobbing",
+      "Mitigation": "Migrate to standard ISO 54 module m=0.50 mm (e.g. 16T->48T x 16T->43T = 8.0625:1) or m=0.60 mm"
+    }
+  }
+}

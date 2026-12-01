@@ -1,0 +1,358 @@
+{
+  "Scope": "Single 120 g trajectory. Commercial 7-axis drive parameters with true Tr8x2 L/R single-jaw pitch (2 mm/rev/jaw) and zero phantom jaw springs.",
+  "Nominal": {
+    "PeakLiftMm": 103.0028176283281,
+    "MinimumLiftInTransferMm": 102.68563670587186,
+    "TransferMm": 95.75755410663821,
+    "FinalErrorMm": 0.19678389969595961,
+    "ToolMaxErrorMm": 1.0927903013453377,
+    "GripForceEachN": [
+      6.9539712385362309,
+      6.9540249280512132
+    ],
+    "MinGripForceInTransferEachN": [
+      6.9858263032727157,
+      6.9843576798481459
+    ],
+    "PeakJawTravelMismatchMm": 0.017965399654987918,
+    "TableForceAfterReleaseN": 1.1771999999999547,
+    "Axes": [
+      {
+        "MotorPeakTorqueNm": 0.0095123072775777657,
+        "MotorRmsTorqueNm": 0.00240086343917392,
+        "MotorPeakRpm": 84.002363887106029,
+        "SecondsInLimit": 0,
+        "Joint": 1,
+        "JointPeakTorqueNm": 0.11475093922059887,
+        "MaxTrackingErrorDeg": 0.011996735447397896
+      },
+      {
+        "MotorPeakTorqueNm": 0.23391459392082181,
+        "MotorRmsTorqueNm": 0.19573218345806537,
+        "MotorPeakRpm": 91.412030876808956,
+        "SecondsInLimit": 0,
+        "Joint": 2,
+        "JointPeakTorqueNm": 4.0328856860362734,
+        "MaxTrackingErrorDeg": 0.12825647662663789
+      },
+      {
+        "MotorPeakTorqueNm": 0.17784081895100318,
+        "MotorRmsTorqueNm": 0.14748500976194825,
+        "MotorPeakRpm": 56.426198675763388,
+        "SecondsInLimit": 0,
+        "Joint": 3,
+        "JointPeakTorqueNm": 1.909723506387633,
+        "MaxTrackingErrorDeg": 0.11296398387363503
+      },
+      {
+        "MotorPeakTorqueNm": 0.01181795469081146,
+        "MotorRmsTorqueNm": 0.0075885586248752258,
+        "MotorPeakRpm": 1.9782245101564877,
+        "SecondsInLimit": 0,
+        "Joint": 4,
+        "JointPeakTorqueNm": 0.055115462827410831,
+        "MaxTrackingErrorDeg": 0.055913900897424609
+      },
+      {
+        "MotorPeakTorqueNm": 0.0036790298450597534,
+        "MotorRmsTorqueNm": 0.0013498979638309015,
+        "MotorPeakRpm": 194.1350161222681,
+        "SecondsInLimit": 0,
+        "Joint": 5,
+        "JointPeakTorqueNm": 0.064037458432851857,
+        "MaxTrackingErrorDeg": 0.1015297123970138
+      },
+      {
+        "MotorPeakTorqueNm": 0.0028784107037823116,
+        "MotorRmsTorqueNm": 0.00049560147297616846,
+        "MotorPeakRpm": 34.998426385601363,
+        "SecondsInLimit": 0,
+        "Joint": 6,
+        "JointPeakTorqueNm": 0.025170728984670938,
+        "MaxTrackingErrorDeg": 0.034236221517906486
+      }
+    ],
+    "Gripper": {
+      "MotorPeakTorqueNm": 0.014501274432817946,
+      "MotorRmsTorqueNm": 0.00958950655376437,
+      "MotorPeakRpm": 845.32907242029967,
+      "SecondsInLimit": 0,
+      "PeakThrustN": 15.944984029040622,
+      "ScrewForceEachSideAtGripN": [
+        6.9540209833394275,
+        6.9540771363543818
+      ]
+    },
+    "CompletedPickPlace": true
+  },
+  "Frictionless": {
+    "PeakLiftMm": 0,
+    "MinimumLiftInTransferMm": -0.13738925470997351,
+    "TransferMm": 0.00018118852607361272,
+    "FinalErrorMm": 95.70771093646168,
+    "ToolMaxErrorMm": 0.12926847031075872,
+    "GripForceEachN": [
+      6.9304199347691391,
+      6.9304136113059265
+    ],
+    "MinGripForceInTransferEachN": [
+      0,
+      0
+    ],
+    "PeakJawTravelMismatchMm": 0.00012277317297873513,
+    "TableForceAfterReleaseN": 1.1771999999999538,
+    "Axes": [
+      {
+        "MotorPeakTorqueNm": 0.0089418493622938026,
+        "MotorRmsTorqueNm": 0.002238866312497615,
+        "MotorPeakRpm": 83.957014446513483,
+        "SecondsInLimit": 0,
+        "Joint": 1,
+        "JointPeakTorqueNm": 0.10642862154021818,
+        "MaxTrackingErrorDeg": 0.00738510097290626
+      },
+      {
+        "MotorPeakTorqueNm": 0.23154828069211988,
+        "MotorRmsTorqueNm": 0.18887512808372925,
+        "MotorPeakRpm": 91.054075108004938,
+        "SecondsInLimit": 0,
+        "Joint": 2,
+        "JointPeakTorqueNm": 3.7635010090725181,
+        "MaxTrackingErrorDeg": 0.021383908403053604
+      },
+      {
+        "MotorPeakTorqueNm": 0.15860185772290905,
+        "MotorRmsTorqueNm": 0.13899028326367568,
+        "MotorPeakRpm": 56.432469864638648,
+        "SecondsInLimit": 0,
+        "Joint": 3,
+        "JointPeakTorqueNm": 1.6984220749991761,
+        "MaxTrackingErrorDeg": 0.013312114943146125
+      },
+      {
+        "MotorPeakTorqueNm": 0.012301845641400876,
+        "MotorRmsTorqueNm": 0.010105254572299797,
+        "MotorPeakRpm": 0.042096393681301976,
+        "SecondsInLimit": 0,
+        "Joint": 4,
+        "JointPeakTorqueNm": 0.057288707274489183,
+        "MaxTrackingErrorDeg": 0.0018415030869900818
+      },
+      {
+        "MotorPeakTorqueNm": 0.002425159790774472,
+        "MotorRmsTorqueNm": 0.0012289920982236702,
+        "MotorPeakRpm": 194.10094484227938,
+        "SecondsInLimit": 0,
+        "Joint": 5,
+        "JointPeakTorqueNm": 0.03778735645613155,
+        "MaxTrackingErrorDeg": 0.0099436370388215935
+      },
+      {
+        "MotorPeakTorqueNm": 0.001362988707888308,
+        "MotorRmsTorqueNm": 0.00041496933214844758,
+        "MotorPeakRpm": 34.998769926069393,
+        "SecondsInLimit": 0,
+        "Joint": 6,
+        "JointPeakTorqueNm": 0.001455702161380943,
+        "MaxTrackingErrorDeg": 0.0046606331915533131
+      }
+    ],
+    "Gripper": {
+      "MotorPeakTorqueNm": 0.017072666628428906,
+      "MotorRmsTorqueNm": 0.00923817353904356,
+      "MotorPeakRpm": 1190.7538245776682,
+      "SecondsInLimit": 0,
+      "PeakThrustN": 18.772377419970955,
+      "ScrewForceEachSideAtGripN": [
+        6.93053697323231,
+        6.9305306213823812
+      ]
+    },
+    "CompletedPickPlace": false
+  },
+  "LowGripperTorque": {
+    "PeakLiftMm": 1.0571261357630659,
+    "MinimumLiftInTransferMm": -0.13738925470997351,
+    "TransferMm": 1.4794628233318956,
+    "FinalErrorMm": 95.457859599872791,
+    "ToolMaxErrorMm": 1.0968163298327227,
+    "GripForceEachN": [
+      0,
+      0
+    ],
+    "MinGripForceInTransferEachN": [
+      0,
+      0
+    ],
+    "PeakJawTravelMismatchMm": 0.0043645967972363864,
+    "TableForceAfterReleaseN": 1.1771999999999494,
+    "Axes": [
+      {
+        "MotorPeakTorqueNm": 0.0089347666786436138,
+        "MotorRmsTorqueNm": 0.0022487479420417208,
+        "MotorPeakRpm": 83.9528837901558,
+        "SecondsInLimit": 0,
+        "Joint": 1,
+        "JointPeakTorqueNm": 0.10625965514352211,
+        "MaxTrackingErrorDeg": 0.01553934826430445
+      },
+      {
+        "MotorPeakTorqueNm": 0.23155072797627219,
+        "MotorRmsTorqueNm": 0.18914230700831985,
+        "MotorPeakRpm": 98.086984059903827,
+        "SecondsInLimit": 0,
+        "Joint": 2,
+        "JointPeakTorqueNm": 3.7635427409106637,
+        "MaxTrackingErrorDeg": 0.12850576559447535
+      },
+      {
+        "MotorPeakTorqueNm": 0.16432284742434541,
+        "MotorRmsTorqueNm": 0.139185007179373,
+        "MotorPeakRpm": 56.430601435389868,
+        "SecondsInLimit": 0,
+        "Joint": 3,
+        "JointPeakTorqueNm": 1.764798026304423,
+        "MaxTrackingErrorDeg": 0.11557086582925308
+      },
+      {
+        "MotorPeakTorqueNm": 0.012301285399740495,
+        "MotorRmsTorqueNm": 0.010035797615782856,
+        "MotorPeakRpm": 3.02623749737173,
+        "SecondsInLimit": 0,
+        "Joint": 4,
+        "JointPeakTorqueNm": 0.0662505355034242,
+        "MaxTrackingErrorDeg": 0.050064689478016233
+      },
+      {
+        "MotorPeakTorqueNm": 0.002425159790774472,
+        "MotorRmsTorqueNm": 0.001238160646000212,
+        "MotorPeakRpm": 193.94867016989812,
+        "SecondsInLimit": 0,
+        "Joint": 5,
+        "JointPeakTorqueNm": 0.064247249094005657,
+        "MaxTrackingErrorDeg": 0.041640198310039886
+      },
+      {
+        "MotorPeakTorqueNm": 0.0015272997564660007,
+        "MotorRmsTorqueNm": 0.0004539595942772191,
+        "MotorPeakRpm": 34.999314117392544,
+        "SecondsInLimit": 0,
+        "Joint": 6,
+        "JointPeakTorqueNm": 0.013489483486642202,
+        "MaxTrackingErrorDeg": 0.024868791557479713
+      }
+    ],
+    "Gripper": {
+      "MotorPeakTorqueNm": 0.001199999999999999,
+      "MotorRmsTorqueNm": 0.00094879179791330709,
+      "MotorPeakRpm": 658.22246239824017,
+      "SecondsInLimit": 5.89,
+      "PeakThrustN": 1.3194689145077119,
+      "ScrewForceEachSideAtGripN": [
+        0.00055264656196126936,
+        0.00055359446858707032
+      ]
+    },
+    "CompletedPickPlace": false
+  },
+  "LowJ3Torque": {
+    "PeakLiftMm": 0,
+    "MinimumLiftInTransferMm": -0.13738925470997351,
+    "TransferMm": 0,
+    "FinalErrorMm": 95.7078889120432,
+    "ToolMaxErrorMm": 388.52976872117927,
+    "GripForceEachN": [
+      0,
+      0
+    ],
+    "MinGripForceInTransferEachN": [
+      0,
+      0
+    ],
+    "PeakJawTravelMismatchMm": 0.0035519071857580131,
+    "TableForceAfterReleaseN": 1.17719999999995,
+    "Axes": [
+      {
+        "MotorPeakTorqueNm": 0.026770895803184334,
+        "MotorRmsTorqueNm": 0.0094961315303190314,
+        "MotorPeakRpm": 82.44827099560527,
+        "SecondsInLimit": 0,
+        "Joint": 1,
+        "JointPeakTorqueNm": 0.40954871836482309,
+        "MaxTrackingErrorDeg": 0.22511872202210098
+      },
+      {
+        "MotorPeakTorqueNm": 0.16785898720105619,
+        "MotorRmsTorqueNm": 0.12205008399848029,
+        "MotorPeakRpm": 95.75848957722495,
+        "SecondsInLimit": 0,
+        "Joint": 2,
+        "JointPeakTorqueNm": 2.9682370508457647,
+        "MaxTrackingErrorDeg": 0.87352463882825893
+      },
+      {
+        "MotorPeakTorqueNm": 0.032,
+        "MotorRmsTorqueNm": 0.030100214867357557,
+        "MotorPeakRpm": 817.56233930179758,
+        "SecondsInLimit": 8.9000000000000021,
+        "Joint": 3,
+        "JointPeakTorqueNm": 0.46037514492649884,
+        "MaxTrackingErrorDeg": 106.32784862801738
+      },
+      {
+        "MotorPeakTorqueNm": 0.01181795469081146,
+        "MotorRmsTorqueNm": 0.0038108698628566608,
+        "MotorPeakRpm": 2.2290939436741128,
+        "SecondsInLimit": 0,
+        "Joint": 4,
+        "JointPeakTorqueNm": 0.05509530476856303,
+        "MaxTrackingErrorDeg": 0.068917917521118324
+      },
+      {
+        "MotorPeakTorqueNm": 0.020619359974927965,
+        "MotorRmsTorqueNm": 0.010603726231569164,
+        "MotorPeakRpm": 195.46551314157313,
+        "SecondsInLimit": 0,
+        "Joint": 5,
+        "JointPeakTorqueNm": 0.4636483493369849,
+        "MaxTrackingErrorDeg": 0.67230964744723909
+      },
+      {
+        "MotorPeakTorqueNm": 0.02764717958892441,
+        "MotorRmsTorqueNm": 0.013156357271167509,
+        "MotorPeakRpm": 35.053608820218777,
+        "SecondsInLimit": 0,
+        "Joint": 6,
+        "JointPeakTorqueNm": 0.18991527555411913,
+        "MaxTrackingErrorDeg": 0.45170588550899626
+      }
+    ],
+    "Gripper": {
+      "MotorPeakTorqueNm": 0.014452659254986079,
+      "MotorRmsTorqueNm": 0.0091092361786700923,
+      "MotorPeakRpm": 845.3289894637544,
+      "SecondsInLimit": 0,
+      "PeakThrustN": 15.891528849105278,
+      "ScrewForceEachSideAtGripN": [
+        -0.0019194102731545193,
+        0.0019197941076966223
+      ]
+    },
+    "CompletedPickPlace": false
+  },
+  "OutputSideInertiasKgM2": [
+    0.0016203268400000004,
+    0.0013195903,
+    4.8298319999999993E-5,
+    0.0012976605000000001,
+    9.6E-5
+  ],
+  "OutputSideInertiaAxisOrder": [
+    1,
+    3,
+    4,
+    5,
+    6
+  ],
+  "GripperEquivalentReflectedMassKg": 10.856564841198294
+}

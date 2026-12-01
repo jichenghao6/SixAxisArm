@@ -1,0 +1,83 @@
+{
+  "TrackB_Nominal_120g": {
+    "MassG": 120,
+    "Passed": true,
+    "FinalXYErrorMm": 0.215,
+    "MinCarryLiftMm": 102.7,
+    "MinCarryGripN": 6.98,
+    "J2MotorTaskRmsNm": 0.0979,
+    "MinBusV": 23.741
+  },
+  "TrackB_Nominal_200g": {
+    "MassG": 200,
+    "Passed": true,
+    "FinalXYErrorMm": 0.192,
+    "MinCarryLiftMm": 101.89,
+    "MinCarryGripN": 6.97,
+    "J2MotorTaskRmsNm": 0.1,
+    "MinBusV": 23.738
+  },
+  "TrackB_PowerLoss_120g": {
+    "HoldUpMs": 92,
+    "BrakeLeadBeforeDisableMs": 10,
+    "CubeDropAfterOpenMm": 4.974,
+    "MaxArmJointDropDeg": 0.762,
+    "PayloadHeldAtEnd": true,
+    "AllFourBrakesEngaged": true
+  },
+  "TrackB_PowerLoss_200g": {
+    "HoldUpMs": 92,
+    "BrakeLeadBeforeDisableMs": 10,
+    "CubeDropAfterOpenMm": 5.608,
+    "MaxArmJointDropDeg": 0.872,
+    "PayloadHeldAtEnd": true,
+    "AllFourBrakesEngaged": true
+  },
+  "TrackB_OnlineRecovery_120g": {
+    "ValidResetAccepted": true,
+    "PeakReconnectCurrentA": 6.58,
+    "PreTorqueLeadMs": 60,
+    "HandoverSagMm": 0,
+    "Rehomed": true,
+    "FreshCycleAccepted": true
+  },
+  "ChopperStandby_15mF_PowerLoss": {
+    "HoldUpMs": 58,
+    "BrakeLeadBeforeDisableMs": -10,
+    "CubeDropAfterOpenMm": 12.358,
+    "MaxArmJointDropDeg": 1.455,
+    "PayloadHeldAtEnd": true,
+    "AllFourBrakesEngaged": true
+  },
+  "ChopperStandby_47mF_PowerLoss": {
+    "HoldUpMs": 102,
+    "BrakeLeadBeforeDisableMs": 10,
+    "CubeDropAfterOpenMm": 4.905,
+    "MaxArmJointDropDeg": 0.733,
+    "PayloadHeldAtEnd": true,
+    "AllFourBrakesEngaged": true
+  },
+  "SlowDiodeBrake_120ms_PowerLoss": {
+    "HoldUpMs": 92,
+    "BrakeLeadBeforeDisableMs": -60,
+    "CubeDropAfterOpenMm": 34.913,
+    "MaxArmJointDropDeg": 44.011,
+    "PayloadHeldAtEnd": true,
+    "AllFourBrakesEngaged": true
+  },
+  "GearboxBacklash_RepeatabilityEnvelope": {
+    "CatalogHalfBacklashDeg": [
+      0.5,
+      0.25,
+      0.5,
+      0.5,
+      0.5,
+      0.25
+    ],
+    "MotorSideNominalXYErrMm": 0.213,
+    "WorstCaseOutputXYErrorMm": 4.955,
+    "WorstCaseOutputZErrorMm": 2.848,
+    "MonteCarlo500MeanXYErrorMm": 1.778,
+    "MonteCarlo500P95XYErrorMm": 3.099
+  }
+}

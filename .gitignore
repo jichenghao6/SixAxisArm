@@ -1,0 +1,42 @@
+# MATLAB / Simulink / Simscape build caches
+**/slprj/
+slprj/
+*.slxc
+*.autosave
+*.asv
+*.mex*
+
+# Compiled binaries and object files
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.pdb
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# SolidWorks temporary lock files
+~$*.SLDPRT
+~$*.SLDASM
+~$*.sldprt
+~$*.sldasm
+*.swp
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# CMake, test & log artifacts
+build/
+cmake-build-*/
+*.log
+.pytest_cache/
+stages/SixAxisArm-UniversalControl/cpp/sil_runner

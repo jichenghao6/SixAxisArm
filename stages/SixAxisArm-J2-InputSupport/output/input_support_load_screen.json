@@ -1,0 +1,14 @@
+{
+  "DesignPulleyRadialN": 245.12722294267564,
+  "DesignInputTorqueNm": 1.2870564725630265,
+  "BearingCenterSpanMm": 19.0,
+  "PulleyCantileverMm": 12.549999999999997,
+  "NearBearingRadialN": 407.04020441270615,
+  "FarBearingRadialN": 161.91298147003045,
+  "NSK688ADDStaticRadialRatingN": 710,
+  "NearBearingStaticRatingRatio": 1.744299438490152,
+  "ShaftNominalCombinedStressMpa": 65.09531557814451,
+  "ShaftElasticPulleyDeflectionMm": 0.009850843009190006,
+  "BearingSource": "https://www.nsk.com/engineering/products/bearings/ball-bearings/deep-groove-ball-bearings/extra-small-ball-bearings-and-miniature-ball-bearings-metric-series/688add-esm-md.html",
+  "ModelScope": "Rigid bearing supports and a uniform 8 mm steel beam, E = 205 GPa. Nominal static forces only; no shoulder or keyway stress concentration, housing flexibility, fits, preload, coupling loads, or bearing life."
+}

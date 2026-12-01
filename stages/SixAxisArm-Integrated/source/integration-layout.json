@@ -1,0 +1,3242 @@
+{
+  "Parts": [
+    {
+      "Name": "J1_J2RelievedMountDisk",
+      "Density": 2700,
+      "Color": [
+        0.15,
+        0.19,
+        0.23
+      ],
+      "Shapes": [
+        {
+          "Name": "Yaw_rotor_and_M5_tap_cores",
+          "Kind": "Cylinder",
+          "Center": [
+            0,
+            0,
+            0.013
+          ],
+          "Size": [
+            0.044,
+            0.026
+          ],
+          "Axis": 2,
+          "Radius": 0,
+          "Holes": [
+            {
+              "Center": [
+                -0.017,
+                -0.014,
+                0
+              ],
+              "Radius": 0.0021
+            },
+            {
+              "Center": [
+                -0.017,
+                0.014,
+                0
+              ],
+              "Radius": 0.0021
+            },
+            {
+              "Center": [
+                0.017,
+                -0.014,
+                0
+              ],
+              "Radius": 0.0021
+            },
+            {
+              "Center": [
+                0.017,
+                0.014,
+                0
+              ],
+              "Radius": 0.0021
+            }
+          ]
+        },
+        {
+          "Name": "Shoulder_frame_rear_relief",
+          "Kind": "CutBox",
+          "Center": [
+            0,
+            -0.03875,
+            0.0184
+          ],
+          "Size": [
+            0.12,
+            0.0425,
+            0.0232
+          ],
+          "Axis": 2,
+          "Radius": 0,
+          "Holes": []
+        },
+        {
+          "Name": "Motor_plate_end_relief",
+          "Kind": "CutBox",
+          "Center": [
+            0,
+            -0.05025,
+            0.016
+          ],
+          "Size": [
+            0.12,
+            0.0195,
+            0.028
+          ],
+          "Axis": 2,
+          "Radius": 0,
+          "Holes": []
+        }
+      ]
+    },
+    {
+      "Name": "UpperArm_J2Interface",
+      "Density": 1400,
+      "Color": [
+        0.88,
+        0.32,
+        0.085
+      ],
+      "Shapes": [
+        {
+          "Name": "Lapped_upper_arm_web",
+          "Kind": "RoundRect",
+          "Center": [
+            0,
+            0.01675,
+            0.085
+          ],
+          "Size": [
+            0.046,
+            0.0135,
+            0.154
+          ],
+          "Axis": 1,
+          "Radius": 0.007,
+          "Holes": [
+            {
+              "Center": [
+                -0.01,
+                0,
+                0.044
+              ],
+              "Radius": 0.00165
+            },
+            {
+              "Center": [
+                -0.01,
+                0,
+                0.066
+              ],
+              "Radius": 0.00165
+            },
+            {
+              "Center": [
+                0.01,
+                0,
+                0.044
+              ],
+              "Radius": 0.00165
+            },
+            {
+              "Center": [
+                0.01,
+                0,
+                0.066
+              ],
+              "Radius": 0.00165
+            }
+          ]
+        },
+        {
+          "Name": "J3_Pilot",
+          "Kind": "Cylinder",
+          "Center": [
+            0,
+            0.013,
+            0.17
+          ],
+          "Size": [
+            0.023,
+            0.022
+          ],
+          "Axis": 1,
+          "Radius": 0,
+          "Holes": []
+        }
+      ]
+    },
+    {
+      "Name": "J1_M5x14MountBolt",
+      "Density": 7800,
+      "Color": [
+        0.59,
+        0.62,
+        0.66
+      ],
+      "Shapes": [
+        {
+          "Name": "M5x14_shank",
+          "Kind": "Cylinder",
+          "Center": [
+            0,
+            0,
+            -0.007
+          ],
+          "Size": [
+            0.00248,
+            0.0142
+          ],
+          "Axis": 2,
+          "Radius": 0,
+          "Holes": []
+        },
+        {
+          "Name": "M5_hex_head",
+          "Kind": "Hex",
+          "Center": [
+            0,
+            0,
+            0.00165
+          ],
+          "Size": [
+            0.0046,
+            0.0035
+          ],
+          "Axis": 2,
+          "Radius": 0,
+          "Holes": []
+        }
+      ]
+    },
+    {
+      "Name": "J2_M4WebBolt",
+      "Density": 7800,
+      "Color": [
+        0.59,
+        0.62,
+        0.66
+      ],
+      "Shapes": [
+        {
+          "Name": "M4x20_shank",
+          "Kind": "Cylinder",
+          "Center": [
+            0,
+            0,
+            -0.0099
+          ],
+          "Size": [
+            0.00195,
+            0.02
+          ],
+          "Axis": 2,
+          "Radius": 0,
+          "Holes": []
+        },
+        {
+          "Name": "M4_hex_head",
+          "Kind": "Hex",
+          "Center": [
+            0,
+            0,
+            0.0014
+          ],
+          "Size": [
+            0.00355,
+            0.003
+          ],
+          "Axis": 2,
+          "Radius": 0,
+          "Holes": []
+        }
+      ]
+    }
+  ],
+  "Components": [
+    {
+      "Name": "Base",
+      "File": "parts/D_Base.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Forearm",
+      "File": "parts/D_Forearm.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0.049,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "WristRoll",
+      "File": "parts/D_WristRoll.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.155,
+        0.061,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "WristPitch",
+      "File": "parts/D_WristPitch.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.188,
+        0.08199999999999999,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ToolCarrier",
+      "File": "parts/D_ToolCarrier.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.232,
+        0.092,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FootWasher1",
+      "File": "parts/D_BaseWasher.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        -0.063,
+        -0.054,
+        0.018,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FootAnchor1",
+      "File": "parts/D_BaseAnchor.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        -0.063,
+        -0.054,
+        0.0194,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FootWasher2",
+      "File": "parts/D_BaseWasher.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        -0.063,
+        0.054,
+        0.018,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FootAnchor2",
+      "File": "parts/D_BaseAnchor.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        -0.063,
+        0.054,
+        0.0194,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FootWasher3",
+      "File": "parts/D_BaseWasher.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.063,
+        -0.054,
+        0.018,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FootAnchor3",
+      "File": "parts/D_BaseAnchor.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.063,
+        -0.054,
+        0.0194,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FootWasher4",
+      "File": "parts/D_BaseWasher.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.063,
+        0.054,
+        0.018,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FootAnchor4",
+      "File": "parts/D_BaseAnchor.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.063,
+        0.054,
+        0.0194,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "YawDustSeal",
+      "File": "parts/D_YawSeal.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.036,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ElbowCover",
+      "File": "parts/D_MediumJointCover.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0.07100000000000001,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ElbowPlug",
+      "File": "parts/D_MediumCenterPlug.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0.082,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ElbowScrew1",
+      "File": "parts/D_BoltM4.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0181865335,
+        0.07500000000000001,
+        0.2845,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ElbowScrew2",
+      "File": "parts/D_BoltM4.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0.07500000000000001,
+        0.27399999999999997,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ElbowScrew3",
+      "File": "parts/D_BoltM4.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        -0.0181865335,
+        0.07500000000000001,
+        0.2845,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ElbowScrew4",
+      "File": "parts/D_BoltM4.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        -0.0181865335,
+        0.07500000000000001,
+        0.3055,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ElbowScrew5",
+      "File": "parts/D_BoltM4.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0.07500000000000001,
+        0.316,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ElbowScrew6",
+      "File": "parts/D_BoltM4.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0181865335,
+        0.07500000000000001,
+        0.3055,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "WristCover",
+      "File": "parts/D_SmallJointCover.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.188,
+        0.102,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "WristPlug",
+      "File": "parts/D_SmallCenterPlug.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.188,
+        0.11299999999999999,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "WristScrew1",
+      "File": "parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.2013367912,
+        0.106,
+        0.2873,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "WristScrew2",
+      "File": "parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.1803,
+        0.106,
+        0.2816632088,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "WristScrew3",
+      "File": "parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.1746632088,
+        0.106,
+        0.30269999999999997,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "WristScrew4",
+      "File": "parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.1957,
+        0.106,
+        0.30833679119999996,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ForearmSidePanel",
+      "File": "parts/D_ForearmServicePanel.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.074,
+        0.07200000000000001,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ForearmPanelScrew1",
+      "File": "parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.03,
+        0.07490000000000001,
+        0.302,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ForearmPanelScrew2",
+      "File": "parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.03,
+        0.07490000000000001,
+        0.288,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ForearmPanelScrew3",
+      "File": "parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.118,
+        0.07490000000000001,
+        0.302,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ForearmPanelScrew4",
+      "File": "parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.118,
+        0.07490000000000001,
+        0.288,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LeftRailCheek",
+      "File": "parts/D_EndCheek.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.2695,
+        0.14100000000000001,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RightRailCheek",
+      "File": "parts/D_EndCheek.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.2695,
+        0.043,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "UpperGuideRod",
+      "File": "parts/D_GuideRod.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.261,
+        0.092,
+        0.305,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LowerGuideRod",
+      "File": "parts/D_GuideRod.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.261,
+        0.092,
+        0.285,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "OpposedLeadScrew",
+      "File": "parts/D_LeadScrew.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.273,
+        0.092,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "MotorCoupling",
+      "File": "parts/D_DriveCoupler.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.273,
+        0.037,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GripperServo",
+      "File": "parts/D_GripperMotor.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0.273,
+        0.032,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "JawLeft",
+      "File": "parts/D_FingerSlider.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.267,
+        0.126,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LeftJawArm",
+      "File": "parts/D_JawArm.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.267,
+        0.126,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LeftJawPad",
+      "File": "parts/D_JawPad.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.267,
+        0.126,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LeftJawFastener1",
+      "File": "parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0.2846,
+        0.131,
+        0.288,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LeftJawFastener2",
+      "File": "parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0.2846,
+        0.131,
+        0.302,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LeftStop1",
+      "File": "parts/D_TravelStop.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.261,
+        0.136,
+        0.285,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LeftStop2",
+      "File": "parts/D_TravelStop.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.261,
+        0.136,
+        0.305,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "JawRight",
+      "File": "parts/D_FingerSlider.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.267,
+        0.057999999999999996,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RightJawArm",
+      "File": "parts/D_JawArm.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        -1,
+        0.267,
+        0.057999999999999996,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RightJawPad",
+      "File": "parts/D_JawPad.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        -1,
+        0.267,
+        0.057999999999999996,
+        0.295,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RightJawFastener1",
+      "File": "parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0.2846,
+        0.053000000000000005,
+        0.302,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RightJawFastener2",
+      "File": "parts/D_BoltM3.SLDPRT",
+      "Transform": [
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0.2846,
+        0.053000000000000005,
+        0.288,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RightStop1",
+      "File": "parts/D_TravelStop.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.261,
+        0.048,
+        0.285,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RightStop2",
+      "File": "parts/D_TravelStop.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.261,
+        0.048,
+        0.305,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J1 mounting disk",
+      "File": "parts/J1_J2RelievedMountDisk.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.042,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Detailed J2 shoulder",
+      "File": "../../SixAxisArm-J2/CAD/SixAxisArm_J2.SLDASM",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0.025,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Updated upper arm",
+      "File": "parts/UpperArm_J2Interface.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0.025,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J1 mount bolt 1",
+      "File": "parts/J1_M5x14MountBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        -0.017,
+        -0.014,
+        0.074,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J1 mount bolt 2",
+      "File": "parts/J1_M5x14MountBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        -0.017,
+        0.014,
+        0.074,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J1 mount bolt 3",
+      "File": "parts/J1_M5x14MountBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.017,
+        -0.014,
+        0.074,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J1 mount bolt 4",
+      "File": "parts/J1_M5x14MountBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.017,
+        0.014,
+        0.074,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J2 arm bolt 1",
+      "File": "parts/J2_M4WebBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        -0.01,
+        0.025,
+        0.16899999999999998,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J2 arm bolt 2",
+      "File": "parts/J2_M4WebBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        -0.01,
+        0.025,
+        0.191,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J2 arm bolt 3",
+      "File": "parts/J2_M4WebBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0.01,
+        0.025,
+        0.16899999999999998,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J2 arm bolt 4",
+      "File": "parts/J2_M4WebBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0.01,
+        0.025,
+        0.191,
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "NewInstances": [
+    {
+      "Name": "J1_J2RelievedMountDisk",
+      "Group": "Turret",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.042,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "UpperArm_J2Interface",
+      "Group": "UpperArm",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0.025,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J1_M5x14MountBolt",
+      "Group": "Turret",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        -0.017,
+        -0.014,
+        0.074,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J1_M5x14MountBolt",
+      "Group": "Turret",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        -0.017,
+        0.014,
+        0.074,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J1_M5x14MountBolt",
+      "Group": "Turret",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.017,
+        -0.014,
+        0.074,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J1_M5x14MountBolt",
+      "Group": "Turret",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0.017,
+        0.014,
+        0.074,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J2_M4WebBolt",
+      "Group": "UpperArm",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        -0.01,
+        0.025,
+        0.16899999999999998,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J2_M4WebBolt",
+      "Group": "UpperArm",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        -0.01,
+        0.025,
+        0.191,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J2_M4WebBolt",
+      "Group": "UpperArm",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0.01,
+        0.025,
+        0.16899999999999998,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "J2_M4WebBolt",
+      "Group": "UpperArm",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0.01,
+        0.025,
+        0.191,
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "MountCandidates": [
+    {
+      "Name": "StationaryFrame",
+      "File": "../../SixAxisArm-J2/CAD/J2_StationaryFrame.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0,
+        0.025,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "YawFoot",
+      "File": "../../SixAxisArm-J2/CAD/J2_YawFoot.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0,
+        0.025,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Gusset_-1",
+      "File": "../../SixAxisArm-J2/CAD/J2_FrameGusset.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        -0.029,
+        0.025,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Gusset_1",
+      "File": "../../SixAxisArm-J2/CAD/J2_FrameGusset.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.029,
+        0.025,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Cartridge",
+      "File": "../../SixAxisArm-J2/CAD/J2_Cartridge.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0,
+        0.025,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RearBearingOuter",
+      "File": "../../SixAxisArm-J2/CAD/J2_Bearing6002Outer.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0,
+        -0.011499999999999996,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FrontBearingOuter",
+      "File": "../../SixAxisArm-J2/CAD/J2_Bearing6002Outer.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0,
+        0.0125,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RearRetainer",
+      "File": "../../SixAxisArm-J2/CAD/J2_RearOuterRetainer.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0,
+        0.025,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FrontRetainer",
+      "File": "../../SixAxisArm-J2/CAD/J2_FrontOuterRetainer.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0,
+        0.025,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "OutputSpindle",
+      "File": "../../SixAxisArm-J2/CAD/J2_OutputSpindle.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0,
+        0.025,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RearBearingInner",
+      "File": "../../SixAxisArm-J2/CAD/J2_Bearing6002Inner.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0,
+        -0.011499999999999996,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RearSeal_-1",
+      "File": "../../SixAxisArm-J2/CAD/J2_BearingSeal.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0,
+        -0.015599999999999996,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RearSeal_1",
+      "File": "../../SixAxisArm-J2/CAD/J2_BearingSeal.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0,
+        -0.007399999999999997,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FrontBearingInner",
+      "File": "../../SixAxisArm-J2/CAD/J2_Bearing6002Inner.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0,
+        0.0125,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FrontSeal_-1",
+      "File": "../../SixAxisArm-J2/CAD/J2_BearingSeal.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0,
+        0.008400000000000001,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FrontSeal_1",
+      "File": "../../SixAxisArm-J2/CAD/J2_BearingSeal.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0,
+        0.016600000000000004,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "InnerCollar",
+      "File": "../../SixAxisArm-J2/CAD/J2_RearInnerCollar.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0,
+        0.025,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "InnerSpacer",
+      "File": "../../SixAxisArm-J2/CAD/J2_FrontInnerSpacer.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0,
+        0.025,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ArmAdapter",
+      "File": "../../SixAxisArm-J2/CAD/J2_ArmAdapter.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0,
+        0.025,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DrivenPulley",
+      "File": "../../SixAxisArm-J2/CAD/J2_DrivenPulley.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0,
+        0.025,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "MotorPlate",
+      "File": "../../SixAxisArm-J2/CAD/J2_MotorPlate.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0,
+        0.025,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GearmotorEnvelope",
+      "File": "../../SixAxisArm-J2/CAD/J2_GearmotorEnvelope.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0,
+        0.025,
+        0.07493553457999999,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GearmotorSpindle",
+      "File": "../../SixAxisArm-J2/CAD/J2_GearmotorSpindle.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0,
+        0.025,
+        0.07493553457999999,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DriverPulley",
+      "File": "../../SixAxisArm-J2/CAD/J2_DriverPulley.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0,
+        0.025,
+        0.07493553457999999,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "TimingBelt",
+      "File": "../../SixAxisArm-J2/CAD/J2_TimingBelt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0,
+        0.025,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "EncoderSupport",
+      "File": "../../SixAxisArm-J2/CAD/J2_EncoderSupport.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0,
+        0.025,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "EncoderStay_-1",
+      "File": "../../SixAxisArm-J2/CAD/J2_EncoderStay.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        -0.035,
+        0.025,
+        0.148,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "EncoderBridgeBolt_-1",
+      "File": "../../SixAxisArm-J2/CAD/J2_M4Bolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        -0.035,
+        -0.053,
+        0.148,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "EncoderStay_1",
+      "File": "../../SixAxisArm-J2/CAD/J2_EncoderStay.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.035,
+        0.025,
+        0.148,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "EncoderBridgeBolt_1",
+      "File": "../../SixAxisArm-J2/CAD/J2_M4Bolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0.035,
+        -0.053,
+        0.148,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "EncoderBoard",
+      "File": "../../SixAxisArm-J2/CAD/J2_EncoderBoard.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0,
+        0.025,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "AngleIC",
+      "File": "../../SixAxisArm-J2/CAD/J2_AngleIC.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0,
+        0.025,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "EncoderMagnet",
+      "File": "../../SixAxisArm-J2/CAD/J2_EncoderMagnet.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0,
+        0.025,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "CartridgeBolt_1",
+      "File": "../../SixAxisArm-J2/CAD/J2_M4Bolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.02050609665,
+        -0.014199999999999997,
+        0.10449390335,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "CartridgeBolt_2",
+      "File": "../../SixAxisArm-J2/CAD/J2_M4Bolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        -0.02050609665,
+        -0.014199999999999997,
+        0.10449390335,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "CartridgeBolt_3",
+      "File": "../../SixAxisArm-J2/CAD/J2_M4Bolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        -0.02050609665,
+        -0.014199999999999997,
+        0.14550609665,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "CartridgeBolt_4",
+      "File": "../../SixAxisArm-J2/CAD/J2_M4Bolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.02050609665,
+        -0.014199999999999997,
+        0.14550609665,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ArmBolt_1",
+      "File": "../../SixAxisArm-J2/CAD/J2_M4ArmBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.022,
+        0.035,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ArmBolt_2",
+      "File": "../../SixAxisArm-J2/CAD/J2_M4ArmBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.011,
+        0.035,
+        0.10594744112,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ArmBolt_3",
+      "File": "../../SixAxisArm-J2/CAD/J2_M4ArmBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        -0.011,
+        0.035,
+        0.10594744112,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ArmBolt_4",
+      "File": "../../SixAxisArm-J2/CAD/J2_M4ArmBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        -0.022,
+        0.035,
+        0.125,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ArmBolt_5",
+      "File": "../../SixAxisArm-J2/CAD/J2_M4ArmBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        -0.011,
+        0.035,
+        0.14405255888000001,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ArmBolt_6",
+      "File": "../../SixAxisArm-J2/CAD/J2_M4ArmBolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.011,
+        0.035,
+        0.14405255888000001,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "MotorStay_1",
+      "File": "../../SixAxisArm-J2/CAD/J2_DriveStandoff.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        -0.0255,
+        0.025,
+        0.09593553458,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "MotorStayBolt_1",
+      "File": "../../SixAxisArm-J2/CAD/J2_M4Bolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        -0.0255,
+        -0.045000000000000005,
+        0.09593553458,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "MotorStay_2",
+      "File": "../../SixAxisArm-J2/CAD/J2_DriveStandoff.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        -0.0255,
+        0.025,
+        0.05393553458,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "MotorStayBolt_2",
+      "File": "../../SixAxisArm-J2/CAD/J2_M4Bolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        -0.0255,
+        -0.045000000000000005,
+        0.05393553458,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "MotorStay_3",
+      "File": "../../SixAxisArm-J2/CAD/J2_DriveStandoff.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0255,
+        0.025,
+        0.09593553458,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "MotorStayBolt_3",
+      "File": "../../SixAxisArm-J2/CAD/J2_M4Bolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0.0255,
+        -0.045000000000000005,
+        0.09593553458,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "MotorStay_4",
+      "File": "../../SixAxisArm-J2/CAD/J2_DriveStandoff.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0255,
+        0.025,
+        0.05393553458,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "MotorStayBolt_4",
+      "File": "../../SixAxisArm-J2/CAD/J2_M4Bolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0.0255,
+        -0.045000000000000005,
+        0.05393553458,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ServoBolt_1",
+      "File": "../../SixAxisArm-J2/CAD/J2_M3Bolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        -0.0155,
+        -0.041,
+        0.09043553458,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ServoBolt_2",
+      "File": "../../SixAxisArm-J2/CAD/J2_M3Bolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        -0.0155,
+        -0.041,
+        0.059435534580000005,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ServoBolt_3",
+      "File": "../../SixAxisArm-J2/CAD/J2_M3Bolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0155,
+        -0.041,
+        0.09043553458,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ServoBolt_4",
+      "File": "../../SixAxisArm-J2/CAD/J2_M3Bolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.0155,
+        -0.041,
+        0.059435534580000005,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "EncoderScrew_1",
+      "File": "../../SixAxisArm-J2/CAD/J2_M3Bolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        -0.01,
+        -0.0486,
+        0.135,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "EncoderScrew_2",
+      "File": "../../SixAxisArm-J2/CAD/J2_M3Bolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        -0.01,
+        -0.0486,
+        0.115,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "EncoderScrew_3",
+      "File": "../../SixAxisArm-J2/CAD/J2_M3Bolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.01,
+        -0.0486,
+        0.135,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "EncoderScrew_4",
+      "File": "../../SixAxisArm-J2/CAD/J2_M3Bolt.SLDPRT",
+      "Transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0.01,
+        -0.0486,
+        0.115,
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ShoulderOrigin": [
+    0,
+    0.025,
+    0.125
+  ],
+  "YawOrigin": [
+    0,
+    0,
+    0.042
+  ],
+  "ModuleToArmRotation": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      -1,
+      0
+    ]
+  ]
+}

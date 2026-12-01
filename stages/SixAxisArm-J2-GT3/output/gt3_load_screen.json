@@ -1,0 +1,48 @@
+{
+  "BeltSpec": "Gates 231-3MGT3-9 / 9400-53302",
+  "DesignJointTorqueNm": 4.6908145957395,
+  "DesignInputTorqueNm": 1.2870564725630265,
+  "DrivenPitchRadiusMm": 30.557749073643905,
+  "BearingCenterSpanMm": 19.0,
+  "PulleyCantileverMm": 12.549999999999997,
+  "NSK688ADDStaticRadialRatingN": 710.0,
+  "PreloadCases": [
+    {
+      "PreloadPerSpanN": 90.0,
+      "PeakSpanDifferenceN": 153.50654868048946,
+      "MinimumSlackSpanN": 13.24672565975527,
+      "PeakTightSpanN": 166.75327434024473,
+      "PulleyRadialLoadN": 174.80276563288768,
+      "NearBearingRadialN": 290.2645924061898,
+      "FarBearingRadialN": 115.46182677330209,
+      "NSK688ADDStaticRatingRatio": 2.4460441217247806,
+      "ShaftNominalCombinedStressMPa": 48.95402560194577,
+      "ShaftElasticPulleyDeflectionMm": 0.007024738342605461
+    },
+    {
+      "PreloadPerSpanN": 110.0,
+      "PeakSpanDifferenceN": 153.50654868048946,
+      "MinimumSlackSpanN": 33.24672565975527,
+      "PeakTightSpanN": 186.75327434024473,
+      "PulleyRadialLoadN": 207.88663600062733,
+      "NearBearingRadialN": 345.20122977998903,
+      "FarBearingRadialN": 137.3145937793617,
+      "NSK688ADDStaticRatingRatio": 2.056771351748985,
+      "ShaftNominalCombinedStressMPa": 56.44235257177723,
+      "ShaftElasticPulleyDeflectionMm": 0.008354268409550376
+    },
+    {
+      "PreloadPerSpanN": 130.0,
+      "PeakSpanDifferenceN": 153.50654868048946,
+      "MinimumSlackSpanN": 53.24672565975527,
+      "PeakTightSpanN": 206.75327434024473,
+      "PulleyRadialLoadN": 241.68133832250805,
+      "NearBearingRadialN": 401.3182223197436,
+      "FarBearingRadialN": 159.63688399723554,
+      "NSK688ADDStaticRatingRatio": 1.7691696028552606,
+      "ShaftNominalCombinedStressMPa": 64.28709212025241,
+      "ShaftElasticPulleyDeflectionMm": 0.009712364434621437
+    }
+  ],
+  "ModelScope": "Rigid bearing supports and uniform 8 mm steel beam (E = 205 GPa). Nominal static 2x pick-place load screen; excludes shoulder/keyway Kt, fits, and bearing fatigue life."
+}

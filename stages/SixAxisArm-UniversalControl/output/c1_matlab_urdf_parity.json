@@ -1,0 +1,9 @@
+{
+  "NumCases": 54,
+  "MaxFkPosErrM": 1.195827321860277E-16,
+  "MaxFkRotErrRad": 2.9802322387695312E-8,
+  "MaxJacobianErr": 1.1102230246251565E-16,
+  "MaxGravityTorqueErrNm": 3.4998670628283435E-12,
+  "MaxRneTorqueErrNm": 3.489430966396867E-12,
+  "PassedAllGates": true
+}

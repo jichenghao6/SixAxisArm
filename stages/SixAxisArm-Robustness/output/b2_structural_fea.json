@@ -1,0 +1,334 @@
+{
+  "Criteria": {
+    "StaticSafetyFactorMin": 2.5,
+    "BrakeShockSafetyFactorMin": 1.8,
+    "IncrementalPayloadSagTargetMm": 0.25
+  },
+  "ElementVerificationBenchmark": {
+    "ElementFormulation": "H8-I9 (Wilson incompatible bending modes + 2x2x2 Gauss stress)",
+    "BeamDimensionsMm": [
+      50.0,
+      10.0,
+      4.0
+    ],
+    "GridShape": [
+      35,
+      7,
+      3
+    ],
+    "TipDeflectionFemMm": 0.11167,
+    "TipDeflectionTimoshenkoMm": 0.11397,
+    "DeflectionErrorPct": -2.02,
+    "GaussPeakStressInteriorMPa": 15.65,
+    "EulerBernoulliAtHxMPa": 18.21,
+    "StressErrorPct": -14.07
+  },
+  "ToolCarrier_J6Yoke": {
+    "Material": "PA12-CF15",
+    "ElasticModulusGPa": 9.0,
+    "PoissonRatio": 0.35,
+    "YieldStrengthXY_MPa": 75.0,
+    "InterlayerStrengthZ_MPa": 55.0,
+    "ClampLoadModel": "Self-equilibrated opposed Tr8x2 screw tension (14 N/jaw); +/-3.5 N residual guide-rail lateral spread; symmetric RailCheek masks",
+    "VoxelMeta": {
+      "GridShape": [
+        43,
+        107,
+        27
+      ],
+      "PitchMm": [
+        1.28,
+        1.15,
+        1.25
+      ],
+      "ActiveVoxels": 10525,
+      "StlVolumeMm3": 18944.47,
+      "VoxelVolumeMm3": 19366.0,
+      "VolumeErrorPct": 2.23,
+      "ConnectedComponentsRaw": 1
+    },
+    "Static_1g_200g_28NClamp": {
+      "MaxDisplacementMm": 0.4113,
+      "PeakVonMisesMPa_Interior": 6.74,
+      "PeakVonMisesMPa_All": 6.74,
+      "P99VonMisesMPa": 3.34,
+      "PeakInteriorCoordsMm": [
+        3.23,
+        -9.0,
+        -11.4
+      ],
+      "AnalyticalPlateRootEstMPa": 3.14,
+      "SafetyFactor_XY_75MPa": 11.13,
+      "SafetyFactor_Z_55MPa": 8.16,
+      "WingCenterSagMm": 0.0633,
+      "FingerTipProjectedSagMm": 0.1741,
+      "DistalComplianceMmPerKg": 0.4915
+    },
+    "Cnc6061T6_UpgradeSensitivity": {
+      "Material": "CNC 6061-T6 (E=68.9 GPa, Sy=276 MPa)",
+      "MassPenaltyG": 25.6,
+      "MaxWingClampDispShockMm": 0.1131,
+      "ShockSafetyFactor_276MPa": 16.01,
+      "DistalComplianceMmPerKg": 0.0642
+    },
+    "Shock_3p5g_200g_28NClamp": {
+      "MaxDisplacementMm": 0.8657,
+      "PeakVonMisesMPa_Interior": 17.24,
+      "PeakVonMisesMPa_All": 17.24,
+      "P99VonMisesMPa": 8.17,
+      "PeakInteriorCoordsMm": [
+        3.23,
+        -9.0,
+        -11.4
+      ],
+      "SafetyFactor_XY_75MPa": 4.35,
+      "SafetyFactor_Z_55MPa": 3.19
+    }
+  },
+  "WristPitch_J6Housing": {
+    "Material": "CNC 6061-T6",
+    "ElasticModulusGPa": 68.9,
+    "PoissonRatio": 0.33,
+    "YieldStrengthMPa": 276.0,
+    "VoxelMeta": {
+      "GridShape": [
+        57,
+        34,
+        92
+      ],
+      "PitchMm": [
+        1.0,
+        0.85,
+        0.6
+      ],
+      "ActiveVoxels": 27543,
+      "StlVolumeMm3": 14314.01,
+      "VoxelVolumeMm3": 14046.93,
+      "VolumeErrorPct": 1.87,
+      "ConnectedComponentsRaw": 1
+    },
+    "BottomSpineZLayers": 3,
+    "Static_1g_200g": {
+      "MaxDisplacementMm": 0.1335,
+      "PeakVonMisesMPa_Interior": 25.8,
+      "PeakVonMisesMPa_All": 25.8,
+      "P99VonMisesMPa": 16.3,
+      "PeakInteriorCoordsMm": [
+        28.48,
+        10.55,
+        -12.52
+      ],
+      "AnalyticalSpineRootEstMPa": 18.43,
+      "SafetyFactor_276MPa": 10.7,
+      "ProjectedToolTipSagMm": 0.1758,
+      "DistalComplianceMmPerKg": 0.3098
+    },
+    "Shock_3p5g_200g_Stall25N": {
+      "MaxDisplacementMm": 0.4749,
+      "PeakVonMisesMPa_Interior": 92.41,
+      "PeakVonMisesMPa_All": 92.41,
+      "P99VonMisesMPa": 57.22,
+      "PeakInteriorCoordsMm": [
+        28.48,
+        13.95,
+        -12.52
+      ],
+      "SafetyFactor_276MPa": 2.99
+    }
+  },
+  "GT3_MotorPlate": {
+    "Material": "CNC 6061-T6 (4.0 mm plate)",
+    "ElasticModulusGPa": 68.9,
+    "PoissonRatio": 0.33,
+    "YieldStrengthMPa": 276.0,
+    "VoxelMeta": {
+      "GridShape": [
+        48,
+        39,
+        4
+      ],
+      "PitchMm": [
+        1.45,
+        1.45,
+        1.0
+      ],
+      "ActiveVoxels": 6352,
+      "StlVolumeMm3": 13535.27,
+      "VoxelVolumeMm3": 13355.08,
+      "VolumeErrorPct": 1.33,
+      "ConnectedComponentsRaw": 1
+    },
+    "InPlaneRadialStiffnessNPerMm": 533704.1,
+    "ControlledStop_NominalPeak": {
+      "Loads": {
+        "PulleyTorqueNm": 1.061,
+        "BeltRadialPullN": 183.9,
+        "MotorGravityShearN": 11.2,
+        "TotalRadialShearN": 195.1,
+        "OutOfPlaneMomentMxNm": 3.383
+      },
+      "MaxDisplacementMm": 0.0079,
+      "PeakVonMisesMPa_Interior": 8.81,
+      "PeakVonMisesMPa_All": 12.36,
+      "P99VonMisesMPa": 6.33,
+      "PeakInteriorCoordsMm": [
+        23.7,
+        71.67,
+        -69.52
+      ],
+      "SafetyFactor_276MPa": 31.32,
+      "Standoffs_4xM4_Grade12p9": {
+        "AxialTensionPerBoltN": 41.3,
+        "ShearPerBoltN": 48.8,
+        "SwayBendingStressMPa": 34.69,
+        "BoltVonMisesMPa": 40.55,
+        "BoltSafetyFactor_Grade12p9": 27.13,
+        "RequiredPreloadPerBoltN": 529.0
+      }
+    },
+    "EmergencyBrake_UncoordinatedShock": {
+      "Loads": {
+        "PulleyTorqueNm": 1.83,
+        "BeltRadialPullN": 284.5,
+        "MotorGravityShearN": 22.4,
+        "TotalRadialShearN": 306.9,
+        "OutOfPlaneMomentMxNm": 5.726
+      },
+      "MaxDisplacementMm": 0.0133,
+      "PeakVonMisesMPa_Interior": 14.9,
+      "PeakVonMisesMPa_All": 20.84,
+      "P99VonMisesMPa": 10.65,
+      "PeakInteriorCoordsMm": [
+        23.7,
+        71.67,
+        -69.52
+      ],
+      "SafetyFactor_276MPa": 18.53,
+      "Standoffs_4xM4_Grade12p9": {
+        "AxialTensionPerBoltN": 69.8,
+        "ShearPerBoltN": 76.7,
+        "SwayBendingStressMPa": 54.57,
+        "BoltVonMisesMPa": 64.33,
+        "BoltSafetyFactor_Grade12p9": 17.1,
+        "RequiredPreloadPerBoltN": 837.1
+      }
+    },
+    "PlateThickness6mmSensitivity": {
+      "ThicknessMm": 6.0,
+      "StressScaleFactor": 0.4444,
+      "EstShockVonMisesMPa": 6.62,
+      "EstShockSafetyFactor_276MPa": 41.68
+    }
+  },
+  "GT3_Standoffs_4xM4": {
+    "BoltSpec": "4x M4 ISO 898-1 Class 12.9 + OD 8 mm DriveStandoff sleeves (L=19 mm, 58x41 mm pattern)",
+    "YieldStrengthMPa": 1100.0,
+    "TensileStressAreaMm2": 8.78,
+    "NominalPeak": {
+      "AxialTensionPerBoltN": 41.3,
+      "ShearPerBoltN": 48.8,
+      "SwayBendingStressMPa": 34.69,
+      "BoltVonMisesMPa": 40.55,
+      "BoltSafetyFactor_Grade12p9": 27.13,
+      "RequiredPreloadPerBoltN": 529.0
+    },
+    "BrakeShock": {
+      "AxialTensionPerBoltN": 69.8,
+      "ShearPerBoltN": 76.7,
+      "SwayBendingStressMPa": 54.57,
+      "BoltVonMisesMPa": 64.33,
+      "BoltSafetyFactor_Grade12p9": 17.1,
+      "RequiredPreloadPerBoltN": 837.1
+    }
+  },
+  "Gripper_Tr8x2_LeadScrew": {
+    "Material": "Ti-6Al-4V",
+    "ElasticModulusGPa": 113.8,
+    "YieldStrengthMPa": 880.0,
+    "MinorDiameterMm": 5.5,
+    "ThreadLengthMm": 89.6,
+    "AxialLoadMaxN": 28.0,
+    "StallTorqueNm": 0.056,
+    "StaticVonMisesMPa": 3.19,
+    "StaticSafetyFactor": 275.5,
+    "ShockLateralForceN": 4.99,
+    "ShockVonMisesMPa": 9.16,
+    "ShockSafetyFactor": 96.1,
+    "EulerCriticalBucklingN": 6284.2,
+    "BucklingSafetyFactor": 224.4
+  },
+  "FullArmComplianceAndFrequency": {
+    "Assumptions": {
+      "ReachEvaluatedMm": 355.0,
+      "GT3Belt9mmEA_N": 22000.0,
+      "GT3BeltActiveFreeSpanMm": 44.63,
+      "PocketedBeamStiffnessFactor": 0.65,
+      "RepeatabilityTargetMm": 0.25,
+      "FrequencyMethod": "Mass-weighted Rayleigh quotient (omits planetary gearbox torsional compliance & backlash)"
+    },
+    "GT3BeltTorsionalStiffnessNmPerRad": 460.3,
+    "MotorPlateTorsionalStiffnessNmPerRad": 498360.1,
+    "Payload_0g": {
+      "PayloadGrams": 0,
+      "J2StaticTorqueNm": 4.681,
+      "TotalArmPlusPayloadMassKg": 2.23,
+      "BreakdownMm": {
+        "J2_GT3_Belt": 3.6099,
+        "GT3_MotorPlate": 0.0033,
+        "UpperArm_Forearm_6061": 0.0409,
+        "WristPitch_J6Housing": 0.1139,
+        "ToolCarrier_PA12CF15": 0.0446
+      },
+      "TotalStaticSagMm": 3.8127,
+      "FirstNaturalFrequencyHz": 9.21,
+      "IncrementalPayloadSagMm": 0.0
+    },
+    "Payload_120g": {
+      "PayloadGrams": 120,
+      "J2StaticTorqueNm": 5.098,
+      "TotalArmPlusPayloadMassKg": 2.35,
+      "BreakdownMm": {
+        "J2_GT3_Belt": 3.9321,
+        "GT3_MotorPlate": 0.0036,
+        "UpperArm_Forearm_6061": 0.0457,
+        "WristPitch_J6Housing": 0.1511,
+        "ToolCarrier_PA12CF15": 0.1035
+      },
+      "TotalStaticSagMm": 4.236,
+      "FirstNaturalFrequencyHz": 8.68,
+      "IncrementalPayloadSagMm": 0.4233
+    },
+    "Payload_200g": {
+      "PayloadGrams": 200,
+      "J2StaticTorqueNm": 5.377,
+      "TotalArmPlusPayloadMassKg": 2.43,
+      "BreakdownMm": {
+        "J2_GT3_Belt": 4.1469,
+        "GT3_MotorPlate": 0.0038,
+        "UpperArm_Forearm_6061": 0.0488,
+        "WristPitch_J6Housing": 0.1759,
+        "ToolCarrier_PA12CF15": 0.1429
+      },
+      "TotalStaticSagMm": 4.5183,
+      "FirstNaturalFrequencyHz": 8.36,
+      "IncrementalPayloadSagMm": 0.7056
+    }
+  },
+  "AcceptanceChecks": {
+    "ToolCarrier_XY_Static_ge_2p5": true,
+    "ToolCarrier_XY_Shock_ge_1p8": true,
+    "ToolCarrier_Z_Static_ge_2p5": true,
+    "ToolCarrier_Z_Shock_ge_1p8": true,
+    "ToolCarrier_MaxDisp_le_0p50mm": false,
+    "WristPitch_Static_ge_2p5": true,
+    "WristPitch_Shock_ge_1p8": true,
+    "GT3MotorPlate_Nominal_ge_2p5": true,
+    "GT3MotorPlate_BrakeShock_ge_1p8": true,
+    "GT3Standoffs_BrakeShock_ge_1p8": true,
+    "LeadScrew_Shock_ge_1p8": true,
+    "PayloadSag120g_Within_0p25mm": false,
+    "PayloadSag200g_Within_0p25mm": false
+  },
+  "AllChecksPassed": false,
+  "TotalSolveSeconds": 61.37
+}

@@ -1,0 +1,107 @@
+{
+  "TrajectorySampleCount": 891,
+  "MinTableClearanceMm": {
+    "J3": 214.62,
+    "J4": 146.41,
+    "J5": 114.22
+  },
+  "PickPlaceMinClearanceMm": {
+    "J3_drive_vs_Turret_J2": 96.53,
+    "J3_drive_vs_Forearm_J3Hub": 14.0,
+    "J3_drive_vs_J4_drive": 31.44,
+    "J3_drive_vs_J5_drive": 150.64,
+    "J4_drive_vs_RelievedUpperArm": 31.31,
+    "J5_drive_vs_Forearm_J4Hub": 19.0,
+    "J5_drive_vs_J4_drive": 29.0,
+    "J5_drive_vs_WristPitch": 18.0,
+    "J5_drive_vs_ToolCarrier": 24.25
+  },
+  "SingleAxisFullSweepMinClearanceMm": {
+    "J3_drive_vs_Turret_J2": 96.53,
+    "J3_drive_vs_Forearm_J3Hub": 14.0,
+    "J3_drive_vs_J4_drive": 30.05,
+    "J3_drive_vs_J5_drive": 149.25,
+    "J4_drive_vs_RelievedUpperArm": 1.5,
+    "J5_drive_vs_Forearm_J4Hub": 19.0,
+    "J5_drive_vs_J4_drive": 29.0,
+    "J5_drive_vs_WristPitch": 18.0,
+    "J5_drive_vs_ToolCarrier": 24.2
+  },
+  "CommercialSelection": {
+    "J3": {
+      "MotorGearbox": "STEPPERONLINE 14HS20-1504S-PG14 (dual-shaft for rear brake)",
+      "Brake": "STEPPERONLINE SWB-004 (24 VDC non-excited)",
+      "Ratio": 13.73,
+      "Efficiency": 0.8,
+      "MotorHoldingNm": 0.4,
+      "BrakeHoldingNm": 0.32,
+      "OutputBrakeNominalNm": 3.515,
+      "GearboxMaxPermissibleNm": 3.0,
+      "GearboxMomentPermissibleNm": 5.0,
+      "MotorGearboxMassKg": 0.4,
+      "BrakeMassKg": 0.14,
+      "BrakeCoilPowerW": 6.1,
+      "FrameMm": "35 x 35",
+      "StackLengthMm": {
+        "Gearbox": 36.8,
+        "Motor": 52.0,
+        "Brake": 24.0,
+        "Encoder": 11.0
+      },
+      "RotorInertiaKgM2": 5.4e-06
+    },
+    "J4": {
+      "MotorGearbox": "STEPPERONLINE 11HS12-0674S-PG5 (dual-shaft for rear brake)",
+      "Brake": "STEPPERONLINE SWB-003 (24 VDC non-excited)",
+      "Ratio": 5.18,
+      "Efficiency": 0.9,
+      "MotorHoldingNm": 0.07,
+      "BrakeHoldingNm": 0.06,
+      "OutputBrakeNominalNm": 0.28,
+      "GearboxMaxPermissibleNm": 3.0,
+      "GearboxMomentPermissibleNm": 5.0,
+      "MotorGearboxMassKg": 0.12,
+      "BrakeMassKg": 0.06,
+      "BrakeCoilPowerW": 1.4,
+      "FrameMm": "28 x 28",
+      "StackLengthMm": {
+        "Gearbox": 29.2,
+        "Motor": 31.5,
+        "Brake": 20.0,
+        "Encoder": 9.3
+      },
+      "RotorInertiaKgM2": 9e-07
+    },
+    "J5": {
+      "MotorGearbox": "STEPPERONLINE 11HS12-0674S-PG27 (dual-shaft for rear brake)",
+      "Brake": "STEPPERONLINE SWB-003 (24 VDC non-excited)",
+      "Ratio": 26.85,
+      "Efficiency": 0.81,
+      "MotorHoldingNm": 0.07,
+      "BrakeHoldingNm": 0.06,
+      "OutputBrakeNominalNm": 1.305,
+      "GearboxMaxPermissibleNm": 3.0,
+      "GearboxMomentPermissibleNm": 5.0,
+      "MotorGearboxMassKg": 0.15,
+      "BrakeMassKg": 0.06,
+      "BrakeCoilPowerW": 1.4,
+      "FrameMm": "28 x 28",
+      "StackLengthMm": {
+        "Gearbox": 35.0,
+        "Motor": 31.5,
+        "Brake": 20.0,
+        "Encoder": 9.3
+      },
+      "RotorInertiaKgM2": 9e-07
+    },
+    "VendorSources": [
+      "https://www.omc-stepperonline.com/nema-14-stepper-motor-bipolar-l-52mm-w-gear-ratio-14-1-planetary-gearbox-14hs20-1504s-pg14",
+      "https://www.omc-stepperonline.com/nema-11-stepper-motor-bipolar-l-31-5mm-w-gear-ratio-5-1-planetary-gearbox-11hs12-0674s-pg5",
+      "https://www.omc-stepperonline.com/nema-11-stepper-motor-bipolar-l-31-5mm-w-gear-ratio-27-1-planetary-gearbox-11hs12-0674s-pg27",
+      "https://www.omc-stepperonline.com/non-excited-brake-0-32nm-24vdc-holding-brake-for-nema-14-stepper-motor-swb-004",
+      "https://www.omc-stepperonline.com/non-excited-brake-0-06nm-24vdc-holding-brake-for-nema-11-14-stepper-motor-swb-003"
+    ]
+  },
+  "TotalBrakeCoilPowerW": 14.4,
+  "Passes": true
+}
